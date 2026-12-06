@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:12:41.674Z",
+  "generatedAt": "2026-12-06T18:13:19.150Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,22 +10,22 @@
     "totalTokens": 3066500539,
     "recent": [
       {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:13:18.720Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
         "id": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
-        "title": "你是由个人看板触发的一台本地 ZCode 执行 session。 控制 Issue: https://github...",
+        "title": "看板触发的 ZCode 会话",
         "directory": "Desktop/opwnclaw",
         "status": "active",
         "updatedAt": "2026-12-06T18:12:41.397Z",
         "createdAt": "2026-12-06T18:12:38.553Z",
         "tokens": 24330
-      },
-      {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "Desktop/opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:12:39.008Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 0
       },
       {
         "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
@@ -38,7 +38,7 @@
       },
       {
         "id": "sess_5bc840e3-eecf-467d-9aa8-96eb6d8e510c",
-        "title": "你是由个人看板触发的一台本地 ZCode 执行 session。 控制 Issue: https://github...",
+        "title": "看板触发的 ZCode 会话",
         "directory": "Desktop/opwnclaw",
         "status": "active",
         "updatedAt": "2026-12-06T18:11:43.868Z",
