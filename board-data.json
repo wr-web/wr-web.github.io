@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-06T18:12:23.741Z",
+  "generatedAt": "2026-12-06T18:12:41.674Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 142,
-    "todaySessions": 4,
-    "activeSessions": 4,
-    "todayTokens": 64141508,
-    "totalTokens": 3066476209,
+    "totalSessions": 143,
+    "todaySessions": 5,
+    "activeSessions": 5,
+    "todayTokens": 64165838,
+    "totalTokens": 3066500539,
     "recent": [
+      {
+        "id": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
+        "title": "你是由个人看板触发的一台本地 ZCode 执行 session。 控制 Issue: https://github...",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:12:41.397Z",
+        "createdAt": "2026-12-06T18:12:38.553Z",
+        "tokens": 24330
+      },
       {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:12:23.630Z",
+        "updatedAt": "2026-12-06T18:12:39.008Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-06T18:02:47.674Z",
         "createdAt": "2026-12-06T18:02:45.657Z",
         "tokens": 21702
-      },
-      {
-        "id": "sess_09146b82-d920-4284-8af8-ac699c9ca4be",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "Desktop/opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T16:33:51.305Z",
-        "createdAt": "2026-12-06T15:00:10.301Z",
-        "tokens": 27125202
       }
     ]
   },
@@ -109,6 +109,22 @@
     ]
   },
   "runs": [
+    {
+      "id": "run_7c19b9c5",
+      "commentId": "7462283083",
+      "source": "smee",
+      "actor": "wr-web",
+      "instruction": "只回复一句：“看板触发测试成功”。不要调用任何工具，不要读写文件。",
+      "status": "done",
+      "startedAt": "2026-12-06T18:12:36.380Z",
+      "finishedAt": "2026-12-06T18:12:41.667Z",
+      "summary": "看板触发测试成功",
+      "sessionId": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
+      "executor": "zcode",
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462283083",
+      "command": "zcode",
+      "traceId": "7e41084a-c37f-487d-a57e-069296de11f0"
+    },
     {
       "id": "run_8cca18f3",
       "commentId": "7462272700",
