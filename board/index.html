@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>看板 · R0gerThat</title>
+  <meta name="description" content="@Vidar-Team @CTFer @Game Lover ">
+  <meta name="author" content="RT">
+  <link rel="canonical" href="https://wr-web.github.io/board/index.html">
+  <link rel="alternate" type="application/atom+xml" title="R0gerThat" href="/atom.xml">
+  <link rel="icon" href="/favicon.ico">
+  <meta property="og:title" content="看板">
+  <meta property="og:description" content="@Vidar-Team @CTFer @Game Lover ">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wr-web.github.io/board/index.html">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 6.0.0"></head>
+<body>
+  <header class="site-head">
+    <div class="site-head-inner">
+      <a class="brand" href="/">R0gerThat<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="主导航">
+        
+        <a class="" href="/archives/">文章</a>
+        
+        <a class="" href="/tags/">标签</a>
+        
+        <a class="" href="/links/">友链</a>
+        
+        <a class="" href="/about/">关于</a>
+        
+        <a class="active" href="/board/">看板</a>
+        
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深色模式">◐</button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="board-page" id="board"
+  data-data-url="/board-data.json"
+  data-repo="wr-web/blog_talk"
+  data-issue="34">
+  <header class="board-head">
+    <p class="post-kicker">LIVE BOARD</p>
+    <h1>本地进展</h1>
+    <p class="board-sub">ZCode 与 OpenBot 的实时进展。看板只读；要改动，请在 GitHub Issue 里评论或加标签。</p>
+    <div class="board-toolbar">
+      <span class="board-status" id="board-status">加载中…</span>
+      <a class="text-link" id="board-issue-link" href="#">打开控制 Issue <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <div id="board-app" class="board-app">
+    <div class="board-loading">正在读取本机进展…</div>
+  </div>
+
+  <template id="board-template">
+    <section class="board-grid">
+      <article class="board-card" data-card="zcode">
+        <div class="card-top"><span class="dot dot-zcode"></span><h2>ZCode</h2></div>
+        <div class="metric-row"></div>
+        <ul class="progress-list"></ul>
+      </article>
+      <article class="board-card" data-card="openbot">
+        <div class="card-top"><span class="dot dot-openbot"></span><h2>OpenBot</h2></div>
+        <div class="metric-row"></div>
+        <ul class="progress-list"></ul>
+      </article>
+    </section>
+    <section class="board-panel">
+      <div class="panel-head">
+        <h2>控制台</h2>
+        <span class="panel-note">只有 @wr-web 的评论/标签会被执行</span>
+      </div>
+      <div class="label-row" id="board-labels"></div>
+      <div id="board-annotation"></div>
+      <div id="board-commands" class="command-list"></div>
+      <div class="command-help">
+        <code>普通评论</code> 触发 ZCode 会话 · <code>/openbot &lt;agent&gt; &lt;task&gt;</code> 触发 OpenBot · <code>/note ...</code> 只记录标注 · <code>/sync</code> 刷新数据
+      </div>
+    </section>
+    <section class="board-panel">
+      <div class="panel-head"><h2>运行记录</h2><span class="panel-note" id="board-runs-note"></span></div>
+      <div id="board-runs" class="run-list"></div>
+    </section>
+  </template>
+</section>
+<script src="/js/board.js"></script>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <span>© 2026 RT</span>
+      <span class="foot-links">
+        <a target="_blank" href="https://github.com/wr-web" rel="me noopener">GitHub</a>
+        <a href="/atom.xml">RSS</a>
+        <a href="mailto:orz1053131305@outlook.com">Email</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  
+</body>
+</html>

@@ -1,36 +1,54 @@
 {
-  "generatedAt": "2026-12-06T18:15:40.011Z",
+  "generatedAt": "2026-12-06T18:16:32.469Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 144,
-    "todaySessions": 6,
-    "activeSessions": 5,
+    "totalSessions": 146,
+    "todaySessions": 8,
+    "activeSessions": 7,
     "todayTokens": 64165838,
     "totalTokens": 3066500539,
     "recent": [
       {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "Desktop/opwnclaw",
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
+        "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-06T18:15:39.902Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
+        "updatedAt": "2026-12-06T18:16:31.251Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
-        "directory": "Desktop/Ray",
+        "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:15:37.480Z",
+        "updatedAt": "2026-12-06T18:16:31.121Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:16:28.450Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:16:28.378Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 0
       },
       {
         "id": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
         "title": "看板触发的 ZCode 会话",
-        "directory": "Desktop/opwnclaw",
+        "directory": "opwnclaw",
         "status": "active",
         "updatedAt": "2026-12-06T18:12:41.397Z",
         "createdAt": "2026-12-06T18:12:38.553Z",
@@ -39,29 +57,11 @@
       {
         "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
         "title": "GitHub Profile README 设计与生成",
-        "directory": "Desktop/opwnclaw",
+        "directory": "opwnclaw",
         "status": "active",
         "updatedAt": "2026-12-06T18:11:47.997Z",
         "createdAt": "2026-12-06T17:56:26.603Z",
         "tokens": 16763169
-      },
-      {
-        "id": "sess_5bc840e3-eecf-467d-9aa8-96eb6d8e510c",
-        "title": "看板触发的 ZCode 会话",
-        "directory": "Desktop/opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:11:43.868Z",
-        "createdAt": "2026-12-06T18:10:24.820Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_a8f17ebc-bb96-49e6-8fc5-191070ec048d",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "Desktop/opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T18:08:45.801Z",
-        "createdAt": "2026-12-05T15:00:16.318Z",
-        "tokens": 71333755
       }
     ]
   },
@@ -115,6 +115,6 @@
     "labels": [
       "board"
     ],
-    "updatedAt": "2026-12-06T18:13:24Z"
+    "updatedAt": "2026-12-06T18:15:33Z"
   }
 }

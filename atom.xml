@@ -6,7 +6,7 @@
   <link href="https://wr-web.github.io/atom.xml" rel="self"/>
   
   <link href="https://wr-web.github.io/"/>
-  <updated>2024-06-24T04:54:18.102Z</updated>
+  <updated>2026-12-06T18:15:07.034Z</updated>
   <id>https://wr-web.github.io/</id>
   
   <author>
@@ -21,10 +21,10 @@
     <link href="https://wr-web.github.io/2024/05/07/%E4%BB%A3%E7%A0%81%E8%A1%A5%E5%85%85/"/>
     <id>https://wr-web.github.io/2024/05/07/%E4%BB%A3%E7%A0%81%E8%A1%A5%E5%85%85/</id>
     <published>2024-05-07T04:00:00.000Z</published>
-    <updated>2024-06-24T04:54:18.102Z</updated>
+    <updated>2026-12-06T18:15:07.034Z</updated>
     
     
-    <summary type="html">LDD3 代码补充</summary>
+    <summary type="html">LDD3 学习笔记</summary>
     
     
     
@@ -40,10 +40,10 @@
     <link href="https://wr-web.github.io/2024/05/01/LDD3-week2/"/>
     <id>https://wr-web.github.io/2024/05/01/LDD3-week2/</id>
     <published>2024-05-01T04:00:00.000Z</published>
-    <updated>2024-06-24T04:39:58.658Z</updated>
+    <updated>2026-12-06T18:15:07.033Z</updated>
     
     
-    <summary type="html">LDD3 时间/内存分配/通信/中断</summary>
+    <summary type="html">LDD3 学习笔记</summary>
     
     
     
@@ -59,10 +59,10 @@
     <link href="https://wr-web.github.io/2024/04/23/LDD3-week1/"/>
     <id>https://wr-web.github.io/2024/04/23/LDD3-week1/</id>
     <published>2024-04-23T04:00:00.000Z</published>
-    <updated>2024-06-24T04:53:29.471Z</updated>
+    <updated>2026-12-06T18:15:07.033Z</updated>
     
     
-    <summary type="html">调试/并发/高级字符驱动</summary>
+    <summary type="html">LDD3 学习笔记</summary>
     
     
     
@@ -78,10 +78,10 @@
     <link href="https://wr-web.github.io/2024/04/17/LLD3-week0/"/>
     <id>https://wr-web.github.io/2024/04/17/LLD3-week0/</id>
     <published>2024-04-17T04:00:00.000Z</published>
-    <updated>2024-06-24T04:41:17.735Z</updated>
+    <updated>2026-12-06T18:15:07.032Z</updated>
     
     
-    <summary type="html">LDD3 环境/字符驱动</summary>
+    <summary type="html">LDD3 学习笔记</summary>
     
     
     
@@ -97,7 +97,7 @@
     <link href="https://wr-web.github.io/2024/01/12/windows-terminal-customization/"/>
     <id>https://wr-web.github.io/2024/01/12/windows-terminal-customization/</id>
     <published>2024-01-12T04:00:00.000Z</published>
-    <updated>2024-06-23T11:26:37.348Z</updated>
+    <updated>2026-12-06T18:01:27.754Z</updated>
     
     
     <summary type="html">Windows Terminal Customization</summary>
@@ -116,7 +116,7 @@
     <link href="https://wr-web.github.io/2023/11/26/MIT6.191/"/>
     <id>https://wr-web.github.io/2023/11/26/MIT6.191/</id>
     <published>2023-11-26T04:00:00.000Z</published>
-    <updated>2024-06-23T11:27:24.781Z</updated>
+    <updated>2026-12-06T18:01:27.750Z</updated>
     
     
     <summary type="html">MIT6.191深度学习笔记</summary>
@@ -139,7 +139,7 @@
     <link href="https://wr-web.github.io/2023/11/20/%E8%8B%B1%E8%AF%AD%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
     <id>https://wr-web.github.io/2023/11/20/%E8%8B%B1%E8%AF%AD%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/</id>
     <published>2023-11-20T04:00:00.000Z</published>
-    <updated>2024-06-23T11:29:47.271Z</updated>
+    <updated>2026-12-06T18:01:27.759Z</updated>
     
     
     <summary type="html">关于啥也没学就看了点英语这回事</summary>
@@ -160,7 +160,7 @@
     <link href="https://wr-web.github.io/2023/10/24/%E6%95%A3%E8%A8%98-10-24-23/"/>
     <id>https://wr-web.github.io/2023/10/24/%E6%95%A3%E8%A8%98-10-24-23/</id>
     <published>2023-10-24T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:01.504Z</updated>
+    <updated>2026-12-06T18:01:27.756Z</updated>
     
     
     <summary type="html">llvm riscv 添加一条“指令”（改进）</summary>
@@ -170,9 +170,9 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
-    
     <category term="project" scheme="https://wr-web.github.io/tags/project/"/>
+    
+    <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
     
     <category term="ISA" scheme="https://wr-web.github.io/tags/ISA/"/>
     
@@ -183,7 +183,7 @@
     <link href="https://wr-web.github.io/2023/10/18/Dynamic%20Programming/"/>
     <id>https://wr-web.github.io/2023/10/18/Dynamic%20Programming/</id>
     <published>2023-10-18T04:00:00.000Z</published>
-    <updated>2024-06-23T11:28:40.461Z</updated>
+    <updated>2026-12-06T18:01:27.748Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -206,7 +206,7 @@
     <link href="https://wr-web.github.io/2023/10/15/%E6%95%A3%E8%A8%98-10-14-23/"/>
     <id>https://wr-web.github.io/2023/10/15/%E6%95%A3%E8%A8%98-10-14-23/</id>
     <published>2023-10-15T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:08.496Z</updated>
+    <updated>2026-12-06T18:01:27.755Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -218,11 +218,11 @@
     <category term="Paper" scheme="https://wr-web.github.io/categories/Notes/Paper/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
     <category term="vulnerability mining" scheme="https://wr-web.github.io/tags/vulnerability-mining/"/>
     
@@ -233,7 +233,7 @@
     <link href="https://wr-web.github.io/2023/10/14/%E6%95%A3%E8%A8%98-10-13-23/"/>
     <id>https://wr-web.github.io/2023/10/14/%E6%95%A3%E8%A8%98-10-13-23/</id>
     <published>2023-10-14T04:00:00.000Z</published>
-    <updated>2024-06-24T04:56:39.256Z</updated>
+    <updated>2026-12-06T18:01:27.755Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -258,7 +258,7 @@
     <link href="https://wr-web.github.io/2023/10/12/%E6%95%A3%E8%A8%98-10-12-23/"/>
     <id>https://wr-web.github.io/2023/10/12/%E6%95%A3%E8%A8%98-10-12-23/</id>
     <published>2023-10-12T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:26.888Z</updated>
+    <updated>2026-12-06T18:01:27.755Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -268,11 +268,11 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
   </entry>
   
@@ -281,7 +281,7 @@
     <link href="https://wr-web.github.io/2023/10/08/%E6%95%A3%E8%A8%98-10-8-23/"/>
     <id>https://wr-web.github.io/2023/10/08/%E6%95%A3%E8%A8%98-10-8-23/</id>
     <published>2023-10-08T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:33.617Z</updated>
+    <updated>2026-12-06T18:01:27.756Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -293,11 +293,11 @@
     <category term="Paper" scheme="https://wr-web.github.io/categories/Notes/Paper/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
     <category term="vulnerability mining" scheme="https://wr-web.github.io/tags/vulnerability-mining/"/>
     
@@ -308,7 +308,7 @@
     <link href="https://wr-web.github.io/2023/10/05/%E6%95%A3%E8%A8%98-10-5-23/"/>
     <id>https://wr-web.github.io/2023/10/05/%E6%95%A3%E8%A8%98-10-5-23/</id>
     <published>2023-10-05T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:51.401Z</updated>
+    <updated>2026-12-06T18:01:27.756Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -320,11 +320,11 @@
     <category term="Paper" scheme="https://wr-web.github.io/categories/Notes/Paper/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
     <category term="vulnerability mining" scheme="https://wr-web.github.io/tags/vulnerability-mining/"/>
     
@@ -335,7 +335,7 @@
     <link href="https://wr-web.github.io/2023/09/28/%E6%95%A3%E8%A8%98-9-28-23/"/>
     <id>https://wr-web.github.io/2023/09/28/%E6%95%A3%E8%A8%98-9-28-23/</id>
     <published>2023-09-28T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:57.209Z</updated>
+    <updated>2026-12-06T18:01:27.758Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -347,11 +347,11 @@
     <category term="Paper" scheme="https://wr-web.github.io/categories/Notes/Paper/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
   </entry>
   
@@ -360,7 +360,7 @@
     <link href="https://wr-web.github.io/2023/09/27/%E6%95%A3%E8%A8%98-9-27-23/"/>
     <id>https://wr-web.github.io/2023/09/27/%E6%95%A3%E8%A8%98-9-27-23/</id>
     <published>2023-09-27T04:00:00.000Z</published>
-    <updated>2024-06-23T11:31:06.418Z</updated>
+    <updated>2026-12-06T18:01:27.758Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -370,9 +370,9 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
-    
     <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
+    
+    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
   </entry>
   
@@ -381,7 +381,7 @@
     <link href="https://wr-web.github.io/2023/09/26/%E6%95%A3%E8%A8%98-9-26-23/"/>
     <id>https://wr-web.github.io/2023/09/26/%E6%95%A3%E8%A8%98-9-26-23/</id>
     <published>2023-09-26T04:00:00.000Z</published>
-    <updated>2024-06-23T11:24:37.511Z</updated>
+    <updated>2026-12-06T18:01:27.758Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -391,9 +391,9 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
-    
     <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
+    
+    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
   </entry>
   
@@ -402,7 +402,7 @@
     <link href="https://wr-web.github.io/2023/09/25/%E6%95%A3%E8%A8%98-9-25-23/"/>
     <id>https://wr-web.github.io/2023/09/25/%E6%95%A3%E8%A8%98-9-25-23/</id>
     <published>2023-09-25T04:00:00.000Z</published>
-    <updated>2024-06-23T11:25:01.601Z</updated>
+    <updated>2026-12-06T18:01:27.758Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -412,9 +412,9 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
-    
     <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
+    
+    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
   </entry>
   
@@ -423,7 +423,7 @@
     <link href="https://wr-web.github.io/2023/09/24/%E6%95%A3%E8%A8%98-9-24-23/"/>
     <id>https://wr-web.github.io/2023/09/24/%E6%95%A3%E8%A8%98-9-24-23/</id>
     <published>2023-09-24T04:00:00.000Z</published>
-    <updated>2024-06-23T11:25:21.617Z</updated>
+    <updated>2026-12-06T18:01:27.757Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -433,9 +433,9 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
-    
     <category term="LLVM" scheme="https://wr-web.github.io/tags/LLVM/"/>
+    
+    <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
   </entry>
   
@@ -444,7 +444,7 @@
     <link href="https://wr-web.github.io/2023/09/23/%E6%95%A3%E8%A8%98-10-6-23/"/>
     <id>https://wr-web.github.io/2023/09/23/%E6%95%A3%E8%A8%98-10-6-23/</id>
     <published>2023-09-23T04:00:00.000Z</published>
-    <updated>2024-06-23T11:30:42.969Z</updated>
+    <updated>2026-12-06T18:01:27.756Z</updated>
     
     
     <summary type="html">散記</summary>
@@ -454,11 +454,11 @@
     <category term="Notes" scheme="https://wr-web.github.io/categories/Notes/"/>
     
     
-    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
+    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
     
     <category term="Notes" scheme="https://wr-web.github.io/tags/Notes/"/>
     
-    <category term="Static Analysis" scheme="https://wr-web.github.io/tags/Static-Analysis/"/>
+    <category term="paper" scheme="https://wr-web.github.io/tags/paper/"/>
     
     <category term="vulnerability mining" scheme="https://wr-web.github.io/tags/vulnerability-mining/"/>
     
