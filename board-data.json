@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:11:55.106Z",
+  "generatedAt": "2026-12-06T18:12:23.741Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:11:53.993Z",
+        "updatedAt": "2026-12-06T18:12:23.630Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
@@ -115,10 +115,10 @@
       "source": "smee",
       "actor": "wr-web",
       "instruction": "/sync 测试：刷新看板数据",
-      "status": "running",
+      "status": "done",
       "startedAt": "2026-12-06T18:11:53.979Z",
-      "finishedAt": null,
-      "summary": "",
+      "finishedAt": "2026-12-06T18:12:00.503Z",
+      "summary": "ZCode 4 个今日会话 / 4 个进行中；OpenBot 3 个 agent / 7 个 turn。",
       "sessionId": null,
       "executor": null,
       "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462272700",
@@ -147,6 +147,6 @@
     "labels": [
       "board"
     ],
-    "updatedAt": "2026-12-06T18:10:22Z"
+    "updatedAt": "2026-12-06T18:12:00Z"
   }
 }
