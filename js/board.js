@@ -192,6 +192,7 @@
     if (counts.conflict) bits.push(counts.conflict + ' conflict');
     if (counts.draft) bits.push(counts.draft + ' draft');
     if (counts.changes) bits.push(counts.changes + ' changes');
+    if (group.latestCreatedAt) bits.push('最新 ' + timeAgo(group.latestCreatedAt));
     return bits.join(' · ');
   }
 
@@ -202,14 +203,14 @@
       if (data.error) note.textContent = '读取失败';
       else if (!data.projects.length) note.textContent = '暂无 open PR';
       else note.textContent = data.total + ' 个 open · ' + data.projectCount + ' 个项目 · ' +
-        data.scored + ' 个有评分 · 平均 ' + data.averageScore + '/6';
+        data.scored + ' 个有评分 · 平均 ' + data.averageScore + '/6 · 最新优先';
     }
     if (data.error) return '<div class="board-error">PR 数据读取失败：' + esc(data.error) + '</div>';
     if (!data.projects.length) return '<div class="board-empty">还没有 open PR。</div>';
 
-    return data.projects.map(function (group) {
+    return data.projects.map(function (group, index) {
       var rows = group.prs.map(renderPrRow).join('');
-      var open = group.repo === 'openclaw/openclaw' ? ' open' : '';
+      var open = index === 0 ? ' open' : '';
       return '<details class="pr-group"' + open + '>' +
         '<summary><span class="pr-repo">' + esc(group.repo) + '</span><span class="pr-group-meta">' + esc(groupMeta(group)) + '</span></summary>' +
         '<div class="pr-table-wrap"><table class="pr-table"><thead><tr><th>PR</th><th>分数</th><th>状态</th><th>合并</th><th>更新</th></tr></thead><tbody>' +
