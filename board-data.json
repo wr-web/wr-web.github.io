@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-06T20:57:40.116Z",
+  "generatedAt": "2026-12-06T21:07:40.119Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 157,
-    "todaySessions": 19,
-    "activeSessions": 0,
+    "totalSessions": 158,
+    "todaySessions": 20,
+    "activeSessions": 1,
     "todayTokens": 415906088,
     "totalTokens": 3418240789,
     "recent": [
+      {
+        "id": "sess_11e43cc7-37f4-4dad-8a77-206f753d8261",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T21:07:38.073Z",
+        "createdAt": "2026-12-06T21:00:00.657Z",
+        "tokens": 0
+      },
       {
         "id": "sess_1c46291f-0a12-41d1-a87c-089bc5c73635",
         "title": "用图片形状改造3D模型带问号的面",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-06T19:45:04.256Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2068892920
-      },
-      {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T18:58:31.679Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 85927584
       }
     ]
   },
@@ -109,19 +109,19 @@
     ]
   },
   "pullRequests": {
-    "total": 56,
+    "total": 55,
     "projectCount": 35,
-    "averageScore": 4.2,
-    "scored": 20,
+    "averageScore": 4.21,
+    "scored": 19,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 20,
-        "scored": 20,
-        "averageScore": 4.2,
+        "total": 19,
+        "scored": 19,
+        "averageScore": 4.21,
         "latestCreatedAt": "2026-12-06T19:44:05.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 10,
           "waiting": 8,
           "needsProof": 1,
           "conflict": 0,
@@ -383,24 +383,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-11-22T03:58:42Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 186790,
-            "title": "fix(gateway): keep bundle MCP ownership in MCP App tool-policy checks",
-            "url": "https://github.com/openclaw/openclaw/pull/186790",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-10-28T13:52:57Z",
-            "updatedAt": "2026-11-16T03:05:08Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1823,7 +1805,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-06T20:57:46.442Z",
+    "fetchedAt": "2026-12-06T21:07:47.018Z",
     "error": null
   },
   "runs": [],
