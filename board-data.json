@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:15:35.105Z",
+  "generatedAt": "2026-12-06T18:15:40.011Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,21 +10,21 @@
     "totalTokens": 3066500539,
     "recent": [
       {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
-        "directory": "Desktop/Ray",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:15:35.001Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 0
-      },
-      {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:15:31.962Z",
+        "updatedAt": "2026-12-06T18:15:39.902Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
+        "directory": "Desktop/Ray",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:15:37.480Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 0
       },
       {
