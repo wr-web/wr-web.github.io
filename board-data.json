@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:19:07.471Z",
+  "generatedAt": "2026-12-06T18:19:12.548Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,17 +14,8 @@
         "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
         "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:05.784Z",
+        "updatedAt": "2026-12-06T18:19:12.363Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
-        "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:19:03.164Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 0
       },
       {
@@ -32,8 +23,26 @@
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:01.334Z",
+        "updatedAt": "2026-12-06T18:19:11.947Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:19:11.699Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:19:10.223Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       },
       {
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-06T18:18:51.424Z",
         "createdAt": "2026-12-06T17:56:26.603Z",
         "tokens": 16763169
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:18:30.181Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
-        "tokens": 0
       },
       {
         "id": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
