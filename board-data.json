@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T18:10:02.055Z",
+  "generatedAt": "2026-12-06T18:10:47.332Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 141,
-    "todaySessions": 3,
-    "activeSessions": 3,
+    "totalSessions": 142,
+    "todaySessions": 4,
+    "activeSessions": 4,
     "todayTokens": 53455313,
     "totalTokens": 3055790014,
     "recent": [
       {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "id": "sess_5bc840e3-eecf-467d-9aa8-96eb6d8e510c",
+        "title": "你是由个人看板触发的一台本地 ZCode 执行 session。 控制 Issue: https://github...",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:10:01.944Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
+        "updatedAt": "2026-12-06T18:10:47.181Z",
+        "createdAt": "2026-12-06T18:10:24.820Z",
         "tokens": 0
       },
       {
@@ -23,9 +23,18 @@
         "title": "GitHub Profile README 设计与生成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:10:01.141Z",
+        "updatedAt": "2026-12-06T18:10:47.150Z",
         "createdAt": "2026-12-06T17:56:26.603Z",
         "tokens": 6076974
+      },
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:10:38.909Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
       },
       {
         "id": "sess_a8f17ebc-bb96-49e6-8fc5-191070ec048d",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-06T16:33:51.305Z",
         "createdAt": "2026-12-06T15:00:10.301Z",
         "tokens": 27125202
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "Desktop/opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T15:41:16.309Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2003291413
       }
     ]
   },
@@ -108,13 +108,29 @@
       }
     ]
   },
-  "runs": [],
+  "runs": [
+    {
+      "id": "run_23d0c31e",
+      "commentId": "7462250956",
+      "source": "smee",
+      "actor": "wr-web",
+      "instruction": "C:/Program Files/Git/sync 测试：刷新看板数据",
+      "status": "running",
+      "startedAt": "2026-12-06T18:10:22.386Z",
+      "finishedAt": null,
+      "summary": "",
+      "sessionId": null,
+      "executor": null,
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462250956",
+      "command": "zcode"
+    }
+  ],
   "control": {
     "repo": "wr-web/blog_talk",
     "issue": 34,
     "labels": [
       "board"
     ],
-    "updatedAt": null
+    "updatedAt": "2026-12-06T18:09:56Z"
   }
 }
