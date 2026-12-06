@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T21:37:40.135Z",
+  "generatedAt": "2026-12-06T21:47:40.141Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 158,
     "todaySessions": 20,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 448472655,
     "totalTokens": 3450807356,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-06T21:35:57.468Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2080901704
@@ -340,7 +340,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1805,7 +1805,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-06T21:37:46.592Z",
+    "fetchedAt": "2026-12-06T21:47:46.747Z",
     "error": null
   },
   "runs": [],
