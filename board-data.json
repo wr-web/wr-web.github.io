@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:18:50.039Z",
+  "generatedAt": "2026-12-06T18:19:07.471Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
         "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:18:49.775Z",
+        "updatedAt": "2026-12-06T18:19:05.784Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 0
       },
@@ -23,8 +23,17 @@
         "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
         "directory": "infra",
         "status": "active",
-        "updatedAt": "2026-12-06T18:18:49.223Z",
+        "updatedAt": "2026-12-06T18:19:03.164Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:19:01.334Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
       {
@@ -32,18 +41,9 @@
         "title": "GitHub Profile README 设计与生成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:18:46.576Z",
+        "updatedAt": "2026-12-06T18:18:51.424Z",
         "createdAt": "2026-12-06T17:56:26.603Z",
         "tokens": 16763169
-      },
-      {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:18:44.744Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 0
       },
       {
         "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
@@ -108,23 +108,7 @@
       }
     ]
   },
-  "runs": [
-    {
-      "id": "run_e997dc00",
-      "commentId": "7462372373",
-      "source": "smee",
-      "actor": "wr-web",
-      "instruction": "/status 启动自检",
-      "status": "running",
-      "startedAt": "2026-12-06T18:18:48.864Z",
-      "finishedAt": null,
-      "summary": "",
-      "sessionId": null,
-      "executor": null,
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462372373",
-      "command": "status"
-    }
-  ],
+  "runs": [],
   "control": {
     "repo": "wr-web/blog_talk",
     "issue": 34,
