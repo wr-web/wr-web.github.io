@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-06T18:10:02.055Z",
+  "privacy": "titles-only",
+  "zcode": {
+    "version": "",
+    "totalSessions": 141,
+    "todaySessions": 3,
+    "activeSessions": 3,
+    "todayTokens": 53455313,
+    "totalTokens": 3055790014,
+    "recent": [
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:10:01.944Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
+        "title": "GitHub Profile README 设计与生成",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:10:01.141Z",
+        "createdAt": "2026-12-06T17:56:26.603Z",
+        "tokens": 6076974
+      },
+      {
+        "id": "sess_a8f17ebc-bb96-49e6-8fc5-191070ec048d",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "Desktop/opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:08:45.801Z",
+        "createdAt": "2026-12-05T15:00:16.318Z",
+        "tokens": 71333755
+      },
+      {
+        "id": "sess_dff2cb88-c14e-46c3-a6bf-88614b663f63",
+        "title": "Reply with exactly: OK",
+        "directory": "Temp/zcode-cli-test",
+        "status": "completed",
+        "updatedAt": "2026-12-06T18:02:47.674Z",
+        "createdAt": "2026-12-06T18:02:45.657Z",
+        "tokens": 21702
+      },
+      {
+        "id": "sess_09146b82-d920-4284-8af8-ac699c9ca4be",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "Desktop/opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-06T16:33:51.305Z",
+        "createdAt": "2026-12-06T15:00:10.301Z",
+        "tokens": 27125202
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "Desktop/opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-06T15:41:16.309Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2003291413
+      }
+    ]
+  },
+  "openbot": {
+    "agents": 3,
+    "threads": 5,
+    "turns": 7,
+    "activeTurns": 0,
+    "recent": [
+      {
+        "agent": "验证助手",
+        "model": "opencode/big-pickle",
+        "title": "具身智能数据集及其采集方案验证、模拟",
+        "status": "completed",
+        "updatedAt": "2026-12-06T17:43:18.672Z"
+      },
+      {
+        "agent": "研究助理",
+        "model": "opencode/big-pickle",
+        "title": "具身智能数据集及其采集方案验证、模拟",
+        "status": "completed",
+        "updatedAt": "2026-12-06T17:42:33.673Z"
+      },
+      {
+        "agent": "验证助手",
+        "model": "opencode/big-pickle",
+        "title": "验证助手",
+        "status": "completed",
+        "updatedAt": "2026-12-06T17:36:13.142Z"
+      },
+      {
+        "agent": "研究助理",
+        "model": "opencode/big-pickle",
+        "title": "研究助理",
+        "status": "completed",
+        "updatedAt": "2026-12-06T17:34:07.213Z"
+      },
+      {
+        "agent": "浏览器助理",
+        "model": "opencode/big-pickle",
+        "title": "浏览器助理",
+        "status": "completed",
+        "updatedAt": "2026-12-06T17:30:52.761Z"
+      }
+    ]
+  },
+  "runs": [],
+  "control": {
+    "repo": "wr-web/blog_talk",
+    "issue": 34,
+    "labels": [
+      "board"
+    ],
+    "updatedAt": null
+  }
+}
