@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-06T18:23:31.114Z",
+  "generatedAt": "2026-12-06T18:25:35.679Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 146,
     "todaySessions": 8,
     "activeSessions": 5,
-    "todayTokens": 71862443,
-    "totalTokens": 3074197144,
+    "todayTokens": 80605248,
+    "totalTokens": 3082939949,
     "recent": [
       {
-        "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
-        "title": "GitHub Profile README 设计与生成",
-        "directory": "opwnclaw",
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
+        "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:23:31.044Z",
-        "createdAt": "2026-12-06T17:56:26.603Z",
-        "tokens": 24459774
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
-        "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:23:30.944Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
+        "updatedAt": "2026-12-06T18:25:32.945Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 0
       },
       {
@@ -32,17 +23,26 @@
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:23:30.894Z",
+        "updatedAt": "2026-12-06T18:25:30.711Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
       {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
-        "directory": "Ray",
+        "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
+        "title": "GitHub Profile README 设计与生成",
+        "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:23:30.001Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
+        "updatedAt": "2026-12-06T18:25:23.961Z",
+        "createdAt": "2026-12-06T17:56:26.603Z",
+        "tokens": 33202579
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:25:22.929Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 0
       },
       {
