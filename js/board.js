@@ -31,6 +31,24 @@
     }
   }
 
+  function syncPrToggle() {
+    var button = document.getElementById('board-pr-toggle');
+    if (!button) return;
+    var groups = document.querySelectorAll('.pr-group');
+    var anyClosed = Array.prototype.some.call(groups, function (group) { return !group.open; });
+    button.textContent = anyClosed ? '展开全部' : '收起全部';
+  }
+
+  var prToggle = document.getElementById('board-pr-toggle');
+  if (prToggle) {
+    prToggle.addEventListener('click', function () {
+      var groups = document.querySelectorAll('.pr-group');
+      var anyClosed = Array.prototype.some.call(groups, function (group) { return !group.open; });
+      Array.prototype.forEach.call(groups, function (group) { group.open = anyClosed; });
+      syncPrToggle();
+    });
+  }
+
   function esc(value) {
     return String(value == null ? '' : value)
       .replace(/&/g, '&amp;')
@@ -128,39 +146,76 @@
     return 'score-' + (score >= 1 && score <= 6 ? score : 0);
   }
 
-  function renderOpenclaw(o) {
-    o = o || {};
-    var prs = Array.isArray(o.prs) ? o.prs : [];
+  function renderPrRow(pr) {
+    var statusText = pr.statusText || (pr.status === 'conflict' ? '合并冲突' : pr.status === 'draft' ? '草稿' : pr.status === 'needs-proof' ? '需要 proof' : pr.status === 'waiting' ? '等待维护者' : pr.status === 'ready' ? 'ready' : 'Open');
+    var mergeText = pr.mergeable === 'clean' ? '可合并' : pr.mergeable === 'conflict' ? '冲突' : '未知';
+    var sub = [pr.priority, pr.proof ? 'proof: ' + pr.proof : ''].filter(Boolean).join(' · ');
+    return '<tr>' +
+      '<td class="pr-main"><a href="' + esc(pr.url) + '" target="_blank" rel="noopener"><span class="pr-number">#' + esc(pr.number) + '</span> ' + esc(pr.title) + '</a>' +
+      (sub ? '<span class="pr-sub">' + esc(sub) + '</span>' : '') + '</td>' +
+      '<td><span class="score-badge ' + scoreClass(pr.score) + '">' + (pr.score ? pr.score + '/6' : '—') + (pr.ratingEmoji ? ' ' + esc(pr.ratingEmoji) : '') + '</span></td>' +
+      '<td><span class="status-pill status-' + esc(pr.status) + '">' + esc(statusText) + '</span></td>' +
+      '<td><span class="merge-pill merge-' + esc(pr.mergeable) + '">' + mergeText + '</span></td>' +
+      '<td class="pr-updated">' + timeAgo(pr.updatedAt) + '</td>' +
+      '</tr>';
+  }
+
+  function normalizePullRequests(data) {
+    if (data && Array.isArray(data.projects)) return data;
+    if (data && Array.isArray(data.prs)) {
+      var scored = data.prs.filter(function (pr) { return pr.score > 0; });
+      return {
+        total: data.total || data.prs.length,
+        projectCount: 1,
+        averageScore: data.averageScore || 0,
+        scored: scored.length,
+        projects: [{
+          repo: 'openclaw/openclaw',
+          total: data.total || data.prs.length,
+          scored: scored.length,
+          averageScore: data.averageScore || 0,
+          counts: data.counts || {},
+          prs: data.prs
+        }]
+      };
+    }
+    return { total: 0, projectCount: 0, averageScore: 0, scored: 0, projects: [] };
+  }
+
+  function groupMeta(group) {
+    var bits = [group.total + ' PR'];
+    var counts = group.counts || {};
+    if (group.scored) bits.push('avg ' + group.averageScore + '/6');
+    if (counts.ready) bits.push(counts.ready + ' ready');
+    if (counts.waiting) bits.push(counts.waiting + ' waiting');
+    if (counts.needsProof) bits.push(counts.needsProof + ' needs proof');
+    if (counts.conflict) bits.push(counts.conflict + ' conflict');
+    if (counts.draft) bits.push(counts.draft + ' draft');
+    if (counts.changes) bits.push(counts.changes + ' changes');
+    return bits.join(' · ');
+  }
+
+  function renderPullRequests(raw) {
+    var data = normalizePullRequests(raw);
     var note = document.getElementById('board-pr-note');
     if (note) {
-      if (o.error) note.textContent = '读取失败';
-      else if (!prs.length) note.textContent = '暂无 open PR';
-      else {
-        var counts = o.counts || {};
-        note.textContent = prs.length + ' 个 open · 平均 ' + (o.averageScore || 0) + '/6 · ' +
-          (counts.ready || 0) + ' ready / ' + (counts.waiting || 0) + ' waiting / ' +
-          (counts.needsProof || 0) + ' needs proof' +
-          (counts.conflict ? ' / ' + counts.conflict + ' conflict' : '');
-      }
+      if (data.error) note.textContent = '读取失败';
+      else if (!data.projects.length) note.textContent = '暂无 open PR';
+      else note.textContent = data.total + ' 个 open · ' + data.projectCount + ' 个项目 · ' +
+        data.scored + ' 个有评分 · 平均 ' + data.averageScore + '/6';
     }
-    if (o.error) return '<div class="board-error">PR 数据读取失败：' + esc(o.error) + '</div>';
-    if (!prs.length) return '<div class="board-empty">还没有 openclaw PR。</div>';
+    if (data.error) return '<div class="board-error">PR 数据读取失败：' + esc(data.error) + '</div>';
+    if (!data.projects.length) return '<div class="board-empty">还没有 open PR。</div>';
 
-    var rows = prs.map(function (pr) {
-      var statusText = pr.statusText || (pr.status === 'conflict' ? '冲突' : pr.status === 'draft' ? '草稿' : pr.status === 'needs-proof' ? '需要 proof' : '未知');
-      var mergeText = pr.mergeable === 'clean' ? '可合并' : pr.mergeable === 'conflict' ? '冲突' : '未知';
-      var sub = [pr.priority, pr.proof ? 'proof: ' + pr.proof : ''].filter(Boolean).join(' · ');
-      return '<tr>' +
-        '<td class="pr-main"><a href="' + esc(pr.url) + '" target="_blank" rel="noopener"><span class="pr-number">#' + esc(pr.number) + '</span> ' + esc(pr.title) + '</a>' +
-        (sub ? '<span class="pr-sub">' + esc(sub) + '</span>' : '') + '</td>' +
-        '<td><span class="score-badge ' + scoreClass(pr.score) + '">' + (pr.score ? pr.score + '/6' : '—') + (pr.ratingEmoji ? ' ' + esc(pr.ratingEmoji) : '') + '</span></td>' +
-        '<td><span class="status-pill status-' + esc(pr.status) + '">' + esc(statusText) + '</span></td>' +
-        '<td><span class="merge-pill merge-' + esc(pr.mergeable) + '">' + mergeText + '</span></td>' +
-        '<td class="pr-updated">' + timeAgo(pr.updatedAt) + '</td>' +
-        '</tr>';
+    return data.projects.map(function (group) {
+      var rows = group.prs.map(renderPrRow).join('');
+      var open = group.repo === 'openclaw/openclaw' ? ' open' : '';
+      return '<details class="pr-group"' + open + '>' +
+        '<summary><span class="pr-repo">' + esc(group.repo) + '</span><span class="pr-group-meta">' + esc(groupMeta(group)) + '</span></summary>' +
+        '<div class="pr-table-wrap"><table class="pr-table"><thead><tr><th>PR</th><th>分数</th><th>状态</th><th>合并</th><th>更新</th></tr></thead><tbody>' +
+        rows + '</tbody></table></div>' +
+        '</details>';
     }).join('');
-
-    return '<table class="pr-table"><thead><tr><th>PR</th><th>分数</th><th>状态</th><th>合并</th><th>更新</th></tr></thead><tbody>' + rows + '</tbody></table>';
   }
 
   function renderControl() {
@@ -209,7 +264,20 @@
     if (zcode) zcode.innerHTML = '<div class="card-top"><span class="dot dot-zcode"></span><h2>ZCode</h2></div>' + renderZcode(data.zcode);
     if (openbot) openbot.innerHTML = '<div class="card-top"><span class="dot dot-openbot"></span><h2>OpenBot</h2></div>' + renderOpenbot(data.openbot);
     var prs = document.getElementById('board-prs');
-    if (prs) prs.innerHTML = renderOpenclaw(data.openclaw);
+    if (prs) {
+      var openRepos = Array.prototype.map.call(
+        prs.querySelectorAll('.pr-group[open] .pr-repo'),
+        function (el) { return el.textContent; }
+      );
+      prs.innerHTML = renderPullRequests(data.pullRequests || data.openclaw);
+      if (openRepos.length) {
+        Array.prototype.forEach.call(prs.querySelectorAll('.pr-group'), function (group) {
+          var repo = group.querySelector('.pr-repo');
+          if (repo && openRepos.indexOf(repo.textContent) >= 0) group.open = true;
+        });
+      }
+      syncPrToggle();
+    }
     var runs = document.getElementById('board-runs');
     if (runs) runs.innerHTML = renderRuns(data.runs);
     var runsNote = document.getElementById('board-runs-note');
