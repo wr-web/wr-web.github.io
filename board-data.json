@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T18:13:19.150Z",
+  "generatedAt": "2026-12-06T18:14:22.243Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 143,
     "todaySessions": 5,
-    "activeSessions": 5,
+    "activeSessions": 4,
     "todayTokens": 64165838,
     "totalTokens": 3066500539,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:13:18.720Z",
+        "updatedAt": "2026-12-06T18:14:09.043Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
@@ -49,7 +49,7 @@
         "id": "sess_a8f17ebc-bb96-49e6-8fc5-191070ec048d",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "Desktop/opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-06T18:08:45.801Z",
         "createdAt": "2026-12-05T15:00:16.318Z",
         "tokens": 71333755
@@ -110,6 +110,21 @@
   },
   "runs": [
     {
+      "id": "run_ee68c5d6",
+      "commentId": "7462295541",
+      "source": "poll",
+      "actor": "wr-web",
+      "instruction": "/status 轮询兜底测试",
+      "status": "running",
+      "startedAt": "2026-12-06T18:14:20.768Z",
+      "finishedAt": null,
+      "summary": "",
+      "sessionId": null,
+      "executor": null,
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462295541",
+      "command": "status"
+    },
+    {
       "id": "run_7c19b9c5",
       "commentId": "7462283083",
       "source": "smee",
@@ -163,6 +178,6 @@
     "labels": [
       "board"
     ],
-    "updatedAt": "2026-12-06T18:12:00Z"
+    "updatedAt": "2026-12-06T18:13:24Z"
   }
 }
