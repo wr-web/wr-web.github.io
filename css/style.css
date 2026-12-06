@@ -422,6 +422,47 @@ button { font: inherit; }
 .status-error { background: var(--red); }
 .status-idle { background: var(--faint); }
 .board-panel { margin-bottom: 16px; }
+.pr-panel { padding-bottom: 12px; }
+.pr-table-wrap { overflow-x: auto; margin: 0 -6px; }
+.pr-table { width: 100%; min-width: 650px; border-collapse: collapse; }
+.pr-table th {
+  padding: 0 10px 8px;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 400;
+  text-align: left;
+  white-space: nowrap;
+}
+.pr-table td { padding: 11px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.pr-main { min-width: 300px; }
+.pr-main a { display: block; font-size: 13.5px; line-height: 1.4; }
+.pr-number { color: var(--accent); font-family: var(--mono); font-size: 11.5px; margin-right: 5px; }
+.pr-sub { display: block; margin-top: 4px; color: var(--faint); font-family: var(--mono); font-size: 10px; }
+.score-badge, .status-pill, .merge-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.score-1 { color: var(--red); border-color: color-mix(in srgb, var(--red) 35%, var(--line)); }
+.score-2 { color: #b5762a; border-color: #b5762a55; }
+.score-3 { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, var(--line)); }
+.score-4 { color: #4f7f9e; border-color: #4f7f9e55; }
+.score-5 { color: var(--green); border-color: color-mix(in srgb, var(--green) 35%, var(--line)); }
+.score-6 { color: #7a5aa6; border-color: #7a5aa655; }
+.status-ready { color: var(--green); border-color: color-mix(in srgb, var(--green) 35%, var(--line)); }
+.status-waiting { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, var(--line)); }
+.status-needs-proof, .status-conflict { color: var(--red); border-color: color-mix(in srgb, var(--red) 35%, var(--line)); }
+.status-draft, .status-unknown { color: var(--muted); }
+.merge-clean { color: var(--green); border-color: color-mix(in srgb, var(--green) 35%, var(--line)); }
+.merge-conflict { color: var(--red); border-color: color-mix(in srgb, var(--red) 35%, var(--line)); }
+.merge-unknown { color: var(--faint); }
+.pr-updated { color: var(--faint); font-family: var(--mono); font-size: 10.5px; white-space: nowrap; }
 .panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
 .panel-head h2 { margin: 0; font-family: var(--serif); font-size: 19px; }
 .panel-note { color: var(--faint); font-size: 11.5px; }

@@ -124,6 +124,45 @@
     }).join('');
   }
 
+  function scoreClass(score) {
+    return 'score-' + (score >= 1 && score <= 6 ? score : 0);
+  }
+
+  function renderOpenclaw(o) {
+    o = o || {};
+    var prs = Array.isArray(o.prs) ? o.prs : [];
+    var note = document.getElementById('board-pr-note');
+    if (note) {
+      if (o.error) note.textContent = '读取失败';
+      else if (!prs.length) note.textContent = '暂无 open PR';
+      else {
+        var counts = o.counts || {};
+        note.textContent = prs.length + ' 个 open · 平均 ' + (o.averageScore || 0) + '/6 · ' +
+          (counts.ready || 0) + ' ready / ' + (counts.waiting || 0) + ' waiting / ' +
+          (counts.needsProof || 0) + ' needs proof' +
+          (counts.conflict ? ' / ' + counts.conflict + ' conflict' : '');
+      }
+    }
+    if (o.error) return '<div class="board-error">PR 数据读取失败：' + esc(o.error) + '</div>';
+    if (!prs.length) return '<div class="board-empty">还没有 openclaw PR。</div>';
+
+    var rows = prs.map(function (pr) {
+      var statusText = pr.statusText || (pr.status === 'conflict' ? '冲突' : pr.status === 'draft' ? '草稿' : pr.status === 'needs-proof' ? '需要 proof' : '未知');
+      var mergeText = pr.mergeable === 'clean' ? '可合并' : pr.mergeable === 'conflict' ? '冲突' : '未知';
+      var sub = [pr.priority, pr.proof ? 'proof: ' + pr.proof : ''].filter(Boolean).join(' · ');
+      return '<tr>' +
+        '<td class="pr-main"><a href="' + esc(pr.url) + '" target="_blank" rel="noopener"><span class="pr-number">#' + esc(pr.number) + '</span> ' + esc(pr.title) + '</a>' +
+        (sub ? '<span class="pr-sub">' + esc(sub) + '</span>' : '') + '</td>' +
+        '<td><span class="score-badge ' + scoreClass(pr.score) + '">' + (pr.score ? pr.score + '/6' : '—') + (pr.ratingEmoji ? ' ' + esc(pr.ratingEmoji) : '') + '</span></td>' +
+        '<td><span class="status-pill status-' + esc(pr.status) + '">' + esc(statusText) + '</span></td>' +
+        '<td><span class="merge-pill merge-' + esc(pr.mergeable) + '">' + mergeText + '</span></td>' +
+        '<td class="pr-updated">' + timeAgo(pr.updatedAt) + '</td>' +
+        '</tr>';
+    }).join('');
+
+    return '<table class="pr-table"><thead><tr><th>PR</th><th>分数</th><th>状态</th><th>合并</th><th>更新</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  }
+
   function renderControl() {
     var labels = document.getElementById('board-labels');
     var commands = document.getElementById('board-commands');
@@ -169,6 +208,8 @@
     var openbot = document.querySelector('[data-card="openbot"]');
     if (zcode) zcode.innerHTML = '<div class="card-top"><span class="dot dot-zcode"></span><h2>ZCode</h2></div>' + renderZcode(data.zcode);
     if (openbot) openbot.innerHTML = '<div class="card-top"><span class="dot dot-openbot"></span><h2>OpenBot</h2></div>' + renderOpenbot(data.openbot);
+    var prs = document.getElementById('board-prs');
+    if (prs) prs.innerHTML = renderOpenclaw(data.openclaw);
     var runs = document.getElementById('board-runs');
     if (runs) runs.innerHTML = renderRuns(data.runs);
     var runsNote = document.getElementById('board-runs-note');
