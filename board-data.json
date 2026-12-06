@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-06T18:27:53.114Z",
+  "generatedAt": "2026-12-06T18:28:09.644Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 147,
     "todaySessions": 9,
-    "activeSessions": 5,
+    "activeSessions": 6,
     "todayTokens": 80629684,
     "totalTokens": 3082964385,
     "recent": [
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:28:09.289Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:28:07.271Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
+        "tokens": 0
+      },
       {
         "id": "sess_77db9393-719b-4bf3-ae72-67d11c5d3aa0",
         "title": "看板触发的 ZCode 会话",
@@ -17,15 +35,6 @@
         "updatedAt": "2026-12-06T18:27:52.706Z",
         "createdAt": "2026-12-06T18:27:49.380Z",
         "tokens": 24436
-      },
-      {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:27:42.987Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 0
       },
       {
         "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
@@ -52,15 +61,6 @@
         "status": "active",
         "updatedAt": "2026-12-06T18:26:09.402Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-06T18:22:45.744Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       }
     ]
@@ -108,24 +108,7 @@
       }
     ]
   },
-  "runs": [
-    {
-      "id": "run_ecc596d2",
-      "commentId": "7462504388",
-      "source": "smee",
-      "actor": "wr-web",
-      "instruction": "只回复一句：“最终启动环境测试成功”。不要调用任何工具，不要读写文件。",
-      "status": "done",
-      "startedAt": "2026-12-06T18:27:46.801Z",
-      "finishedAt": "2026-12-06T18:27:53.106Z",
-      "summary": "最终启动环境测试成功",
-      "sessionId": "sess_77db9393-719b-4bf3-ae72-67d11c5d3aa0",
-      "executor": "zcode",
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462504388",
-      "command": "zcode",
-      "traceId": "33a36b3b-eaa9-40c5-9764-947037b6a29b"
-    }
-  ],
+  "runs": [],
   "control": {
     "repo": "wr-web/blog_talk",
     "issue": 34,
