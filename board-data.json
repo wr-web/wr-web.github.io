@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-06T18:20:10.321Z",
+  "generatedAt": "2026-12-06T18:23:31.114Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 146,
     "todaySessions": 8,
     "activeSessions": 5,
-    "todayTokens": 64165838,
-    "totalTokens": 3066500539,
+    "todayTokens": 71862443,
+    "totalTokens": 3074197144,
     "recent": [
       {
         "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
         "title": "GitHub Profile README 设计与生成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:20:09.658Z",
+        "updatedAt": "2026-12-06T18:23:31.044Z",
         "createdAt": "2026-12-06T17:56:26.603Z",
-        "tokens": 16763169
+        "tokens": 24459774
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:23:30.944Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 0
       },
       {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:20:09.155Z",
+        "updatedAt": "2026-12-06T18:23:30.894Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:20:06.239Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       },
       {
@@ -41,17 +41,17 @@
         "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
         "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:20:00.210Z",
+        "updatedAt": "2026-12-06T18:23:30.001Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 0
       },
       {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
-        "directory": "infra",
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
+        "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:49.809Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
+        "updatedAt": "2026-12-06T18:22:45.744Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       },
       {
@@ -113,8 +113,9 @@
     "repo": "wr-web/blog_talk",
     "issue": 34,
     "labels": [
-      "board"
+      "board",
+      "focus:zcode"
     ],
-    "updatedAt": "2026-12-06T18:19:06Z"
+    "updatedAt": "2026-12-06T18:21:12Z"
   }
 }
