@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:19:12.548Z",
+  "generatedAt": "2026-12-06T18:20:10.321Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,30 +10,21 @@
     "totalTokens": 3066500539,
     "recent": [
       {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
-        "directory": "Ray",
+        "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
+        "title": "GitHub Profile README 设计与生成",
+        "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:12.363Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 0
+        "updatedAt": "2026-12-06T18:20:09.658Z",
+        "createdAt": "2026-12-06T17:56:26.603Z",
+        "tokens": 16763169
       },
       {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:11.947Z",
+        "updatedAt": "2026-12-06T18:20:09.155Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
-        "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-06T18:19:11.699Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 0
       },
       {
@@ -41,18 +32,27 @@
         "title": "用你积累下来的经验去给 ROS2 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一次。 可能有一...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-06T18:19:10.223Z",
+        "updatedAt": "2026-12-06T18:20:06.239Z",
         "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 0
       },
       {
-        "id": "sess_585be372-9726-4ce2-8bc4-138286488a4a",
-        "title": "GitHub Profile README 设计与生成",
-        "directory": "opwnclaw",
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
+        "directory": "Ray",
         "status": "active",
-        "updatedAt": "2026-12-06T18:18:51.424Z",
-        "createdAt": "2026-12-06T17:56:26.603Z",
-        "tokens": 16763169
+        "updatedAt": "2026-12-06T18:20:00.210Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "用你积累下来的经验去给 SGLang/vllm 等与具身相关的的 issue 提 pr，也建立两个自动化，12 一...",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:19:49.809Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 0
       },
       {
         "id": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
@@ -115,6 +115,6 @@
     "labels": [
       "board"
     ],
-    "updatedAt": "2026-12-06T18:15:33Z"
+    "updatedAt": "2026-12-06T18:19:06Z"
   }
 }
