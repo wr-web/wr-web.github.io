@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-06T18:14:22.243Z",
+  "generatedAt": "2026-12-06T18:15:35.105Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 143,
-    "todaySessions": 5,
-    "activeSessions": 4,
+    "totalSessions": 144,
+    "todaySessions": 6,
+    "activeSessions": 5,
     "todayTokens": 64165838,
     "totalTokens": 3066500539,
     "recent": [
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "用你积累下来的经验去给 Ray Data 的 issue 提 pr，也建立两个自动化，12 一次",
+        "directory": "Desktop/Ray",
+        "status": "active",
+        "updatedAt": "2026-12-06T18:15:35.001Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 0
+      },
       {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
         "title": "改造 wr-web 看板与本地 webhook 集成",
         "directory": "Desktop/opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-06T18:14:09.043Z",
+        "updatedAt": "2026-12-06T18:15:31.962Z",
         "createdAt": "2026-12-06T18:00:38.649Z",
         "tokens": 0
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-06T18:08:45.801Z",
         "createdAt": "2026-12-05T15:00:16.318Z",
         "tokens": 71333755
-      },
-      {
-        "id": "sess_dff2cb88-c14e-46c3-a6bf-88614b663f63",
-        "title": "Reply with exactly: OK",
-        "directory": "Temp/zcode-cli-test",
-        "status": "completed",
-        "updatedAt": "2026-12-06T18:02:47.674Z",
-        "createdAt": "2026-12-06T18:02:45.657Z",
-        "tokens": 21702
       }
     ]
   },
@@ -108,70 +108,7 @@
       }
     ]
   },
-  "runs": [
-    {
-      "id": "run_ee68c5d6",
-      "commentId": "7462295541",
-      "source": "poll",
-      "actor": "wr-web",
-      "instruction": "/status 轮询兜底测试",
-      "status": "running",
-      "startedAt": "2026-12-06T18:14:20.768Z",
-      "finishedAt": null,
-      "summary": "",
-      "sessionId": null,
-      "executor": null,
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462295541",
-      "command": "status"
-    },
-    {
-      "id": "run_7c19b9c5",
-      "commentId": "7462283083",
-      "source": "smee",
-      "actor": "wr-web",
-      "instruction": "只回复一句：“看板触发测试成功”。不要调用任何工具，不要读写文件。",
-      "status": "done",
-      "startedAt": "2026-12-06T18:12:36.380Z",
-      "finishedAt": "2026-12-06T18:12:41.667Z",
-      "summary": "看板触发测试成功",
-      "sessionId": "sess_1dbcfbcd-1a4a-4de2-866a-bf5e6667ea97",
-      "executor": "zcode",
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462283083",
-      "command": "zcode",
-      "traceId": "7e41084a-c37f-487d-a57e-069296de11f0"
-    },
-    {
-      "id": "run_8cca18f3",
-      "commentId": "7462272700",
-      "source": "smee",
-      "actor": "wr-web",
-      "instruction": "/sync 测试：刷新看板数据",
-      "status": "done",
-      "startedAt": "2026-12-06T18:11:53.979Z",
-      "finishedAt": "2026-12-06T18:12:00.503Z",
-      "summary": "ZCode 4 个今日会话 / 4 个进行中；OpenBot 3 个 agent / 7 个 turn。",
-      "sessionId": null,
-      "executor": null,
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462272700",
-      "command": "sync"
-    },
-    {
-      "id": "run_23d0c31e",
-      "commentId": "7462250956",
-      "source": "smee",
-      "actor": "wr-web",
-      "instruction": "C:/Program Files/Git/sync 测试：刷新看板数据",
-      "status": "error",
-      "startedAt": "2026-12-06T18:10:22.386Z",
-      "finishedAt": "2026-12-06T18:11:43.952Z",
-      "summary": "ZCode failed (exit 1): (no output)",
-      "sessionId": null,
-      "executor": null,
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7462250956",
-      "command": "zcode",
-      "error": "ZCode failed (exit 1): (no output)"
-    }
-  ],
+  "runs": [],
   "control": {
     "repo": "wr-web/blog_talk",
     "issue": 34,
