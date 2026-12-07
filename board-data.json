@@ -1,19 +1,37 @@
 {
-  "generatedAt": "2026-12-07T21:27:41.186Z",
+  "generatedAt": "2026-12-07T21:37:41.187Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 167,
     "todaySessions": 1,
     "activeSessions": 1,
-    "todayTokens": 13868926,
-    "totalTokens": 3690544180,
+    "todayTokens": 21967267,
+    "totalTokens": 3698642521,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-07T21:37:01.151Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2161078646
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "completed",
+        "updatedAt": "2026-12-07T21:31:27.055Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 72780123
+      },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-07T21:26:24.849Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
         "tokens": 44998537
@@ -37,15 +55,6 @@
         "tokens": 982018
       },
       {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-07T18:36:32.886Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2155982164
-      },
-      {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
         "title": "Ray PR 维护 loop（每12小时一次）",
         "directory": "Ray",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T15:56:04.767Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 788129
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-07T15:53:15.169Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 14884581
       }
     ]
   },
@@ -636,7 +636,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1899,7 +1899,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T21:27:47.094Z",
+    "fetchedAt": "2026-12-07T21:37:48.106Z",
     "error": null
   },
   "runs": [
