@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:17:40.701Z",
+  "generatedAt": "2026-12-07T11:27:40.701Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 161,
     "todaySessions": 23,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 572210778,
     "totalTokens": 3574545479,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_fd1aabf7-fc63-49da-b9b8-2112156e45a8",
         "title": "看板触发的 ZCode 会话",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-07T11:15:35.350Z",
         "createdAt": "2026-12-07T11:08:23.529Z",
         "tokens": 5023609
@@ -1282,7 +1282,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1843,7 +1843,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T11:17:48.586Z",
+    "fetchedAt": "2026-12-07T11:27:48.196Z",
     "error": null
   },
   "runs": [
