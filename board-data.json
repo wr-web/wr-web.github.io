@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T06:47:40.523Z",
+  "generatedAt": "2026-12-07T06:57:40.528Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 159,
     "todaySessions": 21,
-    "activeSessions": 0,
-    "todayTokens": 542087048,
-    "totalTokens": 3544421749,
+    "activeSessions": 1,
+    "todayTokens": 553188617,
+    "totalTokens": 3555523318,
     "recent": [
       {
         "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
         "title": "每12小时一次：具身智能项目 issue→PR 自动化",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-07T06:41:33.452Z",
+        "status": "active",
+        "updatedAt": "2026-12-07T06:55:34.449Z",
         "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 60122
+        "tokens": 11161691
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -1843,7 +1843,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T06:47:50.365Z",
+    "fetchedAt": "2026-12-07T06:57:47.789Z",
     "error": null
   },
   "runs": [],
