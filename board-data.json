@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T08:17:40.571Z",
+  "generatedAt": "2026-12-07T08:27:40.582Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 159,
     "todaySessions": 21,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 553188617,
     "totalTokens": 3555523318,
     "recent": [
+      {
+        "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
+        "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-07T08:27:34.504Z",
+        "createdAt": "2026-12-06T19:01:51.683Z",
+        "tokens": 28636198
+      },
       {
         "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
         "title": "每12小时一次：具身智能项目 issue→PR 自动化",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T06:01:21.274Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 401331
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-07T04:12:31.985Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 38073634
       }
     ]
   },
@@ -1282,7 +1282,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1843,7 +1843,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T08:17:48.242Z",
+    "fetchedAt": "2026-12-07T08:27:48.445Z",
     "error": null
   },
   "runs": [],
