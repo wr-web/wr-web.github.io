@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T08:27:40.582Z",
+  "generatedAt": "2026-12-07T08:37:40.583Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 159,
     "todaySessions": 21,
-    "activeSessions": 1,
-    "todayTokens": 553188617,
-    "totalTokens": 3555523318,
+    "activeSessions": 0,
+    "todayTokens": 563115012,
+    "totalTokens": 3565449713,
     "recent": [
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-07T08:27:34.504Z",
+        "status": "completed",
+        "updatedAt": "2026-12-07T08:28:08.352Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
-        "tokens": 28636198
+        "tokens": 38562593
       },
       {
         "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
@@ -580,7 +580,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1843,7 +1843,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T08:27:48.445Z",
+    "fetchedAt": "2026-12-07T08:37:46.454Z",
     "error": null
   },
   "runs": [],
