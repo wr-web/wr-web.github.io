@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:27:41.137Z",
+  "generatedAt": "2026-12-07T20:37:41.141Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -172,6 +172,24 @@
         "prs": [
           {
             "repo": "openclaw/openclaw",
+            "number": 214210,
+            "title": "fix(discord): advertise availableTags on channel-edit",
+            "url": "https://github.com/openclaw/openclaw/pull/214210",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-06T19:36:06Z",
+            "updatedAt": "2026-12-07T20:30:49Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 205730,
             "title": "fix(cron): keep scheduled session turns going after a configured send",
             "url": "https://github.com/openclaw/openclaw/pull/205730",
@@ -205,24 +223,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-06T19:44:05Z",
             "updatedAt": "2026-12-06T21:27:56Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214210,
-            "title": "fix(discord): advertise availableTags on channel-edit",
-            "url": "https://github.com/openclaw/openclaw/pull/214210",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-06T19:36:06Z",
-            "updatedAt": "2026-12-06T19:58:10Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -636,7 +636,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1338,7 +1338,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1899,7 +1899,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T20:27:49.315Z",
+    "fetchedAt": "2026-12-07T20:37:48.432Z",
     "error": null
   },
   "runs": [
