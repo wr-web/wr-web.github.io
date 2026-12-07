@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T00:27:40.258Z",
+  "generatedAt": "2026-12-07T00:37:40.263Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 158,
     "todaySessions": 20,
-    "activeSessions": 0,
-    "todayTokens": 448472655,
-    "totalTokens": 3450807356,
+    "activeSessions": 1,
+    "todayTokens": 461556381,
+    "totalTokens": 3463891082,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T21:35:57.468Z",
+        "status": "active",
+        "updatedAt": "2026-12-07T00:36:06.369Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2080901704
+        "tokens": 2093985430
       },
       {
         "id": "sess_11e43cc7-37f4-4dad-8a77-206f753d8261",
@@ -542,7 +542,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1805,7 +1805,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T00:27:46.923Z",
+    "fetchedAt": "2026-12-07T00:37:46.175Z",
     "error": null
   },
   "runs": [],
