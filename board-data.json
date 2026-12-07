@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T13:48:00.702Z",
+  "generatedAt": "2026-12-07T13:57:40.823Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 165,
     "todaySessions": 27,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 587677125,
     "totalTokens": 3590011826,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_93758710-f644-4ccf-a51b-57d40f9c1283",
         "title": "看板触发的 ZCode 会话",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-07T13:48:00.459Z",
         "createdAt": "2026-12-07T13:44:18.159Z",
         "tokens": 2559537
@@ -160,7 +160,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -178,7 +178,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -484,13 +484,13 @@
             "ratingEmoji": "🦪",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-07T13:47:17Z"
+            "updatedAt": "2026-12-07T13:48:03Z"
           }
         ]
       },
@@ -1861,7 +1861,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T13:48:07.967Z",
+    "fetchedAt": "2026-12-07T13:57:47.117Z",
     "error": null
   },
   "runs": [
@@ -1953,6 +1953,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-07T13:44:05Z"
+    "updatedAt": "2026-12-07T13:48:13Z"
   }
 }
