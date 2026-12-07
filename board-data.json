@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:07:40.966Z",
+  "generatedAt": "2026-12-07T17:17:40.976Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -114,7 +114,7 @@
     "averageScore": 0,
     "scored": 0,
     "projects": [],
-    "fetchedAt": "2026-12-07T17:07:40.996Z",
+    "fetchedAt": "2026-12-07T17:17:40.979Z",
     "error": "gh: HTTP 502"
   },
   "runs": [
