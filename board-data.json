@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T13:43:54.682Z",
+  "generatedAt": "2026-12-07T13:48:00.702Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 164,
-    "todaySessions": 26,
-    "activeSessions": 0,
-    "todayTokens": 585117588,
-    "totalTokens": 3587452289,
+    "totalSessions": 165,
+    "todaySessions": 27,
+    "activeSessions": 1,
+    "todayTokens": 587677125,
+    "totalTokens": 3590011826,
     "recent": [
+      {
+        "id": "sess_93758710-f644-4ccf-a51b-57d40f9c1283",
+        "title": "看板触发的 ZCode 会话",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-07T13:48:00.459Z",
+        "createdAt": "2026-12-07T13:44:18.159Z",
+        "tokens": 2559537
+      },
       {
         "id": "sess_23da324a-fb99-4942-8834-00651126c39c",
         "title": "看板触发的 ZCode 会话",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T11:15:35.350Z",
         "createdAt": "2026-12-07T11:08:23.529Z",
         "tokens": 5023609
-      },
-      {
-        "id": "sess_3bce0da8-3823-4c30-ba7d-6c757f4b1d58",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-07T09:02:39.237Z",
-        "createdAt": "2026-12-07T09:00:18.623Z",
-        "tokens": 338434
       }
     ]
   },
@@ -111,19 +111,19 @@
   "pullRequests": {
     "total": 57,
     "projectCount": 36,
-    "averageScore": 4.3,
+    "averageScore": 4.35,
     "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 20,
-        "averageScore": 4.3,
+        "averageScore": 4.35,
         "latestCreatedAt": "2026-12-07T12:48:12.000Z",
         "counts": {
           "ready": 11,
-          "waiting": 8,
-          "needsProof": 1,
+          "waiting": 9,
+          "needsProof": 0,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -142,7 +142,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -196,7 +196,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -232,7 +232,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -250,7 +250,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -268,7 +268,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -479,18 +479,18 @@
             "number": 214815,
             "title": "fix(node): prune superseded node runtime releases after activation",
             "url": "https://github.com/openclaw/openclaw/pull/214815",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
             "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
-            "proof": "",
+            "proof": "sufficient",
             "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-07T13:42:06Z"
+            "updatedAt": "2026-12-07T13:47:17Z"
           }
         ]
       },
@@ -1300,7 +1300,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1861,7 +1861,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T13:44:01.938Z",
+    "fetchedAt": "2026-12-07T13:48:07.967Z",
     "error": null
   },
   "runs": [
@@ -1871,13 +1871,15 @@
       "source": "smee",
       "actor": "wr-web",
       "instruction": "ray data、sglang、vllm、ros 等项目可以多找一些 issue 做\n\n请你改进一下自动化",
-      "status": "queued",
+      "status": "done",
       "startedAt": "2026-12-07T13:14:23.682Z",
-      "finishedAt": null,
-      "summary": "",
-      "sessionId": null,
-      "executor": null,
-      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7483161675"
+      "finishedAt": "2026-12-07T13:48:00.696Z",
+      "summary": "已改进 5 条项目自动化，并经数据库回读确认：\n\n**做了什么**\n- Ray Data、SGLang/vLLM、ROS2、具身智能、Ray PR 维护：节奏 12h→6h，分钟错开（15:20/15:30/15:40/15:50/15:55 起，之后每 6h）。\n- 每轮先广泛扫描：Ray/具身至少 30 个、infra 每仓库至少 15 个 issue，优先 72h 内新 issue；候选池至少 5 条（含 TV、跳过原因）写到各 workspace，下一轮可直接复用，避免空转。\n- 每轮最多 2 个 PR（同一仓库 1 个，WIP 上限 3）；TV≥7、证据门、三查所有权、merged/closed 查重、Wang Rui 身份等原规则保留。\n- 修了两个实际问题：ROS2 的 cron 是每小时（和标题/提示词矛盾）已改正；Ray Data 与 Ray 维护原来同时触发、锁冲突浪费一轮，现已错开，锁被占时改为只读扫描并写候选池。\n- vLLM 按仓库 AGENTS.md 仍不许自动 push/开 PR，但每轮候选从 1 个提升到 2 个，扫描范围扩到核心 Python/API。…",
+      "sessionId": "sess_93758710-f644-4ccf-a51b-57d40f9c1283",
+      "executor": "zcode",
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7483161675",
+      "command": "zcode",
+      "traceId": "4d7ff531-3ec0-48f2-af79-762d094b8289"
     },
     {
       "id": "run_c141296f",
@@ -1951,6 +1953,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-07T13:14:23Z"
+    "updatedAt": "2026-12-07T13:44:05Z"
   }
 }
