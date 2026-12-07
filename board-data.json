@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T14:57:40.869Z",
+  "generatedAt": "2026-12-07T15:07:40.877Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 165,
-    "todaySessions": 27,
-    "activeSessions": 0,
+    "totalSessions": 166,
+    "todaySessions": 28,
+    "activeSessions": 1,
     "todayTokens": 587677125,
     "totalTokens": 3590011826,
     "recent": [
+      {
+        "id": "sess_203a354a-604c-4750-a2ef-42da589a1411",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-07T15:06:27.746Z",
+        "createdAt": "2026-12-07T15:00:08.665Z",
+        "tokens": 0
+      },
       {
         "id": "sess_93758710-f644-4ccf-a51b-57d40f9c1283",
         "title": "看板触发的 ZCode 会话",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T12:29:41.276Z",
         "createdAt": "2026-12-07T11:59:40.150Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_fd1aabf7-fc63-49da-b9b8-2112156e45a8",
-        "title": "看板触发的 ZCode 会话",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-07T11:15:35.350Z",
-        "createdAt": "2026-12-07T11:08:23.529Z",
-        "tokens": 5023609
       }
     ]
   },
@@ -598,7 +598,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1300,7 +1300,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1861,7 +1861,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T14:57:47.215Z",
+    "fetchedAt": "2026-12-07T15:07:51.282Z",
     "error": null
   },
   "runs": [
