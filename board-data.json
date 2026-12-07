@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T09:37:40.627Z",
+  "generatedAt": "2026-12-07T09:47:40.629Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 160,
     "todaySessions": 22,
-    "activeSessions": 1,
-    "todayTokens": 563453446,
-    "totalTokens": 3565788147,
+    "activeSessions": 0,
+    "todayTokens": 567187169,
+    "totalTokens": 3569521870,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-07T09:37:27.708Z",
+        "status": "completed",
+        "updatedAt": "2026-12-07T09:40:40.564Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2134320620
+        "tokens": 2138054343
       },
       {
         "id": "sess_3bce0da8-3823-4c30-ba7d-6c757f4b1d58",
@@ -198,7 +198,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -216,7 +216,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -234,7 +234,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -252,7 +252,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -270,7 +270,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -288,7 +288,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -306,7 +306,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -468,7 +468,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P3",
@@ -548,7 +548,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-06T18:46:42Z",
-            "updatedAt": "2026-12-06T19:01:50Z"
+            "updatedAt": "2026-12-07T09:47:03Z"
           }
         ]
       },
@@ -580,7 +580,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1282,7 +1282,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1843,7 +1843,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T09:37:52.283Z",
+    "fetchedAt": "2026-12-07T09:47:49.865Z",
     "error": null
   },
   "runs": [],
