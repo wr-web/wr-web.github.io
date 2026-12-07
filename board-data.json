@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T02:57:40.344Z",
+  "generatedAt": "2026-12-07T03:07:40.345Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 158,
-    "todaySessions": 20,
-    "activeSessions": 0,
+    "totalSessions": 159,
+    "todaySessions": 21,
+    "activeSessions": 1,
     "todayTokens": 461556381,
     "totalTokens": 3463891082,
     "recent": [
+      {
+        "id": "sess_957f4d15-2f54-4158-90ce-714fdc658a6c",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-07T03:05:48.394Z",
+        "createdAt": "2026-12-07T03:00:09.774Z",
+        "tokens": 0
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-06T19:52:14.661Z",
         "createdAt": "2026-12-06T19:49:58.190Z",
         "tokens": 290044
-      },
-      {
-        "id": "sess_5f68138e-c7bf-4109-9e19-12a7e2bb27db",
-        "title": "升级 openclaw issue 循环 prompt 质量门",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-06T19:50:18.669Z",
-        "createdAt": "2026-12-06T19:50:00.791Z",
-        "tokens": 165558
       }
     ]
   },
@@ -358,7 +358,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1805,7 +1805,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T02:57:50.292Z",
+    "fetchedAt": "2026-12-07T03:07:46.692Z",
     "error": null
   },
   "runs": [],
