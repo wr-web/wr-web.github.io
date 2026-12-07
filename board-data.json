@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-07T15:37:40.898Z",
+  "generatedAt": "2026-12-07T15:47:40.905Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 166,
     "todaySessions": 28,
-    "activeSessions": 3,
-    "todayTokens": 628731185,
-    "totalTokens": 3631065886,
+    "activeSessions": 2,
+    "todayTokens": 638526235,
+    "totalTokens": 3640860936,
     "recent": [
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
         "status": "active",
-        "updatedAt": "2026-12-07T15:37:40.753Z",
+        "updatedAt": "2026-12-07T15:47:23.933Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 38073634
+      },
+      {
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-07T15:43:29.820Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
+        "tokens": 48583044
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-07T15:36:20.652Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2153145205
@@ -31,7 +40,7 @@
         "id": "sess_203a354a-604c-4750-a2ef-42da589a1411",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-07T15:32:54.423Z",
         "createdAt": "2026-12-07T15:00:08.665Z",
         "tokens": 36447353
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T13:48:00.459Z",
         "createdAt": "2026-12-07T13:44:18.159Z",
         "tokens": 2559537
-      },
-      {
-        "id": "sess_23da324a-fb99-4942-8834-00651126c39c",
-        "title": "看板触发的 ZCode 会话",
-        "directory": "opwnclaw",
-        "status": "idle",
-        "updatedAt": "2026-12-07T13:38:37.145Z",
-        "createdAt": "2026-12-07T13:13:55.581Z",
-        "tokens": 0
       }
     ]
   },
@@ -109,11 +109,49 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
-    "projectCount": 36,
+    "total": 58,
+    "projectCount": 37,
     "averageScore": 4.4,
     "scored": 20,
     "projects": [
+      {
+        "repo": "ros2/launch",
+        "total": 1,
+        "scored": 0,
+        "averageScore": 0,
+        "latestCreatedAt": "2026-12-07T15:42:56.000Z",
+        "counts": {
+          "ready": 0,
+          "waiting": 0,
+          "needsProof": 0,
+          "conflict": 0,
+          "draft": 0,
+          "changes": 0,
+          "approved": 0,
+          "open": 1,
+          "unknown": 0
+        },
+        "prs": [
+          {
+            "repo": "ros2/launch",
+            "number": 1088,
+            "title": "Add OptionalDeclareLaunchArgument",
+            "url": "https://github.com/ros2/launch/pull/1088",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-07T15:42:56Z",
+            "updatedAt": "2026-12-07T15:42:56Z"
+          }
+        ]
+      },
       {
         "repo": "openclaw/openclaw",
         "total": 20,
@@ -1861,7 +1899,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T15:37:48.813Z",
+    "fetchedAt": "2026-12-07T15:47:49.579Z",
     "error": null
   },
   "runs": [
