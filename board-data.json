@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T11:07:40.693Z",
+  "generatedAt": "2026-12-07T11:15:35.596Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 160,
-    "todaySessions": 22,
-    "activeSessions": 0,
-    "todayTokens": 567187169,
-    "totalTokens": 3569521870,
+    "totalSessions": 161,
+    "todaySessions": 23,
+    "activeSessions": 1,
+    "todayTokens": 572210778,
+    "totalTokens": 3574545479,
     "recent": [
+      {
+        "id": "sess_fd1aabf7-fc63-49da-b9b8-2112156e45a8",
+        "title": "看板触发的 ZCode 会话",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-07T11:15:35.350Z",
+        "createdAt": "2026-12-07T11:08:23.529Z",
+        "tokens": 5023609
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T06:11:09.744Z",
         "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 38787994
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-07T06:01:25.594Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 40783580
       }
     ]
   },
@@ -198,7 +198,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -324,7 +324,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -342,7 +342,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -360,7 +360,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -378,7 +378,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -396,7 +396,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -414,7 +414,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -432,7 +432,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -450,13 +450,31 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P3",
             "proof": "",
             "createdAt": "2026-11-09T11:16:22Z",
             "updatedAt": "2026-11-10T05:23:19Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 198472,
+            "title": "fix(gateway): back off queued media ownership waits",
+            "url": "https://github.com/openclaw/openclaw/pull/198472",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-13T21:43:41Z",
+            "updatedAt": "2026-12-07T11:15:06Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -486,31 +504,13 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 198472,
-            "title": "fix(gateway): back off queued media ownership waits",
-            "url": "https://github.com/openclaw/openclaw/pull/198472",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-13T21:43:41Z",
-            "updatedAt": "2026-12-03T03:42:44Z"
           }
         ]
       },
@@ -1282,7 +1282,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1843,10 +1843,27 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T11:07:47.347Z",
+    "fetchedAt": "2026-12-07T11:15:41.584Z",
     "error": null
   },
-  "runs": [],
+  "runs": [
+    {
+      "id": "run_cff4b505",
+      "commentId": "7480080828",
+      "source": "smee",
+      "actor": "wr-web",
+      "instruction": "[#188739 fix(infra): name the rejected artifact when snapshot reclamation skips](https://github.com/openclaw/openclaw/pull/188739)\n[#191118 fix(matrix): expand access groups in DM and room allowlists](https://github.com/openclaw/openclaw/pu…",
+      "status": "done",
+      "startedAt": "2026-12-07T11:08:11.576Z",
+      "finishedAt": "2026-12-07T11:15:35.591Z",
+      "summary": "看板点名了舰队里仅有的三个 3/6：#188739、#191118、#198472。逐个核对最新 ClawSweeper 评审与当前 main（99650dc0）：三者 findings 均为 0，不是代码问题；3/6 是评分规则的结构性上限——`Fix scope: Partial`（#198472 另有未决的产品取舍），proof/patch 单项其实有 4–5/6。三者对当前 main 仍都成立，均非 superseded：#188739 只补诊断（原 issue #188593 已被 barnacle 按 stale 关闭，旧的持续回收路径已在 #190918 移除，无法再扩围）；#191118 是 Matrix 半边（Slack 半边另在 #191048，竞品 PR 已关闭未合并）；#198472 在 12-03 被 barnacle 标 stale、约 7 天后可能自动关闭。\n\n动作：只给 #198472 发了状态/决策评论（7480250075），说明该循环在 main 仍存在、60s 上限只影响已卡 ≥6 分钟的本地转录投递，请维护者接受该上限或要求“仅对外部 rece…",
+      "sessionId": "sess_fd1aabf7-fc63-49da-b9b8-2112156e45a8",
+      "executor": "zcode",
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7480080828",
+      "command": "zcode",
+      "traceId": "e4dc1ae8-72c2-4535-949f-a09e816d7ff0"
+    }
+  ],
   "control": {
     "repo": "wr-web/blog_talk",
     "issue": 34,
@@ -1854,6 +1871,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-06T18:28:08Z"
+    "updatedAt": "2026-12-07T11:08:11Z"
   }
 }
