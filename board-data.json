@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-08T09:40:08.055Z",
+  "generatedAt": "2026-12-08T09:50:08.067Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 170,
     "todaySessions": 4,
-    "activeSessions": 2,
-    "todayTokens": 77499249,
-    "totalTokens": 3754174503,
+    "activeSessions": 0,
+    "todayTokens": 104466173,
+    "totalTokens": 3781141427,
     "recent": [
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-08T09:38:43.601Z",
+        "status": "completed",
+        "updatedAt": "2026-12-08T09:45:01.500Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 88278756
+        "tokens": 112348023
+      },
+      {
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-08T09:41:27.290Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
+        "tokens": 58701362
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-08T09:36:49.075Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2173622967
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T03:55:37.112Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 1509096
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-08T03:51:32.855Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 19871222
       }
     ]
   },
@@ -302,7 +302,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1316,7 +1316,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1877,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T09:40:16.007Z",
+    "fetchedAt": "2026-12-08T09:50:15.362Z",
     "error": null
   },
   "runs": [
