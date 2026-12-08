@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T06:30:07.911Z",
+  "generatedAt": "2026-12-08T06:40:07.925Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 169,
     "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 65681226,
-    "totalTokens": 3742356480,
+    "activeSessions": 1,
+    "todayTokens": 69669585,
+    "totalTokens": 3746344839,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T06:37:54.668Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2169835436
+      },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
         "title": "Ray PR 维护 loop（每12小时一次）",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-08T03:39:34.176Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 88278756
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-08T03:36:25.388Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2165847077
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -123,10 +123,10 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
+    "total": 57,
     "projectCount": 37,
-    "averageScore": 4.4,
-    "scored": 20,
+    "averageScore": 4.42,
+    "scored": 19,
     "projects": [
       {
         "repo": "ros2/launch",
@@ -168,12 +168,12 @@
       },
       {
         "repo": "openclaw/openclaw",
-        "total": 20,
-        "scored": 20,
-        "averageScore": 4.4,
+        "total": 19,
+        "scored": 19,
+        "averageScore": 4.42,
         "latestCreatedAt": "2026-12-07T12:48:12.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 11,
           "waiting": 8,
           "needsProof": 0,
           "conflict": 0,
@@ -453,24 +453,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-11-22T03:58:42Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 195917,
-            "title": "docs(subagents): document native spawn thinking precedence over thinkingDefault",
-            "url": "https://github.com/openclaw/openclaw/pull/195917",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P3",
-            "proof": "",
-            "createdAt": "2026-11-09T11:16:22Z",
-            "updatedAt": "2026-11-10T05:23:19Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1913,7 +1895,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T06:30:16.204Z",
+    "fetchedAt": "2026-12-08T06:40:15.689Z",
     "error": null
   },
   "runs": [
