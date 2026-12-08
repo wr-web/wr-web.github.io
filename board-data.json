@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:00:07.985Z",
+  "generatedAt": "2026-12-08T08:10:07.986Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -692,9 +692,9 @@
           "needsProof": 0,
           "conflict": 0,
           "draft": 0,
-          "changes": 0,
+          "changes": 1,
           "approved": 0,
-          "open": 2,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -706,15 +706,15 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
+            "status": "changes",
+            "statusText": "需修改",
             "mergeable": "clean",
-            "review": "REVIEW_REQUIRED",
+            "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-06T18:31:32Z",
-            "updatedAt": "2026-12-06T18:31:32Z"
+            "updatedAt": "2026-12-08T08:06:14Z"
           },
           {
             "repo": "ros2/ros2_documentation",
@@ -1448,7 +1448,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1895,7 +1895,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T08:00:16.870Z",
+    "fetchedAt": "2026-12-08T08:10:18.568Z",
     "error": null
   },
   "runs": [
