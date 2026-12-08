@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T14:50:08.325Z",
+  "generatedAt": "2026-12-08T15:00:08.332Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 170,
-    "todaySessions": 4,
-    "activeSessions": 0,
+    "totalSessions": 171,
+    "todaySessions": 5,
+    "activeSessions": 1,
     "todayTokens": 119602971,
     "totalTokens": 3796278225,
     "recent": [
+      {
+        "id": "sess_04f90662-8e7c-44e4-a95b-c5e8ec410e8a",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T15:00:06.919Z",
+        "createdAt": "2026-12-08T15:00:00.730Z",
+        "tokens": 0
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T09:45:01.500Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 112348023
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-08T09:41:27.290Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
-        "tokens": 58701362
       }
     ]
   },
@@ -1316,7 +1316,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1877,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T14:50:22.316Z",
+    "fetchedAt": "2026-12-08T15:00:19.707Z",
     "error": null
   },
   "runs": [
