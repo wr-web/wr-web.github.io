@@ -1,40 +1,49 @@
 {
-  "generatedAt": "2026-12-08T16:07:41.425Z",
+  "generatedAt": "2026-12-08T16:42:39.104Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 171,
-    "todaySessions": 0,
-    "activeSessions": 3,
-    "todayTokens": 0,
-    "totalTokens": 3835909477,
+    "totalSessions": 172,
+    "todaySessions": 1,
+    "activeSessions": 1,
+    "todayTokens": 12289111,
+    "totalTokens": 3922875148,
     "recent": [
+      {
+        "id": "sess_c746435c-c130-443c-8f87-da720a008503",
+        "title": "看板触发的 ZCode 会话",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T16:41:56.645Z",
+        "createdAt": "2026-12-08T16:12:28.398Z",
+        "tokens": 0
+      },
       {
         "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
         "title": "每12小时一次：具身智能项目 issue→PR 自动化",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-08T16:07:40.723Z",
+        "status": "completed",
+        "updatedAt": "2026-12-08T16:21:59.597Z",
         "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 22808694
-      },
-      {
-        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
-        "title": "改造 wr-web 看板与本地 webhook 集成",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-08T16:07:27.397Z",
-        "createdAt": "2026-12-06T18:00:38.649Z",
-        "tokens": 85927584
+        "tokens": 82712262
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-08T16:04:35.915Z",
+        "status": "completed",
+        "updatedAt": "2026-12-08T16:18:42.753Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2196763795
+        "tokens": 2212803587
+      },
+      {
+        "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
+        "title": "改造 wr-web 看板与本地 webhook 集成",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-08T16:09:55.498Z",
+        "createdAt": "2026-12-06T18:00:38.649Z",
+        "tokens": 96949895
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T15:44:05.215Z",
         "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 71602940
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-08T15:32:33.406Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 116772691
       }
     ]
   },
@@ -123,11 +123,49 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
-    "projectCount": 37,
+    "total": 59,
+    "projectCount": 38,
     "averageScore": 4.21,
     "scored": 19,
     "projects": [
+      {
+        "repo": "google-deepmind/mujoco",
+        "total": 1,
+        "scored": 0,
+        "averageScore": 0,
+        "latestCreatedAt": "2026-12-08T16:20:45.000Z",
+        "counts": {
+          "ready": 0,
+          "waiting": 0,
+          "needsProof": 0,
+          "conflict": 0,
+          "draft": 0,
+          "changes": 0,
+          "approved": 0,
+          "open": 1,
+          "unknown": 0
+        },
+        "prs": [
+          {
+            "repo": "google-deepmind/mujoco",
+            "number": 4085,
+            "title": "Add speculative limits for slide and hinge joints",
+            "url": "https://github.com/google-deepmind/mujoco/pull/4085",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-08T16:20:45Z",
+            "updatedAt": "2026-12-08T16:20:52Z"
+          }
+        ]
+      },
       {
         "repo": "openclaw/openclaw",
         "total": 19,
@@ -486,7 +524,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-08T15:43:33Z",
-            "updatedAt": "2026-12-08T15:51:27Z"
+            "updatedAt": "2026-12-08T16:24:38Z"
           }
         ]
       },
@@ -1352,7 +1390,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1913,10 +1951,40 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T16:07:41.425Z",
+    "fetchedAt": "2026-12-08T16:42:39.104Z",
     "error": null
   },
   "runs": [
+    {
+      "id": "run_e2b9a225",
+      "commentId": "7523208036",
+      "source": "smee",
+      "actor": "wr-web",
+      "instruction": "#7578 Docs: document PYTHONPATH for virtual environments | — | 需修改 | 可合并 | 8 小时前\n-- | -- | -- | -- | --\n#7579 Docs: document rosdep initialization on macOS | — | 需修改 | 可合并 | 8 小时前\n\n[#7578 Docs: document PYTHONPATH for virtual environments](…",
+      "status": "queued",
+      "startedAt": "2026-12-08T16:18:05.534Z",
+      "finishedAt": null,
+      "summary": "",
+      "sessionId": null,
+      "executor": null,
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7523208036"
+    },
+    {
+      "id": "run_4690721a",
+      "commentId": "7523040738",
+      "source": "poll",
+      "actor": "wr-web",
+      "instruction": "[#216038 fix(telegram): clear a failed progress preview instead of stranding it](https://github.com/openclaw/openclaw/pull/216038)\n\n结合 claw review 的结果，增加 proof，改进代码",
+      "status": "error",
+      "startedAt": "2026-12-08T16:12:13.916Z",
+      "finishedAt": "2026-12-08T16:42:27.450Z",
+      "summary": "ZCode session timed out",
+      "sessionId": null,
+      "executor": null,
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7523040738",
+      "command": "zcode",
+      "error": "ZCode session timed out"
+    },
     {
       "id": "run_172a6f35",
       "commentId": "7504169546",
@@ -2053,6 +2121,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-08T02:59:02Z"
+    "updatedAt": "2026-12-08T16:18:06Z"
   }
 }
