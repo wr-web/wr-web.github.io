@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-08T21:38:16.938Z",
+  "generatedAt": "2026-12-08T21:48:16.901Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 174,
     "todaySessions": 3,
     "activeSessions": 2,
-    "todayTokens": 65653719,
-    "totalTokens": 3976239756,
+    "todayTokens": 99983971,
+    "totalTokens": 4010570008,
     "recent": [
       {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
+        "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-08T21:37:50.346Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2218423918
+        "updatedAt": "2026-12-08T21:44:16.747Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
+        "tokens": 85841123
       },
       {
         "id": "sess_da68eeea-5ae0-4471-b982-e1a8e64bb981",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-08T21:35:21.965Z",
+        "updatedAt": "2026-12-08T21:43:57.028Z",
         "createdAt": "2026-12-08T21:00:10.015Z",
-        "tokens": 34909610
+        "tokens": 37678264
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-08T21:43:16.145Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2235747333
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T17:12:38.608Z",
         "createdAt": "2026-12-08T16:42:58.022Z",
         "tokens": 7476420
-      },
-      {
-        "id": "sess_c746435c-c130-443c-8f87-da720a008503",
-        "title": "看板触发的 ZCode 会话",
-        "directory": "opwnclaw",
-        "status": "idle",
-        "updatedAt": "2026-12-08T16:41:56.645Z",
-        "createdAt": "2026-12-08T16:12:28.398Z",
-        "tokens": 0
       }
     ]
   },
@@ -123,57 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 59,
+    "total": 60,
     "projectCount": 38,
-    "averageScore": 4.39,
-    "scored": 18,
+    "averageScore": 4.32,
+    "scored": 19,
     "projects": [
       {
-        "repo": "google-deepmind/mujoco",
-        "total": 1,
-        "scored": 0,
-        "averageScore": 0,
-        "latestCreatedAt": "2026-12-08T16:20:45.000Z",
-        "counts": {
-          "ready": 0,
-          "waiting": 0,
-          "needsProof": 0,
-          "conflict": 0,
-          "draft": 0,
-          "changes": 0,
-          "approved": 0,
-          "open": 1,
-          "unknown": 0
-        },
-        "prs": [
-          {
-            "repo": "google-deepmind/mujoco",
-            "number": 4085,
-            "title": "Add speculative limits for slide and hinge joints",
-            "url": "https://github.com/google-deepmind/mujoco/pull/4085",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-08T16:20:45Z",
-            "updatedAt": "2026-12-08T16:20:52Z"
-          }
-        ]
-      },
-      {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 18,
-        "averageScore": 4.39,
-        "latestCreatedAt": "2026-12-08T15:43:33.000Z",
+        "total": 20,
+        "scored": 19,
+        "averageScore": 4.32,
+        "latestCreatedAt": "2026-12-08T21:42:45.000Z",
         "counts": {
-          "ready": 10,
+          "ready": 11,
           "waiting": 8,
           "needsProof": 0,
           "conflict": 0,
@@ -438,6 +400,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 216038,
+            "title": "fix(telegram): clear a failed progress preview instead of stranding it",
+            "url": "https://github.com/openclaw/openclaw/pull/216038",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-08T15:43:33Z",
+            "updatedAt": "2026-12-08T21:43:19Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 214815,
             "title": "fix(node): prune superseded node runtime releases after activation",
             "url": "https://github.com/openclaw/openclaw/pull/214815",
@@ -510,9 +490,47 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 216038,
-            "title": "fix(telegram): clear a failed progress preview instead of stranding it",
-            "url": "https://github.com/openclaw/openclaw/pull/216038",
+            "number": 216358,
+            "title": "fix(sqlite): ignore hidden virtual-table column types in schema drift",
+            "url": "https://github.com/openclaw/openclaw/pull/216358",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "",
+            "createdAt": "2026-12-08T21:42:45Z",
+            "updatedAt": "2026-12-08T21:44:33Z"
+          }
+        ]
+      },
+      {
+        "repo": "google-deepmind/mujoco",
+        "total": 1,
+        "scored": 0,
+        "averageScore": 0,
+        "latestCreatedAt": "2026-12-08T16:20:45.000Z",
+        "counts": {
+          "ready": 0,
+          "waiting": 0,
+          "needsProof": 0,
+          "conflict": 0,
+          "draft": 0,
+          "changes": 0,
+          "approved": 0,
+          "open": 1,
+          "unknown": 0
+        },
+        "prs": [
+          {
+            "repo": "google-deepmind/mujoco",
+            "number": 4085,
+            "title": "Add speculative limits for slide and hinge joints",
+            "url": "https://github.com/google-deepmind/mujoco/pull/4085",
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
@@ -521,10 +539,10 @@
             "mergeable": "clean",
             "review": "",
             "draft": false,
-            "priority": "P2",
+            "priority": "",
             "proof": "",
-            "createdAt": "2026-12-08T15:43:33Z",
-            "updatedAt": "2026-12-08T21:35:00Z"
+            "createdAt": "2026-12-08T16:20:45Z",
+            "updatedAt": "2026-12-08T16:20:52Z"
           }
         ]
       },
@@ -562,7 +580,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-08T15:42:56Z",
-            "updatedAt": "2026-12-08T15:42:57Z"
+            "updatedAt": "2026-12-08T21:43:50Z"
           },
           {
             "repo": "ros2/launch",
@@ -1951,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T21:38:16.938Z",
+    "fetchedAt": "2026-12-08T21:48:16.901Z",
     "error": null
   },
   "runs": [
