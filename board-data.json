@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-08T03:20:07.789Z",
+  "generatedAt": "2026-12-08T03:30:07.800Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 169,
     "todaySessions": 3,
     "activeSessions": 1,
-    "todayTokens": 39725213,
-    "totalTokens": 3716400467,
+    "todayTokens": 41581799,
+    "totalTokens": 3718257053,
     "recent": [
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-08T03:30:04.802Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 72780123
+      },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
-        "updatedAt": "2026-12-08T03:20:06.833Z",
+        "status": "completed",
+        "updatedAt": "2026-12-08T03:20:39.275Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 46820240
+        "tokens": 48676826
       },
       {
         "id": "sess_0bf46f99-0676-494c-b061-6919f729749b",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-07T21:55:45.592Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 1184604
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-07T21:51:40.609Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 17416899
       }
     ]
   },
@@ -650,7 +650,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1352,7 +1352,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1913,7 +1913,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T03:20:17.034Z",
+    "fetchedAt": "2026-12-08T03:30:17.153Z",
     "error": null
   },
   "runs": [
