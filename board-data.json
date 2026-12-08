@@ -1,22 +1,40 @@
 {
-  "generatedAt": "2026-12-08T21:28:17.365Z",
+  "generatedAt": "2026-12-08T21:38:16.938Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 174,
     "todaySessions": 3,
-    "activeSessions": 1,
-    "todayTokens": 54500126,
-    "totalTokens": 3965086163,
+    "activeSessions": 2,
+    "todayTokens": 65653719,
+    "totalTokens": 3976239756,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T21:37:50.346Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2218423918
+      },
       {
         "id": "sess_da68eeea-5ae0-4471-b982-e1a8e64bb981",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-08T21:26:29.254Z",
+        "updatedAt": "2026-12-08T21:35:21.965Z",
         "createdAt": "2026-12-08T21:00:10.015Z",
-        "tokens": 27159139
+        "tokens": 34909610
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "completed",
+        "updatedAt": "2026-12-08T21:31:00.576Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 120175813
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -26,15 +44,6 @@
         "updatedAt": "2026-12-08T21:20:41.613Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 55207881
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-08T18:46:06.722Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2218423918
       },
       {
         "id": "sess_c5024e5e-76a6-430c-8871-e1bae6b2f1e6",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T16:41:56.645Z",
         "createdAt": "2026-12-08T16:12:28.398Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-08T16:21:59.597Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 82712262
       }
     ]
   },
@@ -125,8 +125,8 @@
   "pullRequests": {
     "total": 59,
     "projectCount": 38,
-    "averageScore": 4.21,
-    "scored": 19,
+    "averageScore": 4.39,
+    "scored": 18,
     "projects": [
       {
         "repo": "google-deepmind/mujoco",
@@ -169,18 +169,18 @@
       {
         "repo": "openclaw/openclaw",
         "total": 19,
-        "scored": 19,
-        "averageScore": 4.21,
+        "scored": 18,
+        "averageScore": 4.39,
         "latestCreatedAt": "2026-12-08T15:43:33.000Z",
         "counts": {
           "ready": 10,
           "waiting": 8,
-          "needsProof": 1,
+          "needsProof": 0,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -513,18 +513,18 @@
             "number": 216038,
             "title": "fix(telegram): clear a failed progress preview instead of stranding it",
             "url": "https://github.com/openclaw/openclaw/pull/216038",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
             "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-08T15:43:33Z",
-            "updatedAt": "2026-12-08T21:26:12Z"
+            "updatedAt": "2026-12-08T21:35:00Z"
           }
         ]
       },
@@ -1390,7 +1390,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1951,7 +1951,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T21:28:17.365Z",
+    "fetchedAt": "2026-12-08T21:38:16.938Z",
     "error": null
   },
   "runs": [
