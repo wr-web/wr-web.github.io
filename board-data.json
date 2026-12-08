@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T10:30:08.083Z",
+  "generatedAt": "2026-12-08T10:40:08.096Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 170,
     "todaySessions": 4,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 115349046,
     "totalTokens": 3792024300,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-08T10:26:34.183Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
         "tokens": 52586132
@@ -194,7 +194,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -212,7 +212,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -446,7 +446,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -464,7 +464,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1877,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T10:30:15.239Z",
+    "fetchedAt": "2026-12-08T10:40:18.525Z",
     "error": null
   },
   "runs": [
