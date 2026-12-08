@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:10:07.986Z",
+  "generatedAt": "2026-12-08T08:20:07.987Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -632,7 +632,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -692,12 +692,30 @@
           "needsProof": 0,
           "conflict": 0,
           "draft": 0,
-          "changes": 1,
+          "changes": 2,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
+          {
+            "repo": "ros2/ros2_documentation",
+            "number": 7578,
+            "title": "Docs: document PYTHONPATH for virtual environments",
+            "url": "https://github.com/ros2/ros2_documentation/pull/7578",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "changes",
+            "statusText": "需修改",
+            "mergeable": "clean",
+            "review": "CHANGES_REQUESTED",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-06T18:28:51Z",
+            "updatedAt": "2026-12-08T08:10:29Z"
+          },
           {
             "repo": "ros2/ros2_documentation",
             "number": 7579,
@@ -715,24 +733,6 @@
             "proof": "",
             "createdAt": "2026-12-06T18:31:32Z",
             "updatedAt": "2026-12-08T08:06:14Z"
-          },
-          {
-            "repo": "ros2/ros2_documentation",
-            "number": 7578,
-            "title": "Docs: document PYTHONPATH for virtual environments",
-            "url": "https://github.com/ros2/ros2_documentation/pull/7578",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "REVIEW_REQUIRED",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-06T18:28:51Z",
-            "updatedAt": "2026-12-06T18:28:51Z"
           }
         ]
       },
@@ -1448,7 +1448,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1895,7 +1895,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T08:10:18.568Z",
+    "fetchedAt": "2026-12-08T08:20:15.770Z",
     "error": null
   },
   "runs": [
