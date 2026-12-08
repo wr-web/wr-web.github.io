@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:30:07.994Z",
+  "generatedAt": "2026-12-08T08:40:08.008Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -123,10 +123,10 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
+    "total": 56,
     "projectCount": 37,
-    "averageScore": 4.42,
-    "scored": 19,
+    "averageScore": 4.39,
+    "scored": 18,
     "projects": [
       {
         "repo": "ros2/launch",
@@ -168,12 +168,12 @@
       },
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 19,
-        "averageScore": 4.42,
+        "total": 18,
+        "scored": 18,
+        "averageScore": 4.39,
         "latestCreatedAt": "2026-12-07T12:48:12.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 10,
           "waiting": 8,
           "needsProof": 0,
           "conflict": 0,
@@ -184,24 +184,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214218,
-            "title": "fix(openrouter): declare the provider transport so decision rows keep their capability",
-            "url": "https://github.com/openclaw/openclaw/pull/214218",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-06T19:44:05Z",
-            "updatedAt": "2026-12-07T21:45:40Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 214210,
@@ -594,7 +576,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -632,7 +614,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1334,7 +1316,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1448,7 +1430,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1895,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T08:30:15.973Z",
+    "fetchedAt": "2026-12-08T08:40:15.736Z",
     "error": null
   },
   "runs": [
