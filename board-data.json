@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T12:30:08.196Z",
+  "generatedAt": "2026-12-08T12:40:08.206Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 170,
     "todaySessions": 4,
-    "activeSessions": 0,
-    "todayTokens": 115349046,
-    "totalTokens": 3792024300,
+    "activeSessions": 1,
+    "todayTokens": 119602971,
+    "totalTokens": 3796278225,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T12:36:59.960Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2177876892
+      },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T09:41:27.290Z",
         "createdAt": "2026-12-06T18:15:43.380Z",
         "tokens": 58701362
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-08T09:36:49.075Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2173622967
       }
     ]
   },
@@ -1316,7 +1316,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1430,7 +1430,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1877,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T12:30:17.444Z",
+    "fetchedAt": "2026-12-08T12:40:17.840Z",
     "error": null
   },
   "runs": [
