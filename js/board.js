@@ -111,12 +111,18 @@
   function renderOpenbot(o) {
     o = o || {};
     var recent = Array.isArray(o.recent) ? o.recent : [];
+    var roster = Array.isArray(o.roster) ? o.roster : [];
     var items = recent.slice(0, 5).map(function (item) {
       return '<li>' +
         '<span class="progress-title"><span class="status ' + statusClass(item.status) + '"></span>' + esc(item.agent || 'OpenBot') + ' · ' + esc(item.title || '(未命名线程)') + '</span>' +
         '<span class="progress-meta">' + esc(item.model || '') + (item.model ? ' · ' : '') + timeAgo(item.updatedAt) + '</span>' +
         '</li>';
     }).join('');
+    var rosterLine = roster.length
+      ? '<div class="board-roster"><span>助手</span>' + roster.map(function (agent) {
+        return '<code>' + esc(agent.name || 'OpenBot') + '</code>';
+      }).join(' ') + '</div>'
+      : '';
     return '' +
       '<div class="metric-row">' +
       metric(fmt(o.agents), 'Agents') +
@@ -124,6 +130,7 @@
       metric(fmt(o.turns), 'Turns') +
       metric(fmt(o.activeTurns), '进行中') +
       '</div>' +
+      rosterLine +
       '<ul class="progress-list">' + (items || '<li class="board-empty">暂无 OpenBot 数据</li>') + '</ul>';
   }
 
