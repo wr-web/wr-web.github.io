@@ -206,16 +206,21 @@
   function renderPullRequests(raw) {
     var data = normalizePullRequests(raw);
     var note = document.getElementById('board-pr-note');
+    var hasProjects = data.projects.length > 0;
     if (note) {
-      if (data.error) note.textContent = '读取失败';
-      else if (!data.projects.length) note.textContent = '暂无 open PR';
+      if (data.error && hasProjects) note.textContent = '刷新失败，显示上次数据 · ' + data.total + ' 个 open · ' + data.projectCount + ' 个项目';
+      else if (data.error) note.textContent = '读取失败';
+      else if (!hasProjects) note.textContent = '暂无 open PR';
       else note.textContent = data.total + ' 个 open · ' + data.projectCount + ' 个项目 · ' +
         data.scored + ' 个有评分 · 平均 ' + data.averageScore + '/6 · 最新优先';
     }
-    if (data.error) return '<div class="board-error">PR 数据读取失败：' + esc(data.error) + '</div>';
-    if (!data.projects.length) return '<div class="board-empty">还没有 open PR。</div>';
+    if (data.error && !hasProjects) return '<div class="board-error">PR 数据读取失败：' + esc(data.error) + '</div>';
+    if (!hasProjects) return '<div class="board-empty">还没有 open PR。</div>';
 
-    return data.projects.map(function (group, index) {
+    var warning = data.error
+      ? '<div class="board-error board-warn">PR 刷新失败，显示上次数据：' + esc(data.error) + '</div>'
+      : '';
+    return warning + data.projects.map(function (group, index) {
       var rows = group.prs.map(renderPrRow).join('');
       var open = index === 0 ? ' open' : '';
       return '<details class="pr-group"' + open + '>' +
