@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T09:00:08.028Z",
+  "generatedAt": "2026-12-08T09:10:08.038Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 169,
-    "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 69669585,
-    "totalTokens": 3746344839,
+    "totalSessions": 170,
+    "todaySessions": 4,
+    "activeSessions": 1,
+    "todayTokens": 70679217,
+    "totalTokens": 3747354471,
     "recent": [
+      {
+        "id": "sess_5eba5aeb-4f30-41e3-984d-699a0479e34a",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T09:06:54.905Z",
+        "createdAt": "2026-12-08T09:00:12.246Z",
+        "tokens": 1009632
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T03:39:34.176Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 88278756
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-08T03:20:39.275Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 48676826
       }
     ]
   },
@@ -614,7 +614,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1316,7 +1316,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1430,7 +1430,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1877,7 +1877,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T09:00:18.046Z",
+    "fetchedAt": "2026-12-08T09:10:15.413Z",
     "error": null
   },
   "runs": [
