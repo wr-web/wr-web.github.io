@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T18:28:18.883Z",
+  "generatedAt": "2026-12-08T18:38:16.676Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 173,
     "todaySessions": 2,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 19765531,
     "totalTokens": 3930351568,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-08T18:35:30.014Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2212803587
+      },
       {
         "id": "sess_c5024e5e-76a6-430c-8871-e1bae6b2f1e6",
         "title": "看板触发的 ZCode 会话",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-08T16:21:59.597Z",
         "createdAt": "2026-12-06T18:30:36.056Z",
         "tokens": 82712262
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-08T16:18:42.753Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2212803587
       },
       {
         "id": "sess_861b895a-a0f8-4e0b-a95c-9283927b8eb3",
@@ -518,7 +518,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -650,7 +650,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1951,7 +1951,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T18:28:18.883Z",
+    "fetchedAt": "2026-12-08T18:38:16.676Z",
     "error": null
   },
   "runs": [
