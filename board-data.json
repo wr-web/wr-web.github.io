@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-09T09:28:18.276Z",
+  "generatedAt": "2026-12-09T09:38:17.349Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 177,
     "todaySessions": 6,
-    "activeSessions": 0,
-    "todayTokens": 180157846,
-    "totalTokens": 4090743883,
+    "activeSessions": 2,
+    "todayTokens": 194104046,
+    "totalTokens": 4104690083,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-09T09:35:50.414Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2276151543
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-09T09:34:43.242Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 135003469
+      },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
@@ -28,15 +46,6 @@
         "tokens": 7314187
       },
       {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-09T06:46:19.835Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2272963735
-      },
-      {
         "id": "sess_4695633c-9845-4dad-b5a5-9ae97133b961",
         "title": "看板触发的 ZCode 会话",
         "directory": "opwnclaw",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T03:55:26.421Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 2871297
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-09T03:51:12.515Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 92801817
       }
     ]
   },
@@ -706,13 +706,13 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-06T18:36:35Z",
-            "updatedAt": "2026-12-06T18:43:47Z"
+            "updatedAt": "2026-12-09T09:34:25Z"
           }
         ]
       },
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T09:28:18.276Z",
+    "fetchedAt": "2026-12-09T09:38:17.349Z",
     "error": null
   },
   "runs": [
