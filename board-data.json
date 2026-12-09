@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T13:58:19.955Z",
+  "generatedAt": "2026-12-09T14:08:18.405Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 178,
     "todaySessions": 7,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 305096238,
     "totalTokens": 4215682275,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_d63c2583-64b0-4768-98f0-081f04a4c3da",
         "title": "修改 PR 描述并补充信息",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T13:56:26.095Z",
         "createdAt": "2026-12-09T13:50:58.688Z",
         "tokens": 983300
@@ -668,7 +668,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1522,7 +1522,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T13:58:19.955Z",
+    "fetchedAt": "2026-12-09T14:08:18.405Z",
     "error": null
   },
   "runs": [
