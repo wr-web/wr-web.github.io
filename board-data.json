@@ -1,19 +1,28 @@
 {
-  "generatedAt": "2026-12-09T09:18:20.382Z",
+  "generatedAt": "2026-12-09T09:28:18.276Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 177,
     "todaySessions": 6,
-    "activeSessions": 1,
-    "todayTokens": 178144738,
-    "totalTokens": 4088730775,
+    "activeSessions": 0,
+    "todayTokens": 180157846,
+    "totalTokens": 4090743883,
     "recent": [
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-09T09:21:02.858Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 59202117
+      },
       {
         "id": "sess_8322f1cb-d70b-497e-a260-0d7f3acd2b57",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T09:13:47.448Z",
         "createdAt": "2026-12-09T09:00:07.809Z",
         "tokens": 7314187
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T03:51:12.515Z",
         "createdAt": "2026-12-06T18:30:36.056Z",
         "tokens": 92801817
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-09T03:42:24.062Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
-        "tokens": 92553715
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1522,7 +1522,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T09:18:20.382Z",
+    "fetchedAt": "2026-12-09T09:28:18.276Z",
     "error": null
   },
   "runs": [
