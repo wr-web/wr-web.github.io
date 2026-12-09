@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:28:19.224Z",
+  "generatedAt": "2026-12-09T02:38:17.705Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -438,6 +438,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 214815,
+            "title": "fix(node): prune superseded node runtime releases after activation",
+            "url": "https://github.com/openclaw/openclaw/pull/214815",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-07T12:48:12Z",
+            "updatedAt": "2026-12-09T02:37:41Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 216038,
             "title": "fix(telegram): clear a failed progress preview instead of stranding it",
             "url": "https://github.com/openclaw/openclaw/pull/216038",
@@ -453,24 +471,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-08T15:43:33Z",
             "updatedAt": "2026-12-08T21:43:19Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214815,
-            "title": "fix(node): prune superseded node runtime releases after activation",
-            "url": "https://github.com/openclaw/openclaw/pull/214815",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-07T15:32:12Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1504,7 +1504,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1951,7 +1951,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T02:28:19.224Z",
+    "fetchedAt": "2026-12-09T02:38:17.705Z",
     "error": null
   },
   "runs": [
