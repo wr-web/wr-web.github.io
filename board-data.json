@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T15:48:22.921Z",
+  "generatedAt": "2026-12-09T15:58:17.776Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 179,
     "todaySessions": 8,
-    "activeSessions": 0,
-    "todayTokens": 316633734,
-    "totalTokens": 4227219771,
+    "activeSessions": 1,
+    "todayTokens": 317020863,
+    "totalTokens": 4227606900,
     "recent": [
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-09T15:55:45.005Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 3627315
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T13:56:26.095Z",
         "createdAt": "2026-12-09T13:50:58.688Z",
         "tokens": 983300
-      },
-      {
-        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
-        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-09T13:49:50.844Z",
-        "createdAt": "2026-12-06T18:15:43.380Z",
-        "tokens": 185245179
       }
     ]
   },
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T15:48:22.921Z",
+    "fetchedAt": "2026-12-09T15:58:17.776Z",
     "error": null
   },
   "runs": [
