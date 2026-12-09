@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T15:08:22.053Z",
+  "generatedAt": "2026-12-09T15:18:17.892Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 179,
     "todaySessions": 8,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 306367899,
     "totalTokens": 4216953936,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_1b53b34a-aff9-4296-9f55-959b7643f79f",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T15:05:58.474Z",
         "createdAt": "2026-12-09T15:00:14.794Z",
         "tokens": 1271661
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T15:08:22.053Z",
+    "fetchedAt": "2026-12-09T15:18:17.892Z",
     "error": null
   },
   "runs": [
