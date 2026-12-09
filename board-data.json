@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T15:58:17.776Z",
+  "generatedAt": "2026-12-09T16:08:19.916Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 179,
-    "todaySessions": 8,
-    "activeSessions": 1,
-    "todayTokens": 317020863,
+    "todaySessions": 0,
+    "activeSessions": 0,
+    "todayTokens": 0,
     "totalTokens": 4227606900,
     "recent": [
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
         "title": "Ray PR 维护 loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T15:55:45.005Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 3627315
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T15:58:17.776Z",
+    "fetchedAt": "2026-12-09T16:08:19.916Z",
     "error": null
   },
   "runs": [
