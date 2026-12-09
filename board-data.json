@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:38:17.349Z",
+  "generatedAt": "2026-12-09T09:48:18.348Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 177,
     "todaySessions": 6,
-    "activeSessions": 2,
+    "activeSessions": 0,
     "todayTokens": 194104046,
     "totalTokens": 4104690083,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T09:35:50.414Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2276151543
@@ -22,7 +22,7 @@
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T09:34:43.242Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 135003469
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T09:38:17.349Z",
+    "fetchedAt": "2026-12-09T09:48:18.348Z",
     "error": null
   },
   "runs": [
