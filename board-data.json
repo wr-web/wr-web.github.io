@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T14:58:20.736Z",
+  "generatedAt": "2026-12-09T15:08:22.053Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 178,
-    "todaySessions": 7,
-    "activeSessions": 0,
-    "todayTokens": 305096238,
-    "totalTokens": 4215682275,
+    "totalSessions": 179,
+    "todaySessions": 8,
+    "activeSessions": 1,
+    "todayTokens": 306367899,
+    "totalTokens": 4216953936,
     "recent": [
+      {
+        "id": "sess_1b53b34a-aff9-4296-9f55-959b7643f79f",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-09T15:05:58.474Z",
+        "createdAt": "2026-12-09T15:00:14.794Z",
+        "tokens": 1271661
+      },
       {
         "id": "sess_d63c2583-64b0-4768-98f0-081f04a4c3da",
         "title": "修改 PR 描述并补充信息",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T09:55:40.634Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 3240186
-      },
-      {
-        "id": "sess_42dbc1f7-481f-443e-bed7-d02e3093bf36",
-        "title": "每12小时一次：具身智能项目 issue→PR 自动化",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-09T09:51:42.199Z",
-        "createdAt": "2026-12-06T18:30:36.056Z",
-        "tokens": 99517344
       }
     ]
   },
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T14:58:20.736Z",
+    "fetchedAt": "2026-12-09T15:08:22.053Z",
     "error": null
   },
   "runs": [
