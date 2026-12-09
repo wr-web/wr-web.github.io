@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T00:28:16.406Z",
+  "generatedAt": "2026-12-09T00:38:18.507Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 174,
     "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 110980077,
-    "totalTokens": 4021566114,
+    "activeSessions": 1,
+    "todayTokens": 113818165,
+    "totalTokens": 4024404202,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-09T00:36:01.393Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2238585421
+      },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-08T21:43:57.028Z",
         "createdAt": "2026-12-08T21:00:10.015Z",
         "tokens": 37678264
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-08T21:43:16.145Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2235747333
       }
     ]
   },
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T00:28:16.406Z",
+    "fetchedAt": "2026-12-09T00:38:18.507Z",
     "error": null
   },
   "runs": [
