@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:48:20.428Z",
+  "generatedAt": "2026-12-09T07:58:19.075Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -246,7 +246,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -504,7 +504,7 @@
             "priority": "P2",
             "proof": "📸 screenshot",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-09T06:54:18Z"
+            "updatedAt": "2026-12-09T07:58:02Z"
           }
         ]
       },
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -668,7 +668,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T07:48:20.428Z",
+    "fetchedAt": "2026-12-09T07:58:19.075Z",
     "error": null
   },
   "runs": [
