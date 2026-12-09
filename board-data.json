@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T05:58:18.199Z",
+  "generatedAt": "2026-12-09T06:08:45.901Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 175,
-    "todaySessions": 4,
-    "activeSessions": 0,
-    "todayTokens": 145072031,
-    "totalTokens": 4055658068,
+    "totalSessions": 176,
+    "todaySessions": 5,
+    "activeSessions": 1,
+    "todayTokens": 146205428,
+    "totalTokens": 4056791465,
     "recent": [
+      {
+        "id": "sess_4695633c-9845-4dad-b5a5-9ae97133b961",
+        "title": "看板触发的 ZCode 会话",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-09T06:08:38.615Z",
+        "createdAt": "2026-12-09T06:05:58.658Z",
+        "tokens": 1133397
+      },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
         "title": "Ray PR 维护 loop（每12小时一次）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T03:31:18.989Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 124245077
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-09T03:21:00.553Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 57189009
       }
     ]
   },
@@ -562,7 +562,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-08T15:42:56Z",
-            "updatedAt": "2026-12-09T01:46:01Z"
+            "updatedAt": "2026-12-09T06:08:12Z"
           },
           {
             "repo": "ros2/launch",
@@ -688,7 +688,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1951,10 +1951,26 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T05:58:18.199Z",
+    "fetchedAt": "2026-12-09T06:08:45.901Z",
     "error": null
   },
   "runs": [
+    {
+      "id": "run_31a9c49e",
+      "commentId": "7542081525",
+      "source": "smee",
+      "actor": "wr-web",
+      "instruction": "ros 不要提任何 pr 了，关掉 ros 的自动化",
+      "status": "done",
+      "startedAt": "2026-12-09T06:05:46.984Z",
+      "finishedAt": "2026-12-09T06:08:38.856Z",
+      "summary": "已完成。\n\n**做了什么**\n1. **ROS2 自动化已关闭**：`automation-0db3956c`（ROS2 生态 issue→PR）在库中确认为 `enabled=0`、`lifecycle=paused`、`running=0`；今早 11:42 已暂停，本次做幂等锁定并备份原配置，17:40 的下一次调度不会再执行。\n2. **同步收紧具身自动化**：因“ROS 不再提任何 PR”也应约束它，已改写其 prompt——`gazebosim/*`、`moveit/*`、`navigation-repo`（navigation2）、`ros2/*` 全部转为**只读**（只扫描记录，不提 PR、不评论）；可开 PR 的仅剩 lerobot、mujoco、IsaacLab、habitat-lab、openvla。\n3. 未改动 `tools/board` 状态文件；改动原因已记入项目 memory。\n\n**背景**\n今早 ROS 轮次触发 OSRF 生成式 AI 政策警告：维护者 fujitatomoya 在 rclpy#1798、launch#1088/#1090 指出 …",
+      "sessionId": "sess_4695633c-9845-4dad-b5a5-9ae97133b961",
+      "executor": "zcode",
+      "url": "https://github.com/wr-web/blog_talk/issues/34#issuecomment-7542081525",
+      "command": "zcode",
+      "traceId": "706917f0-f03a-40e9-bb1d-8f0ebf023af7"
+    },
     {
       "id": "run_e2b9a225",
       "commentId": "7523208036",
@@ -2123,6 +2139,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-08T17:12:57Z"
+    "updatedAt": "2026-12-09T06:05:47Z"
   }
 }
