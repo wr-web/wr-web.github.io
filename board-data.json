@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T12:38:16.671Z",
+  "generatedAt": "2026-12-09T12:48:16.497Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 177,
     "todaySessions": 6,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 211421474,
     "totalTokens": 4122007511,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T12:36:04.665Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2279375243
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1408,7 +1408,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,7 +1969,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T12:38:16.671Z",
+    "fetchedAt": "2026-12-09T12:48:16.497Z",
     "error": null
   },
   "runs": [
