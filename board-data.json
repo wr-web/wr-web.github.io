@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T06:08:45.901Z",
+  "generatedAt": "2026-12-09T06:18:21.231Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 176,
     "todaySessions": 5,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 146205428,
     "totalTokens": 4056791465,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_4695633c-9845-4dad-b5a5-9ae97133b961",
         "title": "看板触发的 ZCode 会话",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-09T06:08:38.615Z",
         "createdAt": "2026-12-09T06:05:58.658Z",
         "tokens": 1133397
@@ -548,6 +548,24 @@
         "prs": [
           {
             "repo": "ros2/launch",
+            "number": 1088,
+            "title": "Add OptionalDeclareLaunchArgument",
+            "url": "https://github.com/ros2/launch/pull/1088",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-07T15:42:56Z",
+            "updatedAt": "2026-12-09T06:10:24Z"
+          },
+          {
+            "repo": "ros2/launch",
             "number": 1090,
             "title": "Warn when an include overrides a declared default",
             "url": "https://github.com/ros2/launch/pull/1090",
@@ -563,24 +581,6 @@
             "proof": "",
             "createdAt": "2026-12-08T15:42:56Z",
             "updatedAt": "2026-12-09T06:08:12Z"
-          },
-          {
-            "repo": "ros2/launch",
-            "number": 1088,
-            "title": "Add OptionalDeclareLaunchArgument",
-            "url": "https://github.com/ros2/launch/pull/1088",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-07T15:42:56Z",
-            "updatedAt": "2026-12-09T01:43:48Z"
           }
         ]
       },
@@ -618,7 +618,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-07T06:10:10Z",
-            "updatedAt": "2026-12-09T01:42:12Z"
+            "updatedAt": "2026-12-09T06:11:50Z"
           }
         ]
       },
@@ -670,11 +670,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -686,9 +686,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1951,7 +1951,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T06:08:45.901Z",
+    "fetchedAt": "2026-12-09T06:18:21.231Z",
     "error": null
   },
   "runs": [
@@ -2139,6 +2139,6 @@
       "board",
       "focus:zcode"
     ],
-    "updatedAt": "2026-12-09T06:05:47Z"
+    "updatedAt": "2026-12-09T06:08:52Z"
   }
 }
