@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-09T18:48:14.117Z",
+  "generatedAt": "2026-12-10T14:10:51.334Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 179,
     "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 4396963,
-    "totalTokens": 4232003863,
+    "todayTokens": 7724954,
+    "totalTokens": 4235331854,
     "recent": [
+      {
+        "id": "sess_da68eeea-5ae0-4471-b982-e1a8e64bb981",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-09T20:29:29.581Z",
+        "createdAt": "2026-12-08T21:00:10.015Z",
+        "tokens": 38447911
+      },
+      {
+        "id": "sess_6add5d59-9a52-4cd9-9744-68b79093dbb5",
+        "title": "每12小时一次：ROS2 生态 issue→PR 自动化",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-09T20:29:20.006Z",
+        "createdAt": "2026-12-06T18:15:43.380Z",
+        "tokens": 187803523
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -44,24 +62,6 @@
         "updatedAt": "2026-12-09T15:20:50.204Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 61249139
-      },
-      {
-        "id": "sess_1b53b34a-aff9-4296-9f55-959b7643f79f",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-09T15:05:58.474Z",
-        "createdAt": "2026-12-09T15:00:14.794Z",
-        "tokens": 1271661
-      },
-      {
-        "id": "sess_d63c2583-64b0-4768-98f0-081f04a4c3da",
-        "title": "修改 PR 描述并补充信息",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-09T13:56:26.095Z",
-        "createdAt": "2026-12-09T13:50:58.688Z",
-        "tokens": 983300
       }
     ]
   },
@@ -123,8 +123,8 @@
     ]
   },
   "pullRequests": {
-    "total": 60,
-    "projectCount": 38,
+    "total": 59,
+    "projectCount": 37,
     "averageScore": 4.35,
     "scored": 20,
     "projects": [
@@ -162,7 +162,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-09T09:13:36Z"
+            "updatedAt": "2026-12-09T21:53:51Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -364,6 +364,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 194939,
+            "title": "fix(agents): refresh provider catalogs only for the published owners",
+            "url": "https://github.com/openclaw/openclaw/pull/194939",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-08T01:54:13Z",
+            "updatedAt": "2026-12-09T20:45:58Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 198374,
             "title": "fix(daemon): name the refused Scheduled Task action shape",
             "url": "https://github.com/openclaw/openclaw/pull/198374",
@@ -379,24 +397,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-13T16:47:05Z",
             "updatedAt": "2026-11-29T21:30:09Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194939,
-            "title": "fix(agents): refresh provider catalogs only for the published owners",
-            "url": "https://github.com/openclaw/openclaw/pull/194939",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "waiting",
-            "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-08T01:54:13Z",
-            "updatedAt": "2026-11-27T19:08:28Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -713,44 +713,6 @@
             "proof": "",
             "createdAt": "2026-12-06T18:36:35Z",
             "updatedAt": "2026-12-09T09:34:25Z"
-          }
-        ]
-      },
-      {
-        "repo": "gazebosim/docs",
-        "total": 1,
-        "scored": 0,
-        "averageScore": 0,
-        "latestCreatedAt": "2026-12-06T18:34:49.000Z",
-        "counts": {
-          "ready": 0,
-          "waiting": 0,
-          "needsProof": 0,
-          "conflict": 0,
-          "draft": 0,
-          "changes": 0,
-          "approved": 0,
-          "open": 1,
-          "unknown": 0
-        },
-        "prs": [
-          {
-            "repo": "gazebosim/docs",
-            "number": 737,
-            "title": "Docs: add how to cite Gazebo",
-            "url": "https://github.com/gazebosim/docs/pull/737",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "REVIEW_REQUIRED",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-06T18:34:49Z",
-            "updatedAt": "2026-12-06T18:34:50Z"
           }
         ]
       },
@@ -1408,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1969,9 +1931,8 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T16:58:17.929Z",
-    "error": "Post \"https://api.github.com/graphql\": EOF",
-    "stale": true
+    "fetchedAt": "2026-12-10T14:10:51.334Z",
+    "error": null
   },
   "runs": [
     {
