@@ -1,29 +1,38 @@
 {
-  "generatedAt": "2026-12-10T15:50:54.555Z",
+  "generatedAt": "2026-12-10T16:00:52.926Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 183,
-    "todaySessions": 4,
-    "activeSessions": 2,
-    "todayTokens": 38241377,
-    "totalTokens": 4265848277,
+    "todaySessions": 0,
+    "activeSessions": 3,
+    "todayTokens": 0,
+    "totalTokens": 4266526421,
     "recent": [
       {
         "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
         "title": "我有一个论文的 idea，现在基于 transformer 的各种 LLM，训练和推理，基本上是结构固定的。 /g...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T15:50:54.403Z",
+        "updatedAt": "2026-12-10T16:00:51.857Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-10T15:56:29.792Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 4305459
       },
       {
         "id": "sess_6b84636e-accf-4504-8d47-acacddc445b8",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T15:47:38.284Z",
+        "updatedAt": "2026-12-10T15:56:13.123Z",
         "createdAt": "2026-12-10T15:00:09.410Z",
         "tokens": 0
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-10T15:37:05.896Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2291503022
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-10T15:31:50.654Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 143772671
       }
     ]
   },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T15:50:54.555Z",
+    "fetchedAt": "2026-12-10T16:00:52.926Z",
     "error": null
   },
   "runs": [
