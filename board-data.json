@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-10T14:50:53.128Z",
+  "generatedAt": "2026-12-10T15:00:53.489Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 179,
-    "todaySessions": 0,
-    "activeSessions": 0,
+    "totalSessions": 180,
+    "todaySessions": 1,
+    "activeSessions": 1,
     "todayTokens": 13942773,
     "totalTokens": 4241549673,
     "recent": [
+      {
+        "id": "sess_6b84636e-accf-4504-8d47-acacddc445b8",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-10T15:00:52.866Z",
+        "createdAt": "2026-12-10T15:00:09.410Z",
+        "tokens": 0
+      },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T15:55:45.005Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 3627315
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-09T15:31:29.454Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 139963951
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1028,7 +1028,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T14:50:53.128Z",
+    "fetchedAt": "2026-12-10T15:00:53.489Z",
     "error": null
   },
   "runs": [
