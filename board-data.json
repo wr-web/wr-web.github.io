@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T21:40:52.145Z",
+  "generatedAt": "2026-12-10T21:50:49.967Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 184,
     "todaySessions": 1,
-    "activeSessions": 2,
+    "activeSessions": 0,
     "todayTokens": 29102289,
     "totalTokens": 4683042563,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_7463dfc8-662a-409d-9b09-ec4c5cb6645b",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-10T21:37:18.633Z",
         "createdAt": "2026-12-10T21:00:19.017Z",
         "tokens": 11200383
@@ -22,7 +22,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-10T21:36:18.427Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2298929303
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T21:40:52.145Z",
+    "fetchedAt": "2026-12-10T21:50:49.967Z",
     "error": null
   },
   "runs": [
