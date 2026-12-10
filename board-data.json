@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-10T21:30:51.146Z",
+  "generatedAt": "2026-12-10T21:40:52.145Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 184,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 5514161,
-    "totalTokens": 4659454435,
+    "activeSessions": 2,
+    "todayTokens": 29102289,
+    "totalTokens": 4683042563,
     "recent": [
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-10T21:30:50.250Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 143772671
-      },
       {
         "id": "sess_7463dfc8-662a-409d-9b09-ec4c5cb6645b",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "idle",
-        "updatedAt": "2026-12-10T21:21:06.276Z",
+        "status": "active",
+        "updatedAt": "2026-12-10T21:37:18.633Z",
         "createdAt": "2026-12-10T21:00:19.017Z",
-        "tokens": 0
+        "tokens": 11200383
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-10T21:36:18.427Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2298929303
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "completed",
+        "updatedAt": "2026-12-10T21:31:09.365Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 151572793
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-10T21:20:43.905Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 78056931
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-10T18:35:39.535Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2294341680
       },
       {
         "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T21:30:51.146Z",
+    "fetchedAt": "2026-12-10T21:40:52.145Z",
     "error": null
   },
   "runs": [
