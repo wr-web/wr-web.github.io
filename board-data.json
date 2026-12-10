@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:20:50.913Z",
+  "generatedAt": "2026-12-10T16:30:51.266Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "我有一个论文的 idea，现在基于 transformer 的各种 LLM，训练和推理，基本上是结构固定的。 /g...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T16:20:38.089Z",
+        "updatedAt": "2026-12-10T16:30:49.876Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T16:19:44.222Z",
+        "updatedAt": "2026-12-10T16:30:21.740Z",
         "createdAt": "2026-12-10T15:00:09.410Z",
         "tokens": 0
       },
@@ -212,13 +212,13 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-09T21:53:51Z"
+            "updatedAt": "2026-12-10T16:30:30Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T16:20:50.913Z",
+    "fetchedAt": "2026-12-10T16:30:51.266Z",
     "error": null
   },
   "runs": [
