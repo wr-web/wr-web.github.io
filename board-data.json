@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-10T20:50:50.873Z",
+  "generatedAt": "2026-12-10T21:00:49.530Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 183,
-    "todaySessions": 0,
-    "activeSessions": 0,
+    "totalSessions": 184,
+    "todaySessions": 1,
+    "activeSessions": 1,
     "todayTokens": 2838658,
     "totalTokens": 4656778932,
     "recent": [
+      {
+        "id": "sess_7463dfc8-662a-409d-9b09-ec4c5cb6645b",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-10T21:00:48.770Z",
+        "createdAt": "2026-12-10T21:00:19.017Z",
+        "tokens": 0
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-10T15:45:04.096Z",
         "createdAt": "2026-12-10T15:39:45.138Z",
         "tokens": 1264776
-      },
-      {
-        "id": "sess_subagent_agent_470c624c-c9ec-4f4d-bc42-a7d935c7e2bc",
-        "title": "You are doing a literature survey via web search (WebSear...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-10T15:41:45.135Z",
-        "createdAt": "2026-12-10T15:39:45.032Z",
-        "tokens": 620334
       }
     ]
   },
@@ -212,7 +212,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -230,7 +230,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -482,7 +482,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -500,7 +500,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1502,7 +1502,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T20:50:50.873Z",
+    "fetchedAt": "2026-12-10T21:00:49.530Z",
     "error": null
   },
   "runs": [
