@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-10T14:20:52.777Z",
+  "generatedAt": "2026-12-10T14:30:51.145Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 179,
     "todaySessions": 0,
-    "activeSessions": 0,
-    "todayTokens": 7724954,
-    "totalTokens": 4235331854,
+    "activeSessions": 1,
+    "todayTokens": 13942773,
+    "totalTokens": 4241549673,
     "recent": [
+      {
+        "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
+        "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-10T14:26:24.931Z",
+        "createdAt": "2026-12-06T19:01:51.683Z",
+        "tokens": 72322782
+      },
       {
         "id": "sess_da68eeea-5ae0-4471-b982-e1a8e64bb981",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-09T15:31:29.454Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 139963951
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-09T15:20:50.204Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 61249139
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1028,7 +1028,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T14:20:52.777Z",
+    "fetchedAt": "2026-12-10T14:30:51.145Z",
     "error": null
   },
   "runs": [
