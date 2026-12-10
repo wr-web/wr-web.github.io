@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T16:00:52.926Z",
+  "generatedAt": "2026-12-10T16:10:52.053Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 183,
     "todaySessions": 0,
-    "activeSessions": 3,
+    "activeSessions": 2,
     "todayTokens": 0,
     "totalTokens": 4266526421,
     "recent": [
@@ -14,27 +14,27 @@
         "title": "我有一个论文的 idea，现在基于 transformer 的各种 LLM，训练和推理，基本上是结构固定的。 /g...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T16:00:51.857Z",
+        "updatedAt": "2026-12-10T16:10:49.660Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
-        "title": "Ray PR 维护 loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "active",
-        "updatedAt": "2026-12-10T15:56:29.792Z",
-        "createdAt": "2026-12-06T18:47:56.146Z",
-        "tokens": 4305459
       },
       {
         "id": "sess_6b84636e-accf-4504-8d47-acacddc445b8",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-10T15:56:13.123Z",
+        "updatedAt": "2026-12-10T16:10:25.333Z",
         "createdAt": "2026-12-10T15:00:09.410Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-10T15:56:29.792Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 4305459
       },
       {
         "id": "sess_subagent_agent_69161c24-3bc0-4e91-be0f-1e01f2d80052",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T16:00:52.926Z",
+    "fetchedAt": "2026-12-10T16:10:52.053Z",
     "error": null
   },
   "runs": [
