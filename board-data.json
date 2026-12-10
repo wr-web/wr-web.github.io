@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-10T18:30:53.222Z",
+  "generatedAt": "2026-12-10T18:40:53.149Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 183,
     "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 0,
-    "totalTokens": 4653940274,
+    "todayTokens": 2838658,
+    "totalTokens": 4656778932,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-10T18:35:39.535Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2294341680
+      },
       {
         "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
         "title": "设计类脑耦合式LLM训练与推理方法",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-10T15:41:45.135Z",
         "createdAt": "2026-12-10T15:39:45.032Z",
         "tokens": 620334
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-10T15:37:05.896Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2291503022
       }
     ]
   },
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1502,7 +1502,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T18:30:53.222Z",
+    "fetchedAt": "2026-12-10T18:40:53.149Z",
     "error": null
   },
   "runs": [
