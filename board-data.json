@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-10T21:10:50.859Z",
+  "generatedAt": "2026-12-10T21:20:50.550Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 184,
     "todaySessions": 1,
     "activeSessions": 1,
-    "todayTokens": 2838658,
-    "totalTokens": 4656778932,
+    "todayTokens": 5514161,
+    "totalTokens": 4659454435,
     "recent": [
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-10T21:20:43.905Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 78056931
+      },
       {
         "id": "sess_7463dfc8-662a-409d-9b09-ec4c5cb6645b",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-10T21:10:45.595Z",
+        "status": "idle",
+        "updatedAt": "2026-12-10T21:13:51.985Z",
         "createdAt": "2026-12-10T21:00:19.017Z",
         "tokens": 0
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-10T15:56:29.792Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 4305459
-      },
-      {
-        "id": "sess_subagent_agent_69161c24-3bc0-4e91-be0f-1e01f2d80052",
-        "title": "You are doing a literature survey via web search (WebSear...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-10T15:45:04.096Z",
-        "createdAt": "2026-12-10T15:39:45.138Z",
-        "tokens": 1264776
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -174,7 +174,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -212,7 +212,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-10T21:10:50.859Z",
+    "fetchedAt": "2026-12-10T21:20:50.550Z",
     "error": null
   },
   "runs": [
