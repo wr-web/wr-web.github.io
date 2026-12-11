@@ -1,19 +1,28 @@
 {
-  "generatedAt": "2026-12-11T13:40:49.113Z",
+  "generatedAt": "2026-12-11T13:50:48.696Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 187,
     "todaySessions": 4,
-    "activeSessions": 3,
-    "todayTokens": 245631932,
-    "totalTokens": 4899572206,
+    "activeSessions": 1,
+    "todayTokens": 245747609,
+    "totalTokens": 4899687883,
     "recent": [
+      {
+        "id": "sess_623e46d0-5efd-4ac6-a13b-96b822606021",
+        "title": "配置 Google Colab CLI 并登录查账",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-11T13:50:48.643Z",
+        "createdAt": "2026-12-11T13:31:21.135Z",
+        "tokens": 842771
+      },
       {
         "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-11T13:39:01.913Z",
         "createdAt": "2026-12-11T09:00:16.350Z",
         "tokens": 34643157
@@ -22,19 +31,10 @@
         "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
         "title": "设计类脑耦合式LLM训练与推理方法",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-11T13:37:23.182Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 354063458
-      },
-      {
-        "id": "sess_623e46d0-5efd-4ac6-a13b-96b822606021",
-        "title": "配置 Google Colab CLI 并登录查账",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-11T13:36:29.607Z",
-        "createdAt": "2026-12-11T13:31:21.135Z",
-        "tokens": 727094
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T13:40:49.113Z",
+    "fetchedAt": "2026-12-11T13:50:48.696Z",
     "error": null
   },
   "runs": [
