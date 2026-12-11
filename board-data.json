@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T18:40:49.158Z",
+  "generatedAt": "2026-12-11T18:50:50.409Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 191,
     "todaySessions": 0,
     "activeSessions": 1,
-    "todayTokens": 6823355,
-    "totalTokens": 4968315691,
+    "todayTokens": 32541589,
+    "totalTokens": 4994033925,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T18:40:30.560Z",
+        "updatedAt": "2026-12-11T18:47:58.953Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2375536537
+        "tokens": 2401254771
       },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
@@ -125,24 +125,24 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.32,
-    "scored": 19,
+    "averageScore": 4.39,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
-        "scored": 19,
-        "averageScore": 4.32,
-        "latestCreatedAt": "2026-12-11T03:50:42.000Z",
+        "scored": 18,
+        "averageScore": 4.39,
+        "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 11,
           "waiting": 7,
           "needsProof": 0,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 2,
           "unknown": 0
         },
         "prs": [
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -454,24 +454,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 188739,
-            "title": "fix(infra): name the rejected artifact when snapshot reclamation skips",
-            "url": "https://github.com/openclaw/openclaw/pull/188739",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P3",
-            "proof": "sufficient",
-            "createdAt": "2026-10-30T21:48:10Z",
-            "updatedAt": "2026-12-06T22:58:37Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 191118,
             "title": "fix(matrix): expand access groups in DM and room allowlists",
             "url": "https://github.com/openclaw/openclaw/pull/191118",
@@ -487,6 +469,24 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-11T18:49:13Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T18:40:49.158Z",
+    "fetchedAt": "2026-12-11T18:50:50.409Z",
     "error": null
   },
   "runs": [
