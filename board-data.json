@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T18:50:50.409Z",
+  "generatedAt": "2026-12-11T19:00:49.777Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 191,
     "todaySessions": 0,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 32541589,
     "totalTokens": 4994033925,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-11T18:47:58.953Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2401254771
@@ -125,24 +125,24 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.39,
-    "scored": 18,
+    "averageScore": 4.26,
+    "scored": 19,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
-        "scored": 18,
-        "averageScore": 4.39,
+        "scored": 19,
+        "averageScore": 4.26,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 11,
           "waiting": 7,
-          "needsProof": 0,
+          "needsProof": 1,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 2,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -475,18 +475,18 @@
             "number": 218545,
             "title": "fix(bedrock): retry transient IMDS credential failures",
             "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-11T18:49:13Z"
+            "updatedAt": "2026-12-11T18:55:07Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T18:50:50.409Z",
+    "fetchedAt": "2026-12-11T19:00:49.777Z",
     "error": null
   },
   "runs": [
