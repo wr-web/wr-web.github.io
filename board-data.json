@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-11T15:30:50.942Z",
+  "generatedAt": "2026-12-11T15:40:51.898Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 191,
     "todaySessions": 8,
     "activeSessions": 1,
-    "todayTokens": 297174492,
-    "totalTokens": 4951114766,
+    "todayTokens": 305457905,
+    "totalTokens": 4959398179,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-11T15:35:56.483Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2375536537
+      },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-11T15:30:49.393Z",
+        "status": "completed",
+        "updatedAt": "2026-12-11T15:30:59.254Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 169940997
+        "tokens": 174189501
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T15:03:14.519Z",
         "createdAt": "2026-12-11T15:03:12.594Z",
         "tokens": 21859
-      },
-      {
-        "id": "sess_326f6686-6437-4a0c-819e-7603f6a56422",
-        "title": "Reply with exactly: OK",
-        "directory": "zcode-smoke",
-        "status": "completed",
-        "updatedAt": "2026-12-11T14:47:25.883Z",
-        "createdAt": "2026-12-11T14:47:22.909Z",
-        "tokens": 22008
       }
     ]
   },
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T15:30:50.942Z",
+    "fetchedAt": "2026-12-11T15:40:51.898Z",
     "error": null
   },
   "runs": [
