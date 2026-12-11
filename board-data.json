@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:00:49.924Z",
+  "generatedAt": "2026-12-11T13:10:48.835Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,10 +10,19 @@
     "totalTokens": 4879448527,
     "recent": [
       {
+        "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-11T13:08:25.021Z",
+        "createdAt": "2026-12-11T09:00:16.350Z",
+        "tokens": 20610206
+      },
+      {
         "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
         "title": "设计类脑耦合式LLM训练与推理方法",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-11T12:59:32.594Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 348699824
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-11T09:55:53.055Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 5845911
-      },
-      {
-        "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-11T09:38:20.833Z",
-        "createdAt": "2026-12-11T09:00:16.350Z",
-        "tokens": 20610206
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T13:00:49.924Z",
+    "fetchedAt": "2026-12-11T13:10:48.835Z",
     "error": null
   },
   "runs": [
