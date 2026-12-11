@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T12:40:50.161Z",
+  "generatedAt": "2026-12-11T12:50:49.373Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 186,
     "todaySessions": 3,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 160822156,
     "totalTokens": 4814762430,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "设计类脑耦合式LLM训练与推理方法",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T12:40:33.596Z",
+        "updatedAt": "2026-12-11T12:50:48.048Z",
         "createdAt": "2026-12-10T15:38:49.350Z",
         "tokens": 284013727
       },
@@ -22,7 +22,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-11T12:36:28.478Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2371501628
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T12:40:50.161Z",
+    "fetchedAt": "2026-12-11T12:50:49.373Z",
     "error": null
   },
   "runs": [
