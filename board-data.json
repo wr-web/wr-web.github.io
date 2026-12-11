@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:40:49.967Z",
+  "generatedAt": "2026-12-11T00:50:53.482Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -464,7 +464,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -686,7 +686,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T00:40:49.967Z",
+    "fetchedAt": "2026-12-11T00:50:53.482Z",
     "error": null
   },
   "runs": [
