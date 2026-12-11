@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-11T13:30:50.306Z",
+  "generatedAt": "2026-12-11T13:40:49.113Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 186,
-    "todaySessions": 3,
-    "activeSessions": 2,
-    "todayTokens": 225508253,
-    "totalTokens": 4879448527,
+    "totalSessions": 187,
+    "todaySessions": 4,
+    "activeSessions": 3,
+    "todayTokens": 245631932,
+    "totalTokens": 4899572206,
     "recent": [
-      {
-        "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
-        "title": "设计类脑耦合式LLM训练与推理方法",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-11T13:29:58.456Z",
-        "createdAt": "2026-12-10T15:38:49.350Z",
-        "tokens": 348699824
-      },
       {
         "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T13:29:28.324Z",
+        "updatedAt": "2026-12-11T13:39:01.913Z",
         "createdAt": "2026-12-11T09:00:16.350Z",
-        "tokens": 20610206
+        "tokens": 34643157
+      },
+      {
+        "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
+        "title": "设计类脑耦合式LLM训练与推理方法",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-11T13:37:23.182Z",
+        "createdAt": "2026-12-10T15:38:49.350Z",
+        "tokens": 354063458
+      },
+      {
+        "id": "sess_623e46d0-5efd-4ac6-a13b-96b822606021",
+        "title": "配置 Google Colab CLI 并登录查账",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-11T13:36:29.607Z",
+        "createdAt": "2026-12-11T13:31:21.135Z",
+        "tokens": 727094
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T09:31:16.695Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 169940997
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-11T09:21:02.337Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 83994831
       }
     ]
   },
@@ -125,19 +125,19 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.3,
+    "averageScore": 4.15,
     "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 20,
-        "averageScore": 4.3,
+        "averageScore": 4.15,
         "latestCreatedAt": "2026-12-11T03:50:42.000Z",
         "counts": {
-          "ready": 13,
+          "ready": 12,
           "waiting": 7,
-          "needsProof": 0,
+          "needsProof": 1,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -346,24 +346,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 218127,
-            "title": "fix(telegram): let plugin button handlers format edited cards",
-            "url": "https://github.com/openclaw/openclaw/pull/218127",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-11T13:29:15Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 194939,
             "title": "fix(agents): refresh provider catalogs only for the published owners",
             "url": "https://github.com/openclaw/openclaw/pull/194939",
@@ -505,6 +487,24 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218127,
+            "title": "fix(telegram): let plugin button handlers format edited cards",
+            "url": "https://github.com/openclaw/openclaw/pull/218127",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-11T03:50:42Z",
+            "updatedAt": "2026-12-11T13:38:32Z"
           }
         ]
       },
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T13:30:50.306Z",
+    "fetchedAt": "2026-12-11T13:40:49.113Z",
     "error": null
   },
   "runs": [
