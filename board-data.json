@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-11T03:50:52.748Z",
+  "generatedAt": "2026-12-11T04:00:49.936Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 185,
     "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 63184527,
-    "totalTokens": 4717124801,
+    "activeSessions": 0,
+    "todayTokens": 103015423,
+    "totalTokens": 4756955697,
     "recent": [
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-11T03:55:41.105Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 5340446
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-11T03:50:50.771Z",
+        "status": "completed",
+        "updatedAt": "2026-12-11T03:51:11.955Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2302407945
+        "tokens": 2341755254
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T03:16:34.197Z",
         "createdAt": "2026-12-11T03:00:07.318Z",
         "tokens": 6155562
-      },
-      {
-        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
-        "title": "Ray PR 维护 loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-10T21:55:49.210Z",
-        "createdAt": "2026-12-06T18:47:56.146Z",
-        "tokens": 4856859
       }
     ]
   },
@@ -123,77 +123,21 @@
     ]
   },
   "pullRequests": {
-    "total": 59,
+    "total": 60,
     "projectCount": 37,
-    "averageScore": 4.26,
-    "scored": 19,
+    "averageScore": 4.1,
+    "scored": 20,
     "projects": [
       {
-        "repo": "ray-project/ray",
-        "total": 2,
-        "scored": 0,
-        "averageScore": 0,
-        "latestCreatedAt": "2026-12-10T15:23:04.000Z",
-        "counts": {
-          "ready": 0,
-          "waiting": 0,
-          "needsProof": 0,
-          "conflict": 0,
-          "draft": 0,
-          "changes": 0,
-          "approved": 0,
-          "open": 2,
-          "unknown": 0
-        },
-        "prs": [
-          {
-            "repo": "ray-project/ray",
-            "number": 68980,
-            "title": "[Data] Add optional dask extra for dask-on-ray",
-            "url": "https://github.com/ray-project/ray/pull/68980",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "REVIEW_REQUIRED",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-10T15:23:04Z",
-            "updatedAt": "2026-12-10T19:02:00Z"
-          },
-          {
-            "repo": "ray-project/ray",
-            "number": 68884,
-            "title": "[Data] Build row-sized output buffers once",
-            "url": "https://github.com/ray-project/ray/pull/68884",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "REVIEW_REQUIRED",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-06T18:46:42Z",
-            "updatedAt": "2026-12-07T09:47:03Z"
-          }
-        ]
-      },
-      {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 19,
-        "averageScore": 4.26,
-        "latestCreatedAt": "2026-12-09T06:45:41.000Z",
+        "total": 20,
+        "scored": 20,
+        "averageScore": 4.1,
+        "latestCreatedAt": "2026-12-11T03:50:42.000Z",
         "counts": {
           "ready": 12,
           "waiting": 7,
-          "needsProof": 0,
+          "needsProof": 1,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -543,6 +487,80 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218127,
+            "title": "fix(telegram): let plugin button handlers format edited cards",
+            "url": "https://github.com/openclaw/openclaw/pull/218127",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "📸 screenshot",
+            "createdAt": "2026-12-11T03:50:42Z",
+            "updatedAt": "2026-12-11T03:58:32Z"
+          }
+        ]
+      },
+      {
+        "repo": "ray-project/ray",
+        "total": 2,
+        "scored": 0,
+        "averageScore": 0,
+        "latestCreatedAt": "2026-12-10T15:23:04.000Z",
+        "counts": {
+          "ready": 0,
+          "waiting": 0,
+          "needsProof": 0,
+          "conflict": 0,
+          "draft": 0,
+          "changes": 0,
+          "approved": 0,
+          "open": 2,
+          "unknown": 0
+        },
+        "prs": [
+          {
+            "repo": "ray-project/ray",
+            "number": 68980,
+            "title": "[Data] Add optional dask extra for dask-on-ray",
+            "url": "https://github.com/ray-project/ray/pull/68980",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "REVIEW_REQUIRED",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-10T15:23:04Z",
+            "updatedAt": "2026-12-10T19:02:00Z"
+          },
+          {
+            "repo": "ray-project/ray",
+            "number": 68884,
+            "title": "[Data] Build row-sized output buffers once",
+            "url": "https://github.com/ray-project/ray/pull/68884",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "REVIEW_REQUIRED",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-06T18:46:42Z",
+            "updatedAt": "2026-12-07T09:47:03Z"
           }
         ]
       },
@@ -1931,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T03:50:52.748Z",
+    "fetchedAt": "2026-12-11T04:00:49.936Z",
     "error": null
   },
   "runs": [
