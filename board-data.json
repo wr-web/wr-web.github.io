@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:10:49.895Z",
+  "generatedAt": "2026-12-11T19:20:50.625Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -162,7 +162,7 @@
             "priority": "P1",
             "proof": "sufficient",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-11T19:01:56Z"
+            "updatedAt": "2026-12-11T19:11:59Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -498,7 +498,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T19:10:49.895Z",
+    "fetchedAt": "2026-12-11T19:20:50.625Z",
     "error": null
   },
   "runs": [
