@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-11T09:30:52.457Z",
+  "generatedAt": "2026-12-11T09:40:51.247Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 186,
     "todaySessions": 3,
     "activeSessions": 2,
-    "todayTokens": 127588216,
-    "totalTokens": 4781528490,
+    "todayTokens": 156330711,
+    "totalTokens": 4810270985,
     "recent": [
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-11T09:30:51.222Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 165759565
-      },
       {
         "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T09:30:02.483Z",
+        "updatedAt": "2026-12-11T09:38:20.833Z",
         "createdAt": "2026-12-11T09:00:16.350Z",
-        "tokens": 0
+        "tokens": 20610206
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-11T09:35:53.352Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2367515648
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "completed",
+        "updatedAt": "2026-12-11T09:31:16.695Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 169940997
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-11T09:21:02.337Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 83994831
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-11T06:46:35.347Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2363564791
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -125,27 +125,63 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.11,
-    "scored": 18,
+    "averageScore": 4.3,
+    "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
-        "scored": 18,
-        "averageScore": 4.11,
+        "scored": 20,
+        "averageScore": 4.3,
         "latestCreatedAt": "2026-12-11T03:50:42.000Z",
         "counts": {
-          "ready": 10,
-          "waiting": 8,
+          "ready": 13,
+          "waiting": 7,
           "needsProof": 0,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 2,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-11T09:32:58Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 207071,
+            "title": "fix(cron): name the automations tool in outcome guidance",
+            "url": "https://github.com/openclaw/openclaw/pull/207071",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-28T00:42:47Z",
+            "updatedAt": "2026-12-11T09:32:13Z"
+          },
           {
             "repo": "openclaw/openclaw",
             "number": 216648,
@@ -310,6 +346,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 218127,
+            "title": "fix(telegram): let plugin button handlers format edited cards",
+            "url": "https://github.com/openclaw/openclaw/pull/218127",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-11T03:50:42Z",
+            "updatedAt": "2026-12-11T09:32:48Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 194939,
             "title": "fix(agents): refresh provider catalogs only for the published owners",
             "url": "https://github.com/openclaw/openclaw/pull/194939",
@@ -451,60 +505,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 218127,
-            "title": "fix(telegram): let plugin button handlers format edited cards",
-            "url": "https://github.com/openclaw/openclaw/pull/218127",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-11T09:24:47Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-11T09:26:17Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 207071,
-            "title": "fix(cron): name the automations tool in outcome guidance",
-            "url": "https://github.com/openclaw/openclaw/pull/207071",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-11-28T00:42:47Z",
-            "updatedAt": "2026-12-11T09:26:12Z"
           }
         ]
       },
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T09:30:52.457Z",
+    "fetchedAt": "2026-12-11T09:40:51.247Z",
     "error": null
   },
   "runs": [
