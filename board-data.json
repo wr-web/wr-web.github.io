@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:20:51.453Z",
+  "generatedAt": "2026-12-11T04:30:51.234Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -125,45 +125,27 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.1,
-    "scored": 20,
+    "averageScore": 4.06,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
-        "scored": 20,
-        "averageScore": 4.1,
+        "scored": 18,
+        "averageScore": 4.06,
         "latestCreatedAt": "2026-12-11T03:50:42.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 10,
           "waiting": 7,
           "needsProof": 1,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 2,
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 207071,
-            "title": "fix(cron): name the automations tool in outcome guidance",
-            "url": "https://github.com/openclaw/openclaw/pull/207071",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-28T00:42:47Z",
-            "updatedAt": "2026-12-11T03:15:39Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 216648,
@@ -328,24 +310,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-11T03:10:55Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 194939,
             "title": "fix(agents): refresh provider catalogs only for the published owners",
             "url": "https://github.com/openclaw/openclaw/pull/194939",
@@ -354,7 +318,7 @@
             "ratingEmoji": "🐚",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -504,7 +468,43 @@
             "priority": "P2",
             "proof": "📸 screenshot",
             "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-11T03:58:32Z"
+            "updatedAt": "2026-12-11T04:29:54Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 207071,
+            "title": "fix(cron): name the automations tool in outcome guidance",
+            "url": "https://github.com/openclaw/openclaw/pull/207071",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-28T00:42:47Z",
+            "updatedAt": "2026-12-11T04:29:28Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-11T04:28:14Z"
           }
         ]
       },
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T04:20:51.453Z",
+    "fetchedAt": "2026-12-11T04:30:51.234Z",
     "error": null
   },
   "runs": [
