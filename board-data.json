@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T14:00:50.927Z",
+  "generatedAt": "2026-12-11T14:10:48.643Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 187,
     "todaySessions": 4,
     "activeSessions": 1,
-    "todayTokens": 252877885,
-    "totalTokens": 4906818159,
+    "todayTokens": 257137653,
+    "totalTokens": 4911077927,
     "recent": [
       {
         "id": "sess_623e46d0-5efd-4ac6-a13b-96b822606021",
         "title": "配置 Google Colab CLI 并登录查账",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-11T13:56:41.029Z",
+        "updatedAt": "2026-12-11T14:10:46.307Z",
         "createdAt": "2026-12-11T13:31:21.135Z",
-        "tokens": 7973047
+        "tokens": 12232815
       },
       {
         "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T14:00:50.927Z",
+    "fetchedAt": "2026-12-11T14:10:48.643Z",
     "error": null
   },
   "runs": [
