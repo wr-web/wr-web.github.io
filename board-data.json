@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-11T15:00:50.404Z",
+  "generatedAt": "2026-12-11T15:10:49.973Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 190,
-    "todaySessions": 7,
-    "activeSessions": 1,
-    "todayTokens": 268849416,
-    "totalTokens": 4922789690,
+    "totalSessions": 191,
+    "todaySessions": 8,
+    "activeSessions": 2,
+    "todayTokens": 294843126,
+    "totalTokens": 4948783400,
     "recent": [
       {
         "id": "sess_0f96c595-b4b4-462a-9e87-07af919fa35a",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T15:00:37.532Z",
+        "updatedAt": "2026-12-11T15:07:04.805Z",
         "createdAt": "2026-12-11T15:00:05.467Z",
-        "tokens": 0
+        "tokens": 2436639
       },
       {
         "id": "sess_47a5294e-96af-4a8e-8966-d9b61c6c8f7f",
-        "title": "我装了 orca 和 antigravity，zcode 中有 api 模型，antigravity 有订阅，我需...",
+        "title": "将 Antigravity 与 zcode API 模型接入 Orca",
         "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-11T14:55:34.992Z",
+        "status": "active",
+        "updatedAt": "2026-12-11T15:07:02.596Z",
         "createdAt": "2026-12-11T14:32:24.060Z",
-        "tokens": 0
+        "tokens": 23535212
+      },
+      {
+        "id": "sess_48771b85-52f5-41f9-a1bd-ea1107b2e948",
+        "title": "Reply with exactly: OK",
+        "directory": "zcode-smoke",
+        "status": "completed",
+        "updatedAt": "2026-12-11T15:03:14.519Z",
+        "createdAt": "2026-12-11T15:03:12.594Z",
+        "tokens": 21859
       },
       {
         "id": "sess_326f6686-6437-4a0c-819e-7603f6a56422",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T13:39:01.913Z",
         "createdAt": "2026-12-11T09:00:16.350Z",
         "tokens": 34643157
-      },
-      {
-        "id": "sess_a6fa43eb-2b3e-4ec6-b688-9829f4f5f6db",
-        "title": "设计类脑耦合式LLM训练与推理方法",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-11T13:37:23.182Z",
-        "createdAt": "2026-12-10T15:38:49.350Z",
-        "tokens": 354063458
       }
     ]
   },
@@ -192,7 +192,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T15:00:50.404Z",
+    "fetchedAt": "2026-12-11T15:10:49.973Z",
     "error": null
   },
   "runs": [
