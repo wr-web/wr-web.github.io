@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-11T09:20:50.415Z",
+  "generatedAt": "2026-12-11T09:30:52.457Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 186,
     "todaySessions": 3,
     "activeSessions": 2,
-    "todayTokens": 124824960,
-    "totalTokens": 4778765234,
+    "todayTokens": 127588216,
+    "totalTokens": 4781528490,
     "recent": [
       {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
         "status": "active",
-        "updatedAt": "2026-12-11T09:20:49.271Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 81231575
+        "updatedAt": "2026-12-11T09:30:51.222Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 165759565
       },
       {
         "id": "sess_9e2ca7a4-2ce4-4c87-af76-2a0e534e1b0e",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-11T09:19:58.586Z",
+        "updatedAt": "2026-12-11T09:30:02.483Z",
         "createdAt": "2026-12-11T09:00:16.350Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-11T09:21:02.337Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 83994831
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-11T03:55:41.105Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 5340446
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-11T03:32:19.570Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 165759565
       },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
@@ -468,25 +468,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-11T06:52:48Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 207071,
-            "title": "fix(cron): name the automations tool in outcome guidance",
-            "url": "https://github.com/openclaw/openclaw/pull/207071",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-11-28T00:42:47Z",
-            "updatedAt": "2026-12-11T04:29:28Z"
+            "updatedAt": "2026-12-11T09:24:47Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -504,7 +486,25 @@
             "priority": "P1",
             "proof": "",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-11T04:28:14Z"
+            "updatedAt": "2026-12-11T09:26:17Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 207071,
+            "title": "fix(cron): name the automations tool in outcome guidance",
+            "url": "https://github.com/openclaw/openclaw/pull/207071",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-28T00:42:47Z",
+            "updatedAt": "2026-12-11T09:26:12Z"
           }
         ]
       },
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T09:20:50.415Z",
+    "fetchedAt": "2026-12-11T09:30:52.457Z",
     "error": null
   },
   "runs": [
