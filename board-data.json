@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-11T03:30:50.443Z",
+  "generatedAt": "2026-12-11T03:40:49.371Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 185,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 48997755,
-    "totalTokens": 4702938029,
+    "todayTokens": 63184527,
+    "totalTokens": 4717124801,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-11T03:39:46.685Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2302407945
+      },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
-        "updatedAt": "2026-12-11T03:30:49.288Z",
+        "status": "completed",
+        "updatedAt": "2026-12-11T03:32:19.570Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 151572793
+        "tokens": 165759565
       },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-11T03:16:34.197Z",
         "createdAt": "2026-12-11T03:00:07.318Z",
         "tokens": 6155562
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-11T00:35:32.976Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2302407945
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -123,10 +123,10 @@
     ]
   },
   "pullRequests": {
-    "total": 60,
+    "total": 59,
     "projectCount": 37,
-    "averageScore": 4.3,
-    "scored": 20,
+    "averageScore": 4.26,
+    "scored": 19,
     "projects": [
       {
         "repo": "ray-project/ray",
@@ -186,13 +186,13 @@
       },
       {
         "repo": "openclaw/openclaw",
-        "total": 20,
-        "scored": 20,
-        "averageScore": 4.3,
+        "total": 19,
+        "scored": 19,
+        "averageScore": 4.26,
         "latestCreatedAt": "2026-12-09T06:45:41.000Z",
         "counts": {
           "ready": 12,
-          "waiting": 8,
+          "waiting": 7,
           "needsProof": 0,
           "conflict": 0,
           "draft": 0,
@@ -309,24 +309,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-18T21:47:40Z",
             "updatedAt": "2026-12-06T11:05:06Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 187927,
-            "title": "fix(backup): name the stop step when a managed browser locks its profile",
-            "url": "https://github.com/openclaw/openclaw/pull/187927",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "waiting",
-            "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-10-29T22:07:38Z",
-            "updatedAt": "2026-12-05T15:39:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-11T03:30:50.443Z",
+    "fetchedAt": "2026-12-11T03:40:49.371Z",
     "error": null
   },
   "runs": [
