@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-12T09:22:57.550Z",
+  "generatedAt": "2026-12-12T09:32:59.126Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 192,
     "todaySessions": 1,
     "activeSessions": 2,
-    "todayTokens": 55403553,
-    "totalTokens": 5016895889,
+    "todayTokens": 60440569,
+    "totalTokens": 5021932905,
     "recent": [
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-12T09:31:13.819Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 179226517
+      },
       {
         "id": "sess_1e83312c-48b2-418a-9299-a23b1353c1e3",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-12T09:22:55.553Z",
+        "updatedAt": "2026-12-12T09:29:59.508Z",
         "createdAt": "2026-12-12T09:00:10.067Z",
         "tokens": 0
       },
@@ -22,7 +31,7 @@
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-12T09:20:44.519Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 88216393
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T15:55:46.896Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 6374628
-      },
-      {
-        "id": "sess_47a5294e-96af-4a8e-8966-d9b61c6c8f7f",
-        "title": "将 Antigravity 与 zcode API 模型接入 Orca",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-11T15:42:08.365Z",
-        "createdAt": "2026-12-11T14:32:24.060Z",
-        "tokens": 25100652
       }
     ]
   },
@@ -125,20 +125,20 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.21,
+    "averageScore": 4.16,
     "scored": 19,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 19,
-        "averageScore": 4.21,
+        "averageScore": 4.16,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 10,
           "waiting": 7,
           "needsProof": 1,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,33 +154,15 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-09T06:45:41Z",
             "updatedAt": "2026-12-11T21:24:18Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-11T19:11:59Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -343,6 +325,24 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T20:07:41Z",
             "updatedAt": "2026-11-04T05:11:27Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-12T09:31:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T09:22:57.550Z",
+    "fetchedAt": "2026-12-12T09:32:59.126Z",
     "error": null
   },
   "runs": [
