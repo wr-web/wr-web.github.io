@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:22:58.257Z",
+  "generatedAt": "2026-12-12T05:33:00.159Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,6 +10,15 @@
     "totalTokens": 4994033925,
     "recent": [
       {
+        "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
+        "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-12T05:27:25.455Z",
+        "createdAt": "2026-12-06T19:01:51.683Z",
+        "tokens": 85681355
+      },
+      {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
@@ -17,15 +26,6 @@
         "updatedAt": "2026-12-11T18:47:58.953Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2401254771
-      },
-      {
-        "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
-        "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-11T16:25:47.801Z",
-        "createdAt": "2026-12-06T19:01:51.683Z",
-        "tokens": 85681355
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T05:22:58.257Z",
+    "fetchedAt": "2026-12-12T05:33:00.159Z",
     "error": null
   },
   "runs": [
