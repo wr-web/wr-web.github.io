@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-12T05:33:00.159Z",
+  "generatedAt": "2026-12-12T05:42:58.569Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 191,
     "todaySessions": 0,
-    "activeSessions": 0,
-    "todayTokens": 32541589,
-    "totalTokens": 4994033925,
+    "activeSessions": 1,
+    "todayTokens": 46339763,
+    "totalTokens": 5007832099,
     "recent": [
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
         "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-12T05:27:25.455Z",
+        "status": "active",
+        "updatedAt": "2026-12-12T05:38:58.969Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
-        "tokens": 85681355
+        "tokens": 99479529
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -135,10 +135,10 @@
         "averageScore": 4.26,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 10,
+          "ready": 11,
           "waiting": 7,
           "needsProof": 1,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T05:33:00.159Z",
+    "fetchedAt": "2026-12-12T05:42:58.569Z",
     "error": null
   },
   "runs": [
