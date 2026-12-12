@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-12T15:22:58.235Z",
+  "generatedAt": "2026-12-12T15:32:57.974Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 193,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 174540779,
-    "totalTokens": 5136033115,
+    "todayTokens": 181569652,
+    "totalTokens": 5143061988,
     "recent": [
       {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
         "status": "active",
-        "updatedAt": "2026-12-12T15:20:46.748Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 90607619
+        "updatedAt": "2026-12-12T15:31:05.644Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 184339441
       },
       {
         "id": "sess_089dffef-bfc3-4dd3-b5e3-bb5f88419f81",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "completed",
-        "updatedAt": "2026-12-12T15:17:40.793Z",
+        "updatedAt": "2026-12-12T15:24:46.224Z",
         "createdAt": "2026-12-12T15:00:06.445Z",
-        "tokens": 32304893
+        "tokens": 34220842
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-12T15:20:46.748Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 90607619
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-12T09:56:28.180Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 7533613
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-12T09:31:13.819Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 179226517
       }
     ]
   },
@@ -135,9 +135,9 @@
         "averageScore": 4.05,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 11,
-          "waiting": 7,
-          "needsProof": 2,
+          "ready": 10,
+          "waiting": 9,
+          "needsProof": 1,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -328,24 +328,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-12T15:16:41Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 198374,
             "title": "fix(daemon): name the refused Scheduled Task action shape",
             "url": "https://github.com/openclaw/openclaw/pull/198374",
@@ -397,6 +379,42 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-11-22T03:58:42Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-12T15:24:35Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-12T15:24:33Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -472,24 +490,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 218545,
-            "title": "fix(bedrock): retry transient IMDS credential failures",
-            "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-12T15:22:44Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T15:22:58.235Z",
+    "fetchedAt": "2026-12-12T15:32:57.974Z",
     "error": null
   },
   "runs": [
