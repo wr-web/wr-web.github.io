@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-12T21:22:59.003Z",
+  "generatedAt": "2026-12-12T21:32:58.653Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 194,
     "todaySessions": 1,
     "activeSessions": 2,
-    "todayTokens": 21794634,
-    "totalTokens": 5200386147,
+    "todayTokens": 27742663,
+    "totalTokens": 5206334176,
     "recent": [
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "active",
-        "updatedAt": "2026-12-12T21:20:42.908Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 94000189
-      },
       {
         "id": "sess_111f82b7-78a0-4b52-9031-196158e3da71",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-12T21:18:59.336Z",
+        "updatedAt": "2026-12-12T21:32:27.192Z",
         "createdAt": "2026-12-12T21:00:13.465Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-12T21:31:06.447Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 190287470
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-12T21:20:42.908Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 94000189
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-12T15:56:34.014Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 9227688
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-12T15:31:05.644Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 184339441
       }
     ]
   },
@@ -125,14 +125,14 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 3.75,
+    "averageScore": 3.8,
     "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 20,
-        "averageScore": 3.75,
+        "averageScore": 3.8,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
@@ -328,6 +328,42 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-12T21:29:42Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-12T21:24:46Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 201414,
             "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
             "url": "https://github.com/openclaw/openclaw/pull/201414",
@@ -336,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,31 +390,13 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-09T06:45:41Z",
             "updatedAt": "2026-12-12T20:00:58Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-12T19:57:46Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -472,24 +490,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 218545,
-            "title": "fix(bedrock): retry transient IMDS credential failures",
-            "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-12T21:16:40Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T21:22:59.003Z",
+    "fetchedAt": "2026-12-12T21:32:58.653Z",
     "error": null
   },
   "runs": [
