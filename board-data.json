@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-12T18:22:58.100Z",
+  "generatedAt": "2026-12-12T18:32:58.130Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 193,
     "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 0,
-    "totalTokens": 5178591513,
+    "todayTokens": 9260238,
+    "totalTokens": 5187851751,
     "recent": [
+      {
+        "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
+        "title": "每13小时一次：全自动化与 PR 质量审计（复杂高价值导向）",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-12T18:25:14.034Z",
+        "createdAt": "2026-12-06T19:01:51.683Z",
+        "tokens": 108739767
+      },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
         "title": "Ray PR 维护 loop（每12小时一次）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-12T15:20:46.748Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 90607619
-      },
-      {
-        "id": "sess_1e83312c-48b2-418a-9299-a23b1353c1e3",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "interrupted",
-        "updatedAt": "2026-12-12T10:02:08.145Z",
-        "createdAt": "2026-12-12T09:00:10.067Z",
-        "tokens": 42192057
       }
     ]
   },
@@ -480,7 +480,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T18:22:58.100Z",
+    "fetchedAt": "2026-12-12T18:32:58.130Z",
     "error": null
   },
   "runs": [
