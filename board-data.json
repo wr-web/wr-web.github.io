@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-12T12:33:00.659Z",
+  "generatedAt": "2026-12-12T12:42:57.909Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 192,
     "todaySessions": 1,
-    "activeSessions": 0,
-    "todayTokens": 129806306,
-    "totalTokens": 5091298642,
+    "activeSessions": 1,
+    "todayTokens": 138286909,
+    "totalTokens": 5099779245,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-12T12:39:38.751Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2442923663
+      },
       {
         "id": "sess_1e83312c-48b2-418a-9299-a23b1353c1e3",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
@@ -26,15 +35,6 @@
         "updatedAt": "2026-12-12T09:56:28.180Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 7533613
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-12T09:53:19.495Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2434443060
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
@@ -480,13 +480,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "📸 screenshot",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-12T10:01:19Z"
+            "updatedAt": "2026-12-12T12:40:03Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -498,13 +498,13 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-11T17:18:51Z"
+            "updatedAt": "2026-12-12T12:40:23Z"
           }
         ]
       },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T12:33:00.659Z",
+    "fetchedAt": "2026-12-12T12:42:57.909Z",
     "error": null
   },
   "runs": [
