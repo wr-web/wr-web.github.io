@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-12T09:12:59.677Z",
+  "generatedAt": "2026-12-12T09:22:57.550Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 192,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 53513357,
-    "totalTokens": 5015005693,
+    "activeSessions": 2,
+    "todayTokens": 55403553,
+    "totalTokens": 5016895889,
     "recent": [
       {
         "id": "sess_1e83312c-48b2-418a-9299-a23b1353c1e3",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-12T09:10:59.843Z",
+        "updatedAt": "2026-12-12T09:22:55.553Z",
         "createdAt": "2026-12-12T09:00:10.067Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-12T09:20:44.519Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 88216393
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-11T15:42:08.365Z",
         "createdAt": "2026-12-11T14:32:24.060Z",
         "tokens": 25100652
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-11T15:30:59.254Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 174189501
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 4.21,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 10,
+          "ready": 11,
           "waiting": 7,
           "needsProof": 1,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T09:12:59.677Z",
+    "fetchedAt": "2026-12-12T09:22:57.550Z",
     "error": null
   },
   "runs": [
