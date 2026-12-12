@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T06:42:57.751Z",
+  "generatedAt": "2026-12-12T06:52:58.468Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 191,
     "todaySessions": 0,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 53513357,
     "totalTokens": 5015005693,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-12T06:40:13.847Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2408428365
@@ -125,14 +125,14 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 4.26,
+    "averageScore": 4.21,
     "scored": 19,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 19,
-        "averageScore": 4.26,
+        "averageScore": 4.21,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 11,
@@ -475,9 +475,9 @@
             "number": 218545,
             "title": "fix(bedrock): retry transient IMDS credential failures",
             "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
             "mergeable": "clean",
@@ -486,7 +486,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-12T06:40:53Z"
+            "updatedAt": "2026-12-12T06:48:13Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T06:42:57.751Z",
+    "fetchedAt": "2026-12-12T06:52:58.468Z",
     "error": null
   },
   "runs": [
