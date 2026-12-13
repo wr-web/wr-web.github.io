@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-13T15:42:56.513Z",
+  "generatedAt": "2026-12-13T15:52:59.525Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 197,
     "todaySessions": 4,
-    "activeSessions": 1,
-    "todayTokens": 322307469,
-    "totalTokens": 5500898982,
+    "activeSessions": 0,
+    "todayTokens": 401659337,
+    "totalTokens": 5580250850,
     "recent": [
       {
         "id": "sess_5ccf68fe-a12c-4432-8840-f45b86f6c33d",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-13T15:42:33.553Z",
+        "status": "completed",
+        "updatedAt": "2026-12-13T15:44:20.316Z",
         "createdAt": "2026-12-13T15:00:12.319Z",
-        "tokens": 0
+        "tokens": 79351868
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -454,6 +454,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 202745,
+            "title": "fix(gateway): count posted messages as session activity",
+            "url": "https://github.com/openclaw/openclaw/pull/202745",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-20T22:02:25Z",
+            "updatedAt": "2026-12-13T15:51:08Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 194487,
             "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
             "url": "https://github.com/openclaw/openclaw/pull/194487",
@@ -469,24 +487,6 @@
             "proof": "",
             "createdAt": "2026-11-07T05:15:49Z",
             "updatedAt": "2026-12-13T10:11:01Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 202745,
-            "title": "fix(gateway): count posted messages as session activity",
-            "url": "https://github.com/openclaw/openclaw/pull/202745",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-13T10:10:03Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T15:42:56.513Z",
+    "fetchedAt": "2026-12-13T15:52:59.525Z",
     "error": null
   },
   "runs": [
