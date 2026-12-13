@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-13T09:12:57.139Z",
+  "generatedAt": "2026-12-13T09:22:57.932Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 196,
     "todaySessions": 3,
-    "activeSessions": 1,
-    "todayTokens": 206631003,
-    "totalTokens": 5385222516,
+    "activeSessions": 2,
+    "todayTokens": 209105593,
+    "totalTokens": 5387697106,
     "recent": [
       {
         "id": "sess_e83d6032-0763-4a2d-b9f8-b858a14841d1",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T09:10:28.559Z",
+        "updatedAt": "2026-12-13T09:21:37.912Z",
         "createdAt": "2026-12-13T09:00:04.908Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-13T09:20:42.538Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 98433362
       },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-13T03:56:30.305Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 11435841
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-13T03:40:51.299Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 228241576
       }
     ]
   },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T09:12:57.139Z",
+    "fetchedAt": "2026-12-13T09:22:57.932Z",
     "error": null
   },
   "runs": [
