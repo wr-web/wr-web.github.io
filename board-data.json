@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-13T21:52:58.463Z",
+  "generatedAt": "2026-12-13T22:02:58.121Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 199,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 324441870,
-    "totalTokens": 5905668143,
+    "todayTokens": 325447822,
+    "totalTokens": 5906674095,
     "recent": [
       {
         "id": "sess_d33e4e6c-d6d0-4923-b9c9-abd7c4c53bea",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T21:52:53.118Z",
+        "updatedAt": "2026-12-13T21:59:00.622Z",
         "createdAt": "2026-12-13T21:00:19.501Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-13T21:55:33.937Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 14358533
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-13T20:24:48.711Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
         "tokens": 123334577
-      },
-      {
-        "id": "sess_5d88c0b3-b5b1-42c5-99ab-4df4076d596b",
-        "title": "提升 openclaw PR 质量",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-13T20:07:47.742Z",
-        "createdAt": "2026-12-13T17:54:42.918Z",
-        "tokens": 303116780
       }
     ]
   },
@@ -426,13 +426,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-13T21:27:23Z"
+            "updatedAt": "2026-12-13T22:02:47Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T21:52:58.463Z",
+    "fetchedAt": "2026-12-13T22:02:58.121Z",
     "error": null
   },
   "runs": [
