@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:02:56.131Z",
+  "generatedAt": "2026-12-13T19:12:55.509Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "提升 openclaw PR 质量",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T19:02:45.691Z",
+        "updatedAt": "2026-12-13T19:12:45.975Z",
         "createdAt": "2026-12-13T17:54:42.918Z",
         "tokens": 0
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 6,
-          "needsProof": 5,
-          "conflict": 1,
+          "needsProof": 6,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -426,7 +426,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T19:02:56.131Z",
+    "fetchedAt": "2026-12-13T19:12:55.509Z",
     "error": null
   },
   "runs": [
