@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-13T15:22:57.819Z",
+  "generatedAt": "2026-12-13T15:32:59.439Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 197,
     "todaySessions": 4,
     "activeSessions": 2,
-    "todayTokens": 313097490,
-    "totalTokens": 5491689003,
+    "todayTokens": 318753304,
+    "totalTokens": 5497344817,
     "recent": [
       {
         "id": "sess_5ccf68fe-a12c-4432-8840-f45b86f6c33d",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T15:22:56.100Z",
+        "updatedAt": "2026-12-13T15:32:48.807Z",
         "createdAt": "2026-12-13T15:00:12.319Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-13T15:31:48.623Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 240287009
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-13T15:20:54.597Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 100935542
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-13T09:56:04.409Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 12377158
-      },
-      {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
-        "status": "completed",
-        "updatedAt": "2026-12-13T09:31:27.951Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 234631195
       }
     ]
   },
@@ -136,9 +136,9 @@
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
-          "waiting": 7,
+          "waiting": 8,
           "needsProof": 4,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -334,15 +334,15 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-13T15:21:13Z"
+            "updatedAt": "2026-12-13T15:28:42Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T15:22:57.819Z",
+    "fetchedAt": "2026-12-13T15:32:59.439Z",
     "error": null
   },
   "runs": [
