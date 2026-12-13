@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:02:57.057Z",
+  "generatedAt": "2026-12-13T15:12:56.685Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T15:02:50.924Z",
+        "updatedAt": "2026-12-13T15:12:56.074Z",
         "createdAt": "2026-12-13T15:00:12.319Z",
         "tokens": 0
       },
@@ -136,9 +136,9 @@
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
-          "waiting": 6,
+          "waiting": 8,
           "needsProof": 4,
-          "conflict": 2,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -298,9 +298,9 @@
             "score": 4,
             "rating": "platinum hermit",
             "ratingEmoji": "🐚",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -424,9 +424,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T15:02:57.057Z",
+    "fetchedAt": "2026-12-13T15:12:56.685Z",
     "error": null
   },
   "runs": [
