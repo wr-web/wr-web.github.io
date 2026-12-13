@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:32:56.928Z",
+  "generatedAt": "2026-12-13T19:43:01.572Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "提升 openclaw PR 质量",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T19:32:54.457Z",
+        "updatedAt": "2026-12-13T19:42:46.953Z",
         "createdAt": "2026-12-13T17:54:42.918Z",
         "tokens": 0
       },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T19:32:56.928Z",
+    "fetchedAt": "2026-12-13T19:43:01.572Z",
     "error": null
   },
   "runs": [
