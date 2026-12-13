@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:42:57.982Z",
+  "generatedAt": "2026-12-13T09:52:59.678Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T09:40:18.405Z",
+        "updatedAt": "2026-12-13T09:52:41.726Z",
         "createdAt": "2026-12-13T09:00:04.908Z",
         "tokens": 0
       },
@@ -125,20 +125,20 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 3.8,
+    "averageScore": 3.7,
     "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 20,
-        "averageScore": 3.8,
+        "averageScore": 3.7,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
-          "waiting": 9,
+          "waiting": 8,
           "needsProof": 2,
-          "conflict": 1,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -328,42 +328,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 202745,
-            "title": "fix(gateway): count posted messages as session activity",
-            "url": "https://github.com/openclaw/openclaw/pull/202745",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-13T09:40:36Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-13T09:40:24Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 218545,
             "title": "fix(bedrock): retry transient IMDS credential failures",
             "url": "https://github.com/openclaw/openclaw/pull/218545",
@@ -487,6 +451,42 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-13T09:48:44Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 202745,
+            "title": "fix(gateway): count posted messages as session activity",
+            "url": "https://github.com/openclaw/openclaw/pull/202745",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-20T22:02:25Z",
+            "updatedAt": "2026-12-13T09:47:01Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1502,7 +1502,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T09:42:57.982Z",
+    "fetchedAt": "2026-12-13T09:52:59.678Z",
     "error": null
   },
   "runs": [
