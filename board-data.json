@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-13T03:12:58.332Z",
+  "generatedAt": "2026-12-13T03:22:59.765Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 195,
     "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 96762586,
-    "totalTokens": 5275354099,
+    "activeSessions": 2,
+    "todayTokens": 98721169,
+    "totalTokens": 5277312682,
     "recent": [
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-13T03:21:38.748Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 95958772
+      },
       {
         "id": "sess_bc1bfcb9-4d9d-49ef-8edc-4d1370f5ac20",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T03:12:05.678Z",
+        "updatedAt": "2026-12-13T03:18:51.300Z",
         "createdAt": "2026-12-13T03:00:00.354Z",
         "tokens": 0
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-12T21:31:06.447Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 190287470
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-12T21:20:42.908Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 94000189
       }
     ]
   },
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -486,7 +486,7 @@
             "priority": "P1",
             "proof": "sufficient",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-12T22:03:55Z"
+            "updatedAt": "2026-12-13T03:18:45Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T03:12:58.332Z",
+    "fetchedAt": "2026-12-13T03:22:59.765Z",
     "error": null
   },
   "runs": [
