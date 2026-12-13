@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-13T09:32:57.652Z",
+  "generatedAt": "2026-12-13T09:42:57.982Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 196,
     "todaySessions": 3,
-    "activeSessions": 2,
-    "todayTokens": 215495212,
-    "totalTokens": 5394086725,
+    "activeSessions": 1,
+    "todayTokens": 223379689,
+    "totalTokens": 5401971202,
     "recent": [
       {
         "id": "sess_e83d6032-0763-4a2d-b9f8-b858a14841d1",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T09:32:31.183Z",
+        "updatedAt": "2026-12-13T09:40:18.405Z",
         "createdAt": "2026-12-13T09:00:04.908Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-13T09:36:22.785Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2526930714
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-13T09:31:27.951Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 234631195
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-13T07:25:13.184Z",
         "createdAt": "2026-12-06T19:01:51.683Z",
         "tokens": 115943033
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-13T06:35:29.199Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2519046237
       },
       {
         "id": "sess_bc1bfcb9-4d9d-49ef-8edc-4d1370f5ac20",
@@ -136,9 +136,9 @@
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
-          "waiting": 10,
+          "waiting": 9,
           "needsProof": 2,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -328,24 +328,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-13T04:47:38Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 202745,
             "title": "fix(gateway): count posted messages as session activity",
             "url": "https://github.com/openclaw/openclaw/pull/202745",
@@ -360,7 +342,25 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-13T03:36:47Z"
+            "updatedAt": "2026-12-13T09:40:36Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-13T09:40:24Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T09:32:57.652Z",
+    "fetchedAt": "2026-12-13T09:42:57.982Z",
     "error": null
   },
   "runs": [
