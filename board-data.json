@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-13T21:33:03.844Z",
+  "generatedAt": "2026-12-13T21:42:59.006Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 199,
     "todaySessions": 2,
-    "activeSessions": 2,
-    "todayTokens": 321744473,
-    "totalTokens": 5902970746,
+    "activeSessions": 1,
+    "todayTokens": 324441870,
+    "totalTokens": 5905668143,
     "recent": [
       {
         "id": "sess_d33e4e6c-d6d0-4923-b9c9-abd7c4c53bea",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T21:32:57.422Z",
+        "updatedAt": "2026-12-13T21:42:33.435Z",
         "createdAt": "2026-12-13T21:00:19.501Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-13T21:35:25.306Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2539394050
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-13T21:31:01.882Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 246823813
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-13T20:07:47.742Z",
         "createdAt": "2026-12-13T17:54:42.918Z",
         "tokens": 303116780
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-13T18:35:36.776Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2536696653
       }
     ]
   },
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T21:33:03.844Z",
+    "fetchedAt": "2026-12-13T21:42:59.006Z",
     "error": null
   },
   "runs": [
