@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-13T15:52:59.525Z",
+  "generatedAt": "2026-12-13T16:02:58.586Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 197,
-    "todaySessions": 4,
+    "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 401659337,
-    "totalTokens": 5580250850,
+    "todayTokens": 0,
+    "totalTokens": 5581226273,
     "recent": [
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-13T15:56:11.905Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 13352581
+      },
       {
         "id": "sess_5ccf68fe-a12c-4432-8840-f45b86f6c33d",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-13T10:03:31.676Z",
         "createdAt": "2026-12-13T09:00:04.908Z",
         "tokens": 82740947
-      },
-      {
-        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
-        "title": "Ray PR 维护 loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-13T09:56:04.409Z",
-        "createdAt": "2026-12-06T18:47:56.146Z",
-        "tokens": 12377158
       }
     ]
   },
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T15:52:59.525Z",
+    "fetchedAt": "2026-12-13T16:02:58.586Z",
     "error": null
   },
   "runs": [
