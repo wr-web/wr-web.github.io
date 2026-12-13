@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T03:42:56.297Z",
+  "generatedAt": "2026-12-13T03:52:55.941Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 195,
     "todaySessions": 2,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 140135406,
     "totalTokens": 5318726919,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T03:42:51.504Z",
+        "updatedAt": "2026-12-13T03:51:17.768Z",
         "createdAt": "2026-12-13T03:00:00.354Z",
         "tokens": 0
       },
@@ -22,7 +22,7 @@
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-13T03:40:51.299Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 228241576
@@ -342,7 +342,7 @@
             "priority": "P1",
             "proof": "sufficient",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-13T03:42:32Z"
+            "updatedAt": "2026-12-13T03:43:52Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T03:42:56.297Z",
+    "fetchedAt": "2026-12-13T03:52:55.941Z",
     "error": null
   },
   "runs": [
