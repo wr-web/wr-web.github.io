@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-13T06:32:55.931Z",
+  "generatedAt": "2026-12-13T06:42:56.349Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 195,
     "todaySessions": 2,
     "activeSessions": 0,
-    "todayTokens": 196818831,
-    "totalTokens": 5375410344,
+    "todayTokens": 199427737,
+    "totalTokens": 5378019250,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-13T06:35:29.199Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2519046237
+      },
       {
         "id": "sess_bc1bfcb9-4d9d-49ef-8edc-4d1370f5ac20",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-13T03:40:51.299Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 228241576
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-13T03:35:36.986Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2516437331
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T06:32:55.931Z",
+    "fetchedAt": "2026-12-13T06:42:56.349Z",
     "error": null
   },
   "runs": [
