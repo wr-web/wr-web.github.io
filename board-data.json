@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:42:56.510Z",
+  "generatedAt": "2026-12-13T18:52:56.836Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "提升 openclaw PR 质量",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-13T18:42:45.242Z",
+        "updatedAt": "2026-12-13T18:52:56.556Z",
         "createdAt": "2026-12-13T17:54:42.918Z",
         "tokens": 0
       },
@@ -125,20 +125,20 @@
   "pullRequests": {
     "total": 60,
     "projectCount": 37,
-    "averageScore": 3.7,
+    "averageScore": 3.65,
     "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
         "scored": 20,
-        "averageScore": 3.7,
+        "averageScore": 3.65,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 8,
-          "waiting": 8,
-          "needsProof": 4,
-          "conflict": 0,
+          "waiting": 6,
+          "needsProof": 5,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -328,21 +328,21 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 218545,
-            "title": "fix(bedrock): retry transient IMDS credential failures",
-            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "number": 216648,
+            "title": "fix(agents): flush memory before threshold compaction rewrites context",
+            "url": "https://github.com/openclaw/openclaw/pull/216648",
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
-            "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-13T18:41:07Z"
+            "createdAt": "2026-12-09T06:45:41Z",
+            "updatedAt": "2026-12-13T18:52:49Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -361,24 +361,6 @@
             "proof": "",
             "createdAt": "2026-11-18T19:40:34Z",
             "updatedAt": "2026-12-12T20:08:24Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 216648,
-            "title": "fix(agents): flush memory before threshold compaction rewrites context",
-            "url": "https://github.com/openclaw/openclaw/pull/216648",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-12T20:00:58Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -451,6 +433,24 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-03T09:05:13Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-13T18:47:35Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T18:42:56.510Z",
+    "fetchedAt": "2026-12-13T18:52:56.836Z",
     "error": null
   },
   "runs": [
