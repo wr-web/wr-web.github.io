@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-13T20:02:56.460Z",
+  "generatedAt": "2026-12-13T20:12:57.618Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 198,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 2678417,
-    "totalTokens": 5583904690,
+    "activeSessions": 0,
+    "todayTokens": 305795197,
+    "totalTokens": 5887021470,
     "recent": [
       {
         "id": "sess_5d88c0b3-b5b1-42c5-99ab-4df4076d596b",
         "title": "提升 openclaw PR 质量",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-13T20:02:47.833Z",
+        "status": "completed",
+        "updatedAt": "2026-12-13T20:07:47.742Z",
         "createdAt": "2026-12-13T17:54:42.918Z",
-        "tokens": 0
+        "tokens": 303116780
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -342,7 +342,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-13T19:23:42Z"
+            "updatedAt": "2026-12-13T20:03:34Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -436,6 +436,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-13T20:12:43Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 194487,
             "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
             "url": "https://github.com/openclaw/openclaw/pull/194487",
@@ -454,24 +472,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 218545,
-            "title": "fix(bedrock): retry transient IMDS credential failures",
-            "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-13T19:22:42Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 216648,
             "title": "fix(agents): flush memory before threshold compaction rewrites context",
             "url": "https://github.com/openclaw/openclaw/pull/216648",
@@ -486,7 +486,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-13T19:02:38Z"
+            "updatedAt": "2026-12-13T20:12:05Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T20:02:56.460Z",
+    "fetchedAt": "2026-12-13T20:12:57.618Z",
     "error": null
   },
   "runs": [
