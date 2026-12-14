@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:13:04.140Z",
+  "generatedAt": "2026-12-14T19:23:05.169Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 8,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -342,7 +342,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-14T18:54:31Z"
+            "updatedAt": "2026-12-14T19:19:26Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T19:13:04.140Z",
+    "fetchedAt": "2026-12-14T19:23:05.169Z",
     "error": null
   },
   "runs": [
