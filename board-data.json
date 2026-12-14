@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:33:03.099Z",
+  "generatedAt": "2026-12-14T18:43:06.310Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -328,6 +328,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 216648,
+            "title": "fix(agents): flush memory before threshold compaction rewrites context",
+            "url": "https://github.com/openclaw/openclaw/pull/216648",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-09T06:45:41Z",
+            "updatedAt": "2026-12-14T18:40:56Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 202745,
             "title": "fix(gateway): count posted messages as session activity",
             "url": "https://github.com/openclaw/openclaw/pull/202745",
@@ -343,24 +361,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-12-14T16:41:39Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 216648,
-            "title": "fix(agents): flush memory before threshold compaction rewrites context",
-            "url": "https://github.com/openclaw/openclaw/pull/216648",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-14T16:05:18Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T18:33:03.099Z",
+    "fetchedAt": "2026-12-14T18:43:06.310Z",
     "error": null
   },
   "runs": [
