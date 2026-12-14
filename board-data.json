@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-14T03:32:58.513Z",
+  "generatedAt": "2026-12-14T03:42:59.421Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 200,
     "todaySessions": 3,
-    "activeSessions": 2,
-    "todayTokens": 384490815,
-    "totalTokens": 5965717088,
+    "activeSessions": 1,
+    "todayTokens": 387209371,
+    "totalTokens": 5968435644,
     "recent": [
       {
         "id": "sess_94613d76-d494-4668-96d7-a6130bccabdd",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T03:31:30.225Z",
+        "updatedAt": "2026-12-14T03:42:49.184Z",
         "createdAt": "2026-12-14T03:00:05.617Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-14T03:35:24.684Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2544821365
       },
       {
         "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
         "title": "SGLang 具身/VLA issue→PR（每12小时）",
         "directory": "infra",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-14T03:30:58.749Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 253435262
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-14T03:20:38.396Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 104994979
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-14T00:35:20.911Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2542102809
       },
       {
         "id": "sess_d33e4e6c-d6d0-4923-b9c9-abd7c4c53bea",
@@ -450,7 +450,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-09T06:45:41Z",
-            "updatedAt": "2026-12-13T22:19:42Z"
+            "updatedAt": "2026-12-14T03:37:47Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T03:32:58.513Z",
+    "fetchedAt": "2026-12-14T03:42:59.421Z",
     "error": null
   },
   "runs": [
