@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-14T09:13:00.143Z",
+  "generatedAt": "2026-12-14T09:23:02.312Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 201,
     "todaySessions": 4,
-    "activeSessions": 1,
-    "todayTokens": 471405544,
-    "totalTokens": 6052631817,
+    "activeSessions": 2,
+    "todayTokens": 473981208,
+    "totalTokens": 6055207481,
     "recent": [
       {
         "id": "sess_71766e1e-45ee-44ef-817a-0672869548be",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T09:12:59.065Z",
+        "updatedAt": "2026-12-14T09:22:44.050Z",
         "createdAt": "2026-12-14T09:00:11.531Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-14T09:21:01.801Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 107570643
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-14T03:30:58.749Z",
         "createdAt": "2026-12-06T18:16:04.715Z",
         "tokens": 253435262
-      },
-      {
-        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
-        "title": "Ray Data issue → PR loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-14T03:20:38.396Z",
-        "createdAt": "2026-12-06T18:14:34.695Z",
-        "tokens": 104994979
       }
     ]
   },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 7,
-          "needsProof": 5,
-          "conflict": 0,
+          "needsProof": 4,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -336,7 +336,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -352,9 +352,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T09:13:00.143Z",
+    "fetchedAt": "2026-12-14T09:23:02.312Z",
     "error": null
   },
   "runs": [
