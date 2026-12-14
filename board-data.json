@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-14T09:53:01.088Z",
+  "generatedAt": "2026-12-14T10:03:00.580Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 201,
     "todaySessions": 4,
     "activeSessions": 1,
-    "todayTokens": 555320610,
-    "totalTokens": 6136546883,
+    "todayTokens": 556478235,
+    "totalTokens": 6137704508,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T09:50:52.394Z",
+        "updatedAt": "2026-12-14T10:02:58.647Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2593521891
+      },
+      {
+        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
+        "title": "Ray PR 维护 loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "completed",
+        "updatedAt": "2026-12-14T09:55:46.740Z",
+        "createdAt": "2026-12-06T18:47:56.146Z",
+        "tokens": 19142784
       },
       {
         "id": "sess_71766e1e-45ee-44ef-817a-0672869548be",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-14T09:21:01.801Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 107570643
-      },
-      {
-        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
-        "title": "Ray PR 维护 loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-14T03:57:19.582Z",
-        "createdAt": "2026-12-06T18:47:56.146Z",
-        "tokens": 17985159
       }
     ]
   },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 8,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -328,6 +328,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 201414,
+            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
+            "url": "https://github.com/openclaw/openclaw/pull/201414",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-18T19:40:34Z",
+            "updatedAt": "2026-12-14T10:02:43Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 202745,
             "title": "fix(gateway): count posted messages as session activity",
             "url": "https://github.com/openclaw/openclaw/pull/202745",
@@ -336,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -379,24 +397,6 @@
             "proof": "",
             "createdAt": "2026-12-09T06:45:41Z",
             "updatedAt": "2026-12-14T03:46:17Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 201414,
-            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
-            "url": "https://github.com/openclaw/openclaw/pull/201414",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-13T20:21:43Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T09:53:01.088Z",
+    "fetchedAt": "2026-12-14T10:03:00.580Z",
     "error": null
   },
   "runs": [
