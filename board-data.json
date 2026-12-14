@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-14T09:32:59.834Z",
+  "generatedAt": "2026-12-14T09:43:01.355Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 201,
     "todaySessions": 4,
     "activeSessions": 2,
-    "todayTokens": 488225736,
-    "totalTokens": 6069452009,
+    "todayTokens": 555320610,
+    "totalTokens": 6136546883,
     "recent": [
       {
-        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
-        "title": "SGLang 具身/VLA issue→PR（每12小时）",
-        "directory": "infra",
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T09:31:07.647Z",
-        "createdAt": "2026-12-06T18:16:04.715Z",
-        "tokens": 260120121
+        "updatedAt": "2026-12-14T09:43:00.216Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2593521891
       },
       {
         "id": "sess_71766e1e-45ee-44ef-817a-0672869548be",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T09:29:23.117Z",
+        "updatedAt": "2026-12-14T09:38:48.332Z",
         "createdAt": "2026-12-14T09:00:11.531Z",
-        "tokens": 0
+        "tokens": 67094874
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "completed",
+        "updatedAt": "2026-12-14T09:31:07.647Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 260120121
       },
       {
         "id": "sess_dce020d2-638f-4a80-b80f-a69dafeebc29",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-14T09:21:01.801Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 107570643
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-14T07:43:39.439Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2593521891
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 7,
-          "needsProof": 4,
-          "conflict": 1,
+          "needsProof": 5,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -342,7 +342,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-14T09:27:36Z"
+            "updatedAt": "2026-12-14T09:35:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -352,9 +352,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -468,7 +468,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-14T07:38:40Z"
+            "updatedAt": "2026-12-14T09:39:12Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T09:32:59.834Z",
+    "fetchedAt": "2026-12-14T09:43:01.355Z",
     "error": null
   },
   "runs": [
