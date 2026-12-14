@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T15:23:06.534Z",
+  "generatedAt": "2026-12-14T15:33:05.613Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 202,
     "todaySessions": 5,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 697333661,
     "totalTokens": 6278559934,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T15:22:07.658Z",
+        "updatedAt": "2026-12-14T15:32:50.164Z",
         "createdAt": "2026-12-14T15:00:18.342Z",
         "tokens": 0
       },
@@ -22,7 +22,7 @@
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-14T15:21:21.886Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 111740535
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 8,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T15:23:06.534Z",
+    "fetchedAt": "2026-12-14T15:33:05.613Z",
     "error": null
   },
   "runs": [
