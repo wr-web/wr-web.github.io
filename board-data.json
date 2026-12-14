@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:52:59.687Z",
+  "generatedAt": "2026-12-14T13:03:01.333Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-14T12:50:19.208Z",
+        "updatedAt": "2026-12-14T12:58:54.088Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2624249107
       },
@@ -462,13 +462,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-14T10:15:03Z"
+            "updatedAt": "2026-12-14T12:57:38Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1502,7 +1502,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T12:52:59.687Z",
+    "fetchedAt": "2026-12-14T13:03:01.333Z",
     "error": null
   },
   "runs": [
