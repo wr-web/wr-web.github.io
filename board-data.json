@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-14T10:03:00.580Z",
+  "generatedAt": "2026-12-14T10:12:59.376Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 201,
     "todaySessions": 4,
-    "activeSessions": 1,
-    "todayTokens": 556478235,
-    "totalTokens": 6137704508,
+    "activeSessions": 0,
+    "todayTokens": 587205451,
+    "totalTokens": 6168431724,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-14T10:02:58.647Z",
+        "status": "completed",
+        "updatedAt": "2026-12-14T10:03:46.697Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2593521891
+        "tokens": 2624249107
       },
       {
         "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 8,
-          "needsProof": 3,
-          "conflict": 1,
+          "needsProof": 4,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -334,15 +334,15 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-14T10:02:43Z"
+            "updatedAt": "2026-12-14T10:04:21Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1502,7 +1502,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-14T10:03:00.580Z",
+    "fetchedAt": "2026-12-14T10:12:59.376Z",
     "error": null
   },
   "runs": [
