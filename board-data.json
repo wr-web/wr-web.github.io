@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:53:15.011Z",
+  "generatedAt": "2026-12-15T22:03:12.271Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -135,10 +135,10 @@
         "averageScore": 3.84,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 9,
+          "ready": 8,
           "waiting": 7,
           "needsProof": 3,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,13 +354,13 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-15T21:52:01Z"
+            "updatedAt": "2026-12-15T21:59:21Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T21:53:15.011Z",
+    "fetchedAt": "2026-12-15T22:03:12.271Z",
     "error": null
   },
   "runs": [
