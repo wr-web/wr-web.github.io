@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-15T16:53:11.732Z",
+  "generatedAt": "2026-12-15T17:03:12.861Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 215,
-    "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 18701343,
-    "totalTokens": 7427692546,
+    "totalSessions": 216,
+    "todaySessions": 1,
+    "activeSessions": 2,
+    "todayTokens": 20884482,
+    "totalTokens": 7429875685,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T16:53:06.066Z",
+        "updatedAt": "2026-12-15T17:03:08.017Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 790646301
+      },
+      {
+        "id": "sess_1c6ea27a-c180-4e47-ae7c-53582d8db082",
+        "title": "Selection side chat",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T17:01:51.015Z",
+        "createdAt": "2026-12-15T16:59:13.375Z",
+        "tokens": 2183139
       },
       {
         "id": "sess_35c14e82-dbbf-4cd2-aea1-267e3cff9a26",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-15T05:58:59.838Z",
         "createdAt": "2026-12-15T05:20:58.531Z",
         "tokens": 11562920
-      },
-      {
-        "id": "sess_subagent_agent_b60fa836-85ba-4d70-a2cf-a515116186c7",
-        "title": "You are auditing and hardening the OpenSkydive Python cod...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T04:52:07.596Z",
-        "createdAt": "2026-12-15T04:39:40.598Z",
-        "tokens": 15173870
       }
     ]
   },
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1028,7 +1028,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T16:53:11.732Z",
+    "fetchedAt": "2026-12-15T17:03:12.861Z",
     "error": null
   },
   "runs": [
