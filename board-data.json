@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-15T05:33:09.837Z",
+  "generatedAt": "2026-12-15T05:43:08.982Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 213,
     "todaySessions": 11,
-    "activeSessions": 3,
-    "todayTokens": 360163454,
-    "totalTokens": 6727735279,
+    "activeSessions": 2,
+    "todayTokens": 376053697,
+    "totalTokens": 6743625522,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T05:33:08.741Z",
+        "updatedAt": "2026-12-15T05:42:51.915Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 223449475
-      },
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T05:32:29.966Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 38885100
+        "tokens": 233681921
       },
       {
         "id": "sess_248b0d12-8904-47c8-985a-daacbf6ad020",
         "title": "设计视觉流、动作原语与推理网关协议",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T05:31:13.368Z",
+        "updatedAt": "2026-12-15T05:42:42.285Z",
         "createdAt": "2026-12-15T05:20:58.531Z",
-        "tokens": 4633026
+        "tokens": 10290823
+      },
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "查看进展并准备推送GitHub",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-15T05:32:29.966Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 38885100
       },
       {
         "id": "sess_subagent_agent_b60fa836-85ba-4d70-a2cf-a515116186c7",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 7,
-          "needsProof": 2,
-          "conflict": 1,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T05:33:09.837Z",
+    "fetchedAt": "2026-12-15T05:43:08.982Z",
     "error": null
   },
   "runs": [
