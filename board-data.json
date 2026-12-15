@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-15T03:53:10.386Z",
+  "generatedAt": "2026-12-15T04:03:09.946Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 208,
     "todaySessions": 6,
-    "activeSessions": 4,
-    "todayTokens": 42734628,
-    "totalTokens": 6410306453,
+    "activeSessions": 1,
+    "todayTokens": 84598013,
+    "totalTokens": 6452169838,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T03:53:09.905Z",
+        "updatedAt": "2026-12-15T04:03:06.185Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 11656781
+        "tokens": 19036556
       },
       {
-        "id": "sess_subagent_agent_dbf552d0-f919-4b29-abbf-534af1abf1db",
-        "title": "You are doing a static, read-only reverse-engineering ana...",
+        "id": "sess_b56a2132-faf4-48b6-9c5b-de698567a396",
+        "title": "JacksonYuKe 名称统一添加",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T03:53:09.748Z",
-        "createdAt": "2026-12-15T03:41:57.393Z",
-        "tokens": 27711140
+        "status": "completed",
+        "updatedAt": "2026-12-15T03:56:28.255Z",
+        "createdAt": "2026-12-15T03:50:39.246Z",
+        "tokens": 736081
       },
       {
         "id": "sess_subagent_agent_34e7f716-60bd-44aa-bd7c-05d7be2c7d90",
         "title": "You are doing a static, read-only reverse-engineering ana...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T03:53:08.013Z",
+        "status": "completed",
+        "updatedAt": "2026-12-15T03:55:00.878Z",
         "createdAt": "2026-12-15T03:41:57.175Z",
-        "tokens": 0
+        "tokens": 33747529
       },
       {
-        "id": "sess_b56a2132-faf4-48b6-9c5b-de698567a396",
-        "title": "这个仓库给 featherL 这个 github 用户加一个权限",
+        "id": "sess_subagent_agent_dbf552d0-f919-4b29-abbf-534af1abf1db",
+        "title": "You are doing a static, read-only reverse-engineering ana...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T03:52:04.496Z",
-        "createdAt": "2026-12-15T03:50:39.246Z",
-        "tokens": 0
+        "status": "completed",
+        "updatedAt": "2026-12-15T03:53:09.748Z",
+        "createdAt": "2026-12-15T03:41:57.393Z",
+        "tokens": 27711140
       },
       {
         "id": "sess_subagent_agent_82f7dc39-b0a9-47d9-876f-d86cade04813",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 7,
-          "needsProof": 2,
-          "conflict": 1,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -360,7 +360,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-15T01:15:29Z"
+            "updatedAt": "2026-12-15T03:57:40Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T03:53:10.386Z",
+    "fetchedAt": "2026-12-15T04:03:09.946Z",
     "error": null
   },
   "runs": [
