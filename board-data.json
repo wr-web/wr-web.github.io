@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T17:13:11.093Z",
+  "generatedAt": "2026-12-15T17:23:11.438Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 2,
-    "todayTokens": 20884482,
-    "totalTokens": 7429875685,
+    "activeSessions": 1,
+    "todayTokens": 23094756,
+    "totalTokens": 7432085959,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T17:13:10.334Z",
+        "updatedAt": "2026-12-15T17:23:11.289Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 790646301
       },
@@ -22,10 +22,10 @@
         "id": "sess_3f6f8583-791d-41a0-9910-7e518889c671",
         "title": "Selection side chat",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T17:13:06.390Z",
+        "status": "completed",
+        "updatedAt": "2026-12-15T17:13:30.337Z",
         "createdAt": "2026-12-15T17:12:51.505Z",
-        "tokens": 0
+        "tokens": 2210274
       },
       {
         "id": "sess_1c6ea27a-c180-4e47-ae7c-53582d8db082",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1028,7 +1028,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T17:13:11.093Z",
+    "fetchedAt": "2026-12-15T17:23:11.438Z",
     "error": null
   },
   "runs": [
