@@ -1,22 +1,49 @@
 {
-  "generatedAt": "2026-12-15T04:33:10.026Z",
+  "generatedAt": "2026-12-15T04:43:10.495Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 208,
-    "todaySessions": 6,
-    "activeSessions": 1,
-    "todayTokens": 107735628,
-    "totalTokens": 6475307453,
+    "totalSessions": 211,
+    "todaySessions": 9,
+    "activeSessions": 4,
+    "todayTokens": 157701370,
+    "totalTokens": 6525273195,
     "recent": [
+      {
+        "id": "sess_subagent_agent_e2c93019-d34c-4f6f-8ced-767a3c04ae66",
+        "title": "You are an independent verifier for the OpenSkydive repo ...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T04:43:06.564Z",
+        "createdAt": "2026-12-15T04:39:40.408Z",
+        "tokens": 0
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T04:33:02.691Z",
+        "updatedAt": "2026-12-15T04:42:50.636Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 41529992
+        "tokens": 91495734
+      },
+      {
+        "id": "sess_subagent_agent_b60fa836-85ba-4d70-a2cf-a515116186c7",
+        "title": "You are auditing and hardening the OpenSkydive Python cod...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T04:42:20.907Z",
+        "createdAt": "2026-12-15T04:39:40.598Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_1a4e4633-7cee-460f-bac8-dfb01ab6f21c",
+        "title": "You are working in the repo `C:/Users/lucien/.zcode/works...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T04:41:30.532Z",
+        "createdAt": "2026-12-15T04:39:40.309Z",
+        "tokens": 0
       },
       {
         "id": "sess_b56a2132-faf4-48b6-9c5b-de698567a396",
@@ -35,33 +62,6 @@
         "updatedAt": "2026-12-15T03:55:00.878Z",
         "createdAt": "2026-12-15T03:41:57.175Z",
         "tokens": 33747529
-      },
-      {
-        "id": "sess_subagent_agent_dbf552d0-f919-4b29-abbf-534af1abf1db",
-        "title": "You are doing a static, read-only reverse-engineering ana...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T03:53:09.748Z",
-        "createdAt": "2026-12-15T03:41:57.393Z",
-        "tokens": 27711140
-      },
-      {
-        "id": "sess_subagent_agent_82f7dc39-b0a9-47d9-876f-d86cade04813",
-        "title": "You are doing a static, read-only reverse-engineering ana...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T03:46:52.213Z",
-        "createdAt": "2026-12-15T03:41:57.065Z",
-        "tokens": 3192399
-      },
-      {
-        "id": "sess_ab94fec2-7568-4e1e-81c0-76950890e450",
-        "title": "学习 Skydive 并构建 openskydive 产品",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T03:29:11.175Z",
-        "createdAt": "2026-12-15T03:25:57.747Z",
-        "tokens": 174308
       }
     ]
   },
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T04:33:10.026Z",
+    "fetchedAt": "2026-12-15T04:43:10.495Z",
     "error": null
   },
   "runs": [
