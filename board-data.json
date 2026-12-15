@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-15T05:23:20.821Z",
+  "generatedAt": "2026-12-15T05:33:09.837Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 213,
     "todaySessions": 11,
     "activeSessions": 3,
-    "todayTokens": 288457186,
-    "totalTokens": 6656029011,
+    "todayTokens": 360163454,
+    "totalTokens": 6727735279,
     "recent": [
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T05:23:20.746Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 15241813
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T05:23:19.337Z",
+        "updatedAt": "2026-12-15T05:33:08.741Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 179453814
+        "tokens": 223449475
+      },
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "查看进展并准备推送GitHub",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T05:32:29.966Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 38885100
       },
       {
         "id": "sess_248b0d12-8904-47c8-985a-daacbf6ad020",
         "title": "设计视觉流、动作原语与推理网关协议",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T05:23:15.442Z",
+        "updatedAt": "2026-12-15T05:31:13.368Z",
         "createdAt": "2026-12-15T05:20:58.531Z",
-        "tokens": 565706
+        "tokens": 4633026
       },
       {
         "id": "sess_subagent_agent_b60fa836-85ba-4d70-a2cf-a515116186c7",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T05:23:20.821Z",
+    "fetchedAt": "2026-12-15T05:33:09.837Z",
     "error": null
   },
   "runs": [
