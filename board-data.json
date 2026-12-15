@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T04:53:09.804Z",
+  "generatedAt": "2026-12-15T05:03:08.989Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 211,
-    "todaySessions": 9,
-    "activeSessions": 3,
+    "totalSessions": 212,
+    "todaySessions": 10,
+    "activeSessions": 2,
     "todayTokens": 202820301,
     "totalTokens": 6570392126,
     "recent": [
@@ -14,15 +14,24 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T04:53:07.885Z",
+        "updatedAt": "2026-12-15T05:03:08.247Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 109624448
+      },
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "看一下现在什么进展，可能可以推一版到github上了",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-15T05:00:27.054Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_b60fa836-85ba-4d70-a2cf-a515116186c7",
         "title": "You are auditing and hardening the OpenSkydive Python cod...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-15T04:52:07.596Z",
         "createdAt": "2026-12-15T04:39:40.598Z",
         "tokens": 15173870
@@ -31,7 +40,7 @@
         "id": "sess_subagent_agent_e2c93019-d34c-4f6f-8ced-767a3c04ae66",
         "title": "You are an independent verifier for the OpenSkydive repo ...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-15T04:48:59.157Z",
         "createdAt": "2026-12-15T04:39:40.408Z",
         "tokens": 9071109
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-15T04:22:54.934Z",
         "createdAt": "2026-12-15T03:50:39.246Z",
         "tokens": 1380260
-      },
-      {
-        "id": "sess_subagent_agent_34e7f716-60bd-44aa-bd7c-05d7be2c7d90",
-        "title": "You are doing a static, read-only reverse-engineering ana...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T03:55:00.878Z",
-        "createdAt": "2026-12-15T03:41:57.175Z",
-        "tokens": 33747529
       }
     ]
   },
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T04:53:09.804Z",
+    "fetchedAt": "2026-12-15T05:03:08.989Z",
     "error": null
   },
   "runs": [
