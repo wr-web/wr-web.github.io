@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-15T12:43:11.572Z",
+  "generatedAt": "2026-12-15T12:53:10.642Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 213,
     "todaySessions": 11,
-    "activeSessions": 2,
-    "todayTokens": 827012460,
-    "totalTokens": 7194584285,
+    "activeSessions": 1,
+    "todayTokens": 881554416,
+    "totalTokens": 7249126241,
     "recent": [
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T12:43:04.710Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 124712473
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T12:42:40.187Z",
+        "updatedAt": "2026-12-15T12:50:43.046Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 597541214
+        "tokens": 619429312
+      },
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "查看进展并准备推送GitHub",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-15T12:45:47.302Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 157366331
       },
       {
         "id": "sess_248b0d12-8904-47c8-985a-daacbf6ad020",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T12:43:11.572Z",
+    "fetchedAt": "2026-12-15T12:53:10.642Z",
     "error": null
   },
   "runs": [
