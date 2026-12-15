@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-15T04:23:10.790Z",
+  "generatedAt": "2026-12-15T04:33:10.026Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 208,
     "todaySessions": 6,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 107735628,
     "totalTokens": 6475307453,
     "recent": [
-      {
-        "id": "sess_b56a2132-faf4-48b6-9c5b-de698567a396",
-        "title": "JacksonYuKe 名称统一添加",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-15T04:22:54.934Z",
-        "createdAt": "2026-12-15T03:50:39.246Z",
-        "tokens": 1380260
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-15T04:22:29.105Z",
+        "updatedAt": "2026-12-15T04:33:02.691Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 41529992
+      },
+      {
+        "id": "sess_b56a2132-faf4-48b6-9c5b-de698567a396",
+        "title": "JacksonYuKe 名称统一添加",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-15T04:22:54.934Z",
+        "createdAt": "2026-12-15T03:50:39.246Z",
+        "tokens": 1380260
       },
       {
         "id": "sess_subagent_agent_34e7f716-60bd-44aa-bd7c-05d7be2c7d90",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 7,
-          "needsProof": 2,
-          "conflict": 1,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-15T04:23:10.790Z",
+    "fetchedAt": "2026-12-15T04:33:10.026Z",
     "error": null
   },
   "runs": [
