@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:33:36.117Z",
+  "generatedAt": "2026-12-16T11:43:38.538Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -1066,7 +1066,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T11:33:36.117Z",
+    "fetchedAt": "2026-12-16T11:43:38.538Z",
     "error": null
   },
   "runs": [
