@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-16T17:43:36.241Z",
+  "generatedAt": "2026-12-16T17:53:36.660Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 219,
     "todaySessions": 1,
-    "activeSessions": 3,
-    "todayTokens": 101988593,
-    "totalTokens": 8254015726,
+    "activeSessions": 2,
+    "todayTokens": 113406710,
+    "totalTokens": 8265433843,
     "recent": [
-      {
-        "id": "sess_20b03854-9038-476b-8999-322f3e391003",
-        "title": "按 Ant Design 风格重做 README",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-16T17:43:34.432Z",
-        "createdAt": "2026-12-16T17:33:21.228Z",
-        "tokens": 6388637
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T17:43:22.529Z",
+        "updatedAt": "2026-12-16T17:53:22.781Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1347503977
+      },
+      {
+        "id": "sess_20b03854-9038-476b-8999-322f3e391003",
+        "title": "按 Ant Design 风格重做 README",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-16T17:52:50.591Z",
+        "createdAt": "2026-12-16T17:33:21.228Z",
+        "tokens": 17806754
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-16T17:40:56.570Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
         "tokens": 407674131
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T17:43:36.240Z",
+    "fetchedAt": "2026-12-16T17:53:36.660Z",
     "error": null
   },
   "runs": [
