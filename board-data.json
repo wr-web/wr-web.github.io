@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T17:53:36.660Z",
+  "generatedAt": "2026-12-16T18:03:32.438Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 219,
     "todaySessions": 1,
-    "activeSessions": 2,
-    "todayTokens": 113406710,
-    "totalTokens": 8265433843,
+    "activeSessions": 1,
+    "todayTokens": 114816298,
+    "totalTokens": 8266843431,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T17:53:22.781Z",
+        "updatedAt": "2026-12-16T18:03:23.080Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1347503977
       },
@@ -22,10 +22,10 @@
         "id": "sess_20b03854-9038-476b-8999-322f3e391003",
         "title": "按 Ant Design 风格重做 README",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-16T17:52:50.591Z",
+        "status": "completed",
+        "updatedAt": "2026-12-16T17:54:53.795Z",
         "createdAt": "2026-12-16T17:33:21.228Z",
-        "tokens": 17806754
+        "tokens": 19216342
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T17:53:36.660Z",
+    "fetchedAt": "2026-12-16T18:03:32.438Z",
     "error": null
   },
   "runs": [
