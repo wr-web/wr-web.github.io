@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T01:33:15.280Z",
+  "generatedAt": "2026-12-16T01:43:15.952Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 243616573,
-    "totalTokens": 7652607776,
+    "activeSessions": 0,
+    "todayTokens": 248152409,
+    "totalTokens": 7657143612,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-16T01:33:11.459Z",
+        "status": "completed",
+        "updatedAt": "2026-12-16T01:38:04.005Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 986284112
+        "tokens": 990819948
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
@@ -135,10 +135,10 @@
         "averageScore": 3.84,
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
-          "ready": 8,
+          "ready": 9,
           "waiting": 6,
           "needsProof": 4,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T01:33:15.280Z",
+    "fetchedAt": "2026-12-16T01:43:15.952Z",
     "error": null
   },
   "runs": [
