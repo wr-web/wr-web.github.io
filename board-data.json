@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T04:03:16.209Z",
+  "generatedAt": "2026-12-16T04:13:26.713Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 316258259,
     "totalTokens": 7725249462,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-16T03:12:58.714Z",
+        "status": "active",
+        "updatedAt": "2026-12-16T04:13:24.814Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1058925798
       },
@@ -354,13 +354,13 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-16T00:55:11Z"
+            "updatedAt": "2026-12-16T04:06:33Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1484,7 +1484,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T04:03:16.209Z",
+    "fetchedAt": "2026-12-16T04:13:26.713Z",
     "error": null
   },
   "runs": [
