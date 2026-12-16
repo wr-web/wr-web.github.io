@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T08:33:27.775Z",
+  "generatedAt": "2026-12-16T08:43:28.433Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 422328505,
-    "totalTokens": 7831319708,
+    "todayTokens": 433005501,
+    "totalTokens": 7841996704,
     "recent": [
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T08:33:23.982Z",
+        "updatedAt": "2026-12-16T08:43:22.295Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 227419427
+        "tokens": 238096423
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 7,
-          "needsProof": 3,
-          "conflict": 0,
+          "needsProof": 1,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -370,9 +370,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T08:33:27.775Z",
+    "fetchedAt": "2026-12-16T08:43:28.433Z",
     "error": null
   },
   "runs": [
