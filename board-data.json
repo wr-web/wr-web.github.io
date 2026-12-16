@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-16T17:33:34.818Z",
+  "generatedAt": "2026-12-16T17:43:36.241Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 219,
     "todaySessions": 1,
-    "activeSessions": 2,
-    "todayTokens": 92217463,
-    "totalTokens": 8244244596,
+    "activeSessions": 3,
+    "todayTokens": 101988593,
+    "totalTokens": 8254015726,
     "recent": [
       {
         "id": "sess_20b03854-9038-476b-8999-322f3e391003",
-        "title": "现在的 readme 很丑，请你结合 https://ant.design/ 的设计，来做吧，希望能够清晰，统一，完整。",
+        "title": "按 Ant Design 风格重做 README",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T17:33:30.269Z",
+        "updatedAt": "2026-12-16T17:43:34.432Z",
         "createdAt": "2026-12-16T17:33:21.228Z",
-        "tokens": 0
+        "tokens": 6388637
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T17:31:57.947Z",
+        "updatedAt": "2026-12-16T17:43:22.529Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 1344779184
+        "tokens": 1347503977
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-16T16:31:30.489Z",
+        "status": "active",
+        "updatedAt": "2026-12-16T17:40:56.570Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 407016431
+        "tokens": 407674131
       },
       {
         "id": "sess_a142797d-d5e7-45bf-b708-54f311189500",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 10,
           "waiting": 6,
-          "needsProof": 1,
-          "conflict": 2,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -370,9 +370,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T17:33:34.818Z",
+    "fetchedAt": "2026-12-16T17:43:36.240Z",
     "error": null
   },
   "runs": [
