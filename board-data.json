@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:53:16.933Z",
+  "generatedAt": "2026-12-16T01:03:14.367Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -136,8 +136,8 @@
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 9,
-          "waiting": 7,
-          "needsProof": 3,
+          "waiting": 6,
+          "needsProof": 4,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -352,15 +352,15 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
-            "proof": "sufficient",
+            "proof": "",
             "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-16T00:52:26Z"
+            "updatedAt": "2026-12-16T00:55:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T00:53:16.933Z",
+    "fetchedAt": "2026-12-16T01:03:14.367Z",
     "error": null
   },
   "runs": [
