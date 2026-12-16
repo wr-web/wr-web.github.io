@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T07:33:29.304Z",
+  "generatedAt": "2026-12-16T07:43:32.103Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 391888440,
     "totalTokens": 7800879643,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-16T07:06:03.772Z",
+        "status": "active",
+        "updatedAt": "2026-12-16T07:43:19.454Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
         "tokens": 196979362
       },
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T07:33:29.304Z",
+    "fetchedAt": "2026-12-16T07:43:32.103Z",
     "error": null
   },
   "runs": [
