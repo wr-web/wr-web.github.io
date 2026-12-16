@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T02:13:16.023Z",
+  "generatedAt": "2026-12-16T02:23:15.518Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
     "activeSessions": 0,
-    "todayTokens": 254894872,
-    "totalTokens": 7663886075,
+    "todayTokens": 260211920,
+    "totalTokens": 7669203123,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-16T02:05:41.297Z",
+        "updatedAt": "2026-12-16T02:13:50.857Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 997562411
+        "tokens": 1002879459
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1484,7 +1484,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T02:13:16.023Z",
+    "fetchedAt": "2026-12-16T02:23:15.518Z",
     "error": null
   },
   "runs": [
