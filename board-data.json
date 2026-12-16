@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T15:33:38.595Z",
+  "generatedAt": "2026-12-16T15:43:38.471Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 680396582,
     "totalTokens": 8089387785,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-16T11:21:44.964Z",
+        "status": "active",
+        "updatedAt": "2026-12-16T15:43:14.457Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1249478567
       },
@@ -136,9 +136,9 @@
         "latestCreatedAt": "2026-12-11T18:47:36.000Z",
         "counts": {
           "ready": 10,
-          "waiting": 6,
+          "waiting": 5,
           "needsProof": 3,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -262,9 +262,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "waiting",
-            "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T15:33:38.595Z",
+    "fetchedAt": "2026-12-16T15:43:38.471Z",
     "error": null
   },
   "runs": [
