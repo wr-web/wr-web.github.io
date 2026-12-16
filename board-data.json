@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T09:23:34.602Z",
+  "generatedAt": "2026-12-16T09:33:37.213Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 433005501,
-    "totalTokens": 7841996704,
+    "todayTokens": 549796651,
+    "totalTokens": 7958787854,
     "recent": [
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T09:23:09.316Z",
+        "updatedAt": "2026-12-16T09:29:38.571Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 238096423
+        "tokens": 354887573
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T09:23:34.602Z",
+    "fetchedAt": "2026-12-16T09:33:37.213Z",
     "error": null
   },
   "runs": [
