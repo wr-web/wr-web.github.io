@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-16T15:53:35.713Z",
+  "generatedAt": "2026-12-16T16:03:37.468Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 217,
-    "todaySessions": 2,
+    "totalSessions": 218,
+    "todaySessions": 0,
     "activeSessions": 2,
-    "todayTokens": 680396582,
-    "totalTokens": 8089387785,
+    "todayTokens": 0,
+    "totalTokens": 8108463061,
     "recent": [
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T15:53:32.345Z",
+        "updatedAt": "2026-12-16T16:03:11.542Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 355702560
+        "tokens": 366535513
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T15:52:31.311Z",
+        "updatedAt": "2026-12-16T15:59:09.255Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1249478567
+      },
+      {
+        "id": "sess_a142797d-d5e7-45bf-b708-54f311189500",
+        "title": "Selection side chat",
+        "directory": "workspace",
+        "status": "interrupted",
+        "updatedAt": "2026-12-16T15:56:56.811Z",
+        "createdAt": "2026-12-16T15:53:40.014Z",
+        "tokens": 8242323
       },
       {
         "id": "sess_35c14e82-dbbf-4cd2-aea1-267e3cff9a26",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-15T17:01:51.015Z",
         "createdAt": "2026-12-15T16:59:13.375Z",
         "tokens": 2183139
-      },
-      {
-        "id": "sess_a1d709fd-b673-4421-aa5d-af43cc91cc37",
-        "title": "Selection side chat",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T13:47:53.870Z",
-        "createdAt": "2026-12-15T13:47:28.741Z",
-        "tokens": 94310
       }
     ]
   },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 10,
           "waiting": 6,
-          "needsProof": 1,
-          "conflict": 2,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -370,9 +370,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T15:53:35.713Z",
+    "fetchedAt": "2026-12-16T16:03:37.468Z",
     "error": null
   },
   "runs": [
