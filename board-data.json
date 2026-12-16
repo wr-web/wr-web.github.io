@@ -1,22 +1,40 @@
 {
-  "generatedAt": "2026-12-16T01:13:13.279Z",
+  "generatedAt": "2026-12-16T01:23:16.774Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 217,
     "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 197789500,
-    "totalTokens": 7606780703,
+    "activeSessions": 2,
+    "todayTokens": 242620313,
+    "totalTokens": 7651611516,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T01:13:10.612Z",
+        "updatedAt": "2026-12-16T01:19:57.545Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 965341045
+        "tokens": 985287852
+      },
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "查看进展并准备推送GitHub",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-16T01:19:14.296Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 182117006
+      },
+      {
+        "id": "sess_35c14e82-dbbf-4cd2-aea1-267e3cff9a26",
+        "title": "查询数据集的数据条数",
+        "directory": "workspace",
+        "status": "interrupted",
+        "updatedAt": "2026-12-16T01:15:15.943Z",
+        "createdAt": "2026-12-15T13:44:19.165Z",
+        "tokens": 7388337
       },
       {
         "id": "sess_3f6f8583-791d-41a0-9910-7e518889c671",
@@ -37,15 +55,6 @@
         "tokens": 2183139
       },
       {
-        "id": "sess_35c14e82-dbbf-4cd2-aea1-267e3cff9a26",
-        "title": "查询数据集的数据条数",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T13:56:19.329Z",
-        "createdAt": "2026-12-15T13:44:19.165Z",
-        "tokens": 7255006
-      },
-      {
         "id": "sess_a1d709fd-b673-4421-aa5d-af43cc91cc37",
         "title": "Selection side chat",
         "directory": "workspace",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-15T13:47:53.870Z",
         "createdAt": "2026-12-15T13:47:28.741Z",
         "tokens": 94310
-      },
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T12:45:47.302Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 157366331
       }
     ]
   },
@@ -612,7 +612,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -630,7 +630,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T01:13:13.279Z",
+    "fetchedAt": "2026-12-16T01:23:16.774Z",
     "error": null
   },
   "runs": [
