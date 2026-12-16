@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-16T16:03:37.468Z",
+  "generatedAt": "2026-12-16T16:13:38.656Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 218,
     "todaySessions": 0,
     "activeSessions": 2,
-    "todayTokens": 0,
-    "totalTokens": 8108463061,
+    "todayTokens": 9632702,
+    "totalTokens": 8161659835,
     "recent": [
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T16:03:11.542Z",
+        "updatedAt": "2026-12-16T16:13:16.964Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 366535513
+        "tokens": 395567663
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-16T15:59:09.255Z",
+        "updatedAt": "2026-12-16T16:13:04.784Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 1249478567
+        "tokens": 1273643191
       },
       {
         "id": "sess_a142797d-d5e7-45bf-b708-54f311189500",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T16:03:37.468Z",
+    "fetchedAt": "2026-12-16T16:13:38.656Z",
     "error": null
   },
   "runs": [
