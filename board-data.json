@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-17T15:13:37.624Z",
+  "generatedAt": "2026-12-17T15:23:37.620Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 221,
     "todaySessions": 3,
-    "activeSessions": 2,
-    "todayTokens": 859946481,
-    "totalTokens": 9011973614,
+    "activeSessions": 1,
+    "todayTokens": 875783589,
+    "totalTokens": 9027810722,
     "recent": [
-      {
-        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
-        "title": "给我看一下我们的数据集，比较贴近真实情况的数据集，长什么样的",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-17T15:12:35.773Z",
-        "createdAt": "2026-12-17T15:11:30.614Z",
-        "tokens": 0
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T15:08:44.718Z",
+        "updatedAt": "2026-12-17T15:20:14.500Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 1770967475
+        "tokens": 1785462119
+      },
+      {
+        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
+        "title": "查看贴近真实情况的数据集",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-17T15:16:24.640Z",
+        "createdAt": "2026-12-17T15:11:30.614Z",
+        "tokens": 1342464
       },
       {
         "id": "sess_afe427b6-d7e1-40fa-80f1-2b84fb29a312",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T15:13:37.624Z",
+    "fetchedAt": "2026-12-17T15:23:37.620Z",
     "error": null
   },
   "runs": [
