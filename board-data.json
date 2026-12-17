@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-17T06:53:36.850Z",
+  "generatedAt": "2026-12-17T07:03:32.046Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 219,
-    "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 552317662,
-    "totalTokens": 8704344795,
+    "totalSessions": 220,
+    "todaySessions": 2,
+    "activeSessions": 2,
+    "todayTokens": 556877542,
+    "totalTokens": 8708904675,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T06:53:32.734Z",
+        "updatedAt": "2026-12-17T07:03:18.015Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1494750534
+      },
+      {
+        "id": "sess_afe427b6-d7e1-40fa-80f1-2b84fb29a312",
+        "title": "分析模型决策与UI延迟指标",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-17T06:59:43.499Z",
+        "createdAt": "2026-12-17T06:54:17.838Z",
+        "tokens": 4559880
       },
       {
         "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-16T01:15:15.943Z",
         "createdAt": "2026-12-15T13:44:19.165Z",
         "tokens": 7388337
-      },
-      {
-        "id": "sess_3f6f8583-791d-41a0-9910-7e518889c671",
-        "title": "Selection side chat",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-15T17:13:30.337Z",
-        "createdAt": "2026-12-15T17:12:51.505Z",
-        "tokens": 2210274
       }
     ]
   },
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T06:53:36.850Z",
+    "fetchedAt": "2026-12-17T07:03:32.046Z",
     "error": null
   },
   "runs": [
