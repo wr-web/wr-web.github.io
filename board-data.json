@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:33:35.999Z",
+  "generatedAt": "2026-12-17T23:43:34.177Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T23:31:01.942Z",
+        "updatedAt": "2026-12-17T23:41:42.871Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1785462119
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 10,
           "waiting": 6,
-          "needsProof": 1,
-          "conflict": 2,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T23:33:35.999Z",
+    "fetchedAt": "2026-12-17T23:43:34.177Z",
     "error": null
   },
   "runs": [
