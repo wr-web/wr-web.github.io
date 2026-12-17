@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:23:35.580Z",
+  "generatedAt": "2026-12-17T18:33:42.243Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-17T18:16:08.425Z",
+        "updatedAt": "2026-12-17T18:25:13.752Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1785462119
       },
@@ -1932,7 +1932,8 @@
       }
     ],
     "fetchedAt": "2026-12-17T18:23:35.580Z",
-    "error": null
+    "error": "Post \"https://api.github.com/graphql\": EOF",
+    "stale": true
   },
   "runs": [
     {
