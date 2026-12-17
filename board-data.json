@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-17T09:23:35.481Z",
+  "generatedAt": "2026-12-17T09:33:35.226Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 220,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 712916376,
-    "totalTokens": 8864943509,
+    "todayTokens": 747660478,
+    "totalTokens": 8899687611,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T09:20:43.009Z",
+        "updatedAt": "2026-12-17T09:33:21.068Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 1623937370
+        "tokens": 1658681472
       },
       {
         "id": "sess_afe427b6-d7e1-40fa-80f1-2b84fb29a312",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T09:23:35.481Z",
+    "fetchedAt": "2026-12-17T09:33:35.226Z",
     "error": null
   },
   "runs": [
