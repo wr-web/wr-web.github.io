@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:23:34.101Z",
+  "generatedAt": "2026-12-17T06:33:34.454Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T06:23:31.524Z",
+        "updatedAt": "2026-12-17T06:33:31.785Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1494750534
       },
@@ -23,7 +23,7 @@
         "title": "查看进展并准备推送GitHub",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-17T06:21:31.673Z",
+        "updatedAt": "2026-12-17T06:33:24.213Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
         "tokens": 683336478
       },
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T06:23:34.101Z",
+    "fetchedAt": "2026-12-17T06:33:34.454Z",
     "error": null
   },
   "runs": [
