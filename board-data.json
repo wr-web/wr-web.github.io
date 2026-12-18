@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T00:13:34.488Z",
+  "generatedAt": "2026-12-18T00:23:37.365Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 221,
     "todaySessions": 0,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 0,
     "totalTokens": 9027810722,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-18T00:08:08.421Z",
+        "status": "active",
+        "updatedAt": "2026-12-18T00:20:26.463Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1785462119
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 10,
           "waiting": 6,
-          "needsProof": 3,
-          "conflict": 0,
+          "needsProof": 1,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -706,7 +706,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-18T00:13:34.488Z",
+    "fetchedAt": "2026-12-18T00:23:37.365Z",
     "error": null
   },
   "runs": [
