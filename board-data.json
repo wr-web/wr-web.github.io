@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T02:03:36.359Z",
+  "generatedAt": "2026-12-18T02:13:38.378Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 221,
     "todaySessions": 0,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 0,
     "totalTokens": 9027810722,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-18T01:58:14.247Z",
+        "status": "active",
+        "updatedAt": "2026-12-18T02:09:56.032Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 1785462119
       },
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-18T02:03:36.359Z",
+    "fetchedAt": "2026-12-18T02:13:38.378Z",
     "error": null
   },
   "runs": [
