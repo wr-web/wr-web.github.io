@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-18T05:43:38.073Z",
+  "generatedAt": "2026-12-18T05:53:40.693Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 221,
     "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 31828048,
-    "totalTokens": 9059638770,
+    "activeSessions": 0,
+    "todayTokens": 33001133,
+    "totalTokens": 9060811855,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-18T05:41:14.655Z",
+        "status": "completed",
+        "updatedAt": "2026-12-18T05:45:01.368Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 1817290167
+        "tokens": 1818463252
       },
       {
         "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-18T05:43:38.073Z",
+    "fetchedAt": "2026-12-18T05:53:40.693Z",
     "error": null
   },
   "runs": [
