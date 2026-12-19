@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T08:43:52.514Z",
+  "generatedAt": "2026-12-19T08:53:50.812Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 223,
     "todaySessions": 2,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 159705582,
     "totalTokens": 9280999215,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-19T08:43:44.928Z",
+        "status": "interrupted",
+        "updatedAt": "2026-12-19T08:44:52.813Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2023755039
       },
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T08:43:52.514Z",
+    "fetchedAt": "2026-12-19T08:53:50.812Z",
     "error": null
   },
   "runs": [
