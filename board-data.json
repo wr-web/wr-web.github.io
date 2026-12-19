@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-19T15:13:56.030Z",
+  "generatedAt": "2026-12-19T15:23:57.490Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 224,
     "todaySessions": 3,
-    "activeSessions": 1,
-    "todayTokens": 284620362,
-    "totalTokens": 9405913995,
+    "activeSessions": 2,
+    "todayTokens": 287797140,
+    "totalTokens": 9409090773,
     "recent": [
       {
         "id": "sess_20282870-1e97-459d-8f5d-c20ff735a780",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-19T15:13:42.080Z",
+        "updatedAt": "2026-12-19T15:23:25.962Z",
         "createdAt": "2026-12-19T15:00:08.161Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
+        "title": "Ray Data issue → PR loop（每12小时一次）",
+        "directory": "Ray",
+        "status": "active",
+        "updatedAt": "2026-12-19T15:21:02.253Z",
+        "createdAt": "2026-12-06T18:14:34.695Z",
+        "tokens": 114917313
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-19T04:03:15.385Z",
         "createdAt": "2026-12-15T04:55:48.008Z",
         "tokens": 719069792
-      },
-      {
-        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
-        "title": "查看贴近真实情况的数据集",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-17T15:16:24.640Z",
-        "createdAt": "2026-12-17T15:11:30.614Z",
-        "tokens": 1342464
       }
     ]
   },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T15:13:56.030Z",
+    "fetchedAt": "2026-12-19T15:23:57.490Z",
     "error": null
   },
   "runs": [
