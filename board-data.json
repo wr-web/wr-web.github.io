@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-19T03:53:47.544Z",
+  "generatedAt": "2026-12-19T04:03:47.180Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 221,
     "todaySessions": 0,
-    "activeSessions": 0,
-    "todayTokens": 72193044,
-    "totalTokens": 9193486677,
+    "activeSessions": 1,
+    "todayTokens": 79982139,
+    "totalTokens": 9201275772,
     "recent": [
+      {
+        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
+        "title": "查看进展并准备推送GitHub",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-19T04:03:15.385Z",
+        "createdAt": "2026-12-15T04:55:48.008Z",
+        "tokens": 719069792
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-17T08:19:15.066Z",
         "createdAt": "2026-12-17T06:54:17.838Z",
         "tokens": 18060119
-      },
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-17T08:00:17.864Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 711280697
       },
       {
         "id": "sess_20b03854-9038-476b-8999-322f3e391003",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 10,
           "waiting": 6,
-          "needsProof": 2,
-          "conflict": 2,
+          "needsProof": 4,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T03:53:47.544Z",
+    "fetchedAt": "2026-12-19T04:03:47.180Z",
     "error": null
   },
   "runs": [
