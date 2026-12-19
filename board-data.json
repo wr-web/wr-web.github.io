@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:33:54.761Z",
+  "generatedAt": "2026-12-19T09:43:57.335Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-19T09:29:31.861Z",
+        "updatedAt": "2026-12-19T09:40:46.270Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2023755039
       },
@@ -29,7 +29,7 @@
       },
       {
         "id": "sess_cb8ed418-e5df-41fb-8392-d631bb974770",
-        "title": "查找 Hugging Face 上的 Computer Use 公开模型",
+        "title": "hf computer use model",
         "directory": "workspace",
         "status": "completed",
         "updatedAt": "2026-12-19T08:08:00.599Z",
@@ -480,13 +480,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
             "proof": "",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-19T09:33:32Z"
+            "updatedAt": "2026-12-19T09:43:45Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T09:33:54.761Z",
+    "fetchedAt": "2026-12-19T09:43:57.335Z",
     "error": null
   },
   "runs": [
