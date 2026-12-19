@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-19T07:53:52.129Z",
+  "generatedAt": "2026-12-19T08:03:48.920Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 221,
-    "todaySessions": 0,
-    "activeSessions": 1,
+    "totalSessions": 222,
+    "todaySessions": 1,
+    "activeSessions": 2,
     "todayTokens": 152599104,
     "totalTokens": 9273892737,
     "recent": [
+      {
+        "id": "sess_cb8ed418-e5df-41fb-8392-d631bb974770",
+        "title": "我注意到，Hugging Face 上好像有一些呃模型是可以在 Hugging Face 的一些 endpoint...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-19T08:03:35.392Z",
+        "createdAt": "2026-12-19T07:57:46.496Z",
+        "tokens": 0
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-19T07:53:48.761Z",
+        "updatedAt": "2026-12-19T08:02:52.201Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2023755039
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-16T17:54:53.795Z",
         "createdAt": "2026-12-16T17:33:21.228Z",
         "tokens": 19216342
-      },
-      {
-        "id": "sess_a142797d-d5e7-45bf-b708-54f311189500",
-        "title": "Selection side chat",
-        "directory": "workspace",
-        "status": "interrupted",
-        "updatedAt": "2026-12-16T15:56:56.811Z",
-        "createdAt": "2026-12-16T15:53:40.014Z",
-        "tokens": 8242323
       }
     ]
   },
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T07:53:52.129Z",
+    "fetchedAt": "2026-12-19T08:03:48.920Z",
     "error": null
   },
   "runs": [
