@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:13:50.235Z",
+  "generatedAt": "2026-12-19T08:23:52.868Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-19T08:13:45.372Z",
+        "updatedAt": "2026-12-19T08:23:30.560Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2023755039
       },
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T08:13:50.235Z",
+    "fetchedAt": "2026-12-19T08:23:52.868Z",
     "error": null
   },
   "runs": [
