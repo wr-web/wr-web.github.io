@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2026-12-19T15:23:57.490Z",
+  "generatedAt": "2026-12-19T15:33:54.932Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 224,
     "todaySessions": 3,
     "activeSessions": 2,
-    "todayTokens": 287797140,
-    "totalTokens": 9409090773,
+    "todayTokens": 297176478,
+    "totalTokens": 9418470111,
     "recent": [
       {
         "id": "sess_20282870-1e97-459d-8f5d-c20ff735a780",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-19T15:23:25.962Z",
+        "updatedAt": "2026-12-19T15:33:40.722Z",
         "createdAt": "2026-12-19T15:00:08.161Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_8e3aeb86-db25-4a10-86ff-25d528dfefa3",
+        "title": "SGLang 具身/VLA issue→PR（每12小时）",
+        "directory": "infra",
+        "status": "active",
+        "updatedAt": "2026-12-19T15:31:47.507Z",
+        "createdAt": "2026-12-06T18:16:04.715Z",
+        "tokens": 269499459
       },
       {
         "id": "sess_05d1e489-00c8-4183-be98-63c1207ed23d",
         "title": "Ray Data issue → PR loop（每12小时一次）",
         "directory": "Ray",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-19T15:21:02.253Z",
         "createdAt": "2026-12-06T18:14:34.695Z",
         "tokens": 114917313
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-19T08:08:00.599Z",
         "createdAt": "2026-12-19T07:57:46.496Z",
         "tokens": 3895676
-      },
-      {
-        "id": "sess_9cfc9af6-d85e-4ed6-b314-72c70be19ec9",
-        "title": "查看进展并准备推送GitHub",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-19T04:03:15.385Z",
-        "createdAt": "2026-12-15T04:55:48.008Z",
-        "tokens": 719069792
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 4,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 10,
           "waiting": 6,
-          "needsProof": 3,
-          "conflict": 0,
+          "needsProof": 2,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -190,9 +190,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -210,7 +210,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -382,6 +382,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 201414,
+            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
+            "url": "https://github.com/openclaw/openclaw/pull/201414",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-18T19:40:34Z",
+            "updatedAt": "2026-12-19T15:32:36Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 216038,
             "title": "fix(telegram): clear a failed progress preview instead of stranding it",
             "url": "https://github.com/openclaw/openclaw/pull/216038",
@@ -415,24 +433,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
             "updatedAt": "2026-12-16T21:38:11Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 201414,
-            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
-            "url": "https://github.com/openclaw/openclaw/pull/201414",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-14T15:51:09Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -724,7 +724,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T15:23:57.490Z",
+    "fetchedAt": "2026-12-19T15:33:54.932Z",
     "error": null
   },
   "runs": [
