@@ -1,19 +1,28 @@
 {
-  "generatedAt": "2026-12-19T14:53:55.270Z",
+  "generatedAt": "2026-12-19T15:03:54.015Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 223,
-    "todaySessions": 2,
+    "totalSessions": 224,
+    "todaySessions": 3,
     "activeSessions": 1,
     "todayTokens": 284620362,
     "totalTokens": 9405913995,
     "recent": [
       {
+        "id": "sess_20282870-1e97-459d-8f5d-c20ff735a780",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-19T15:00:59.450Z",
+        "createdAt": "2026-12-19T15:00:08.161Z",
+        "tokens": 0
+      },
+      {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-19T14:50:04.354Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2147375921
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-17T15:16:24.640Z",
         "createdAt": "2026-12-17T15:11:30.614Z",
         "tokens": 1342464
-      },
-      {
-        "id": "sess_afe427b6-d7e1-40fa-80f1-2b84fb29a312",
-        "title": "分析模型决策与UI延迟指标",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-17T08:19:15.066Z",
-        "createdAt": "2026-12-17T06:54:17.838Z",
-        "tokens": 18060119
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T14:53:55.270Z",
+    "fetchedAt": "2026-12-19T15:03:54.015Z",
     "error": null
   },
   "runs": [
