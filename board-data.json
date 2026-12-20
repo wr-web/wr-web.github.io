@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-20T17:33:54.168Z",
+  "generatedAt": "2026-12-20T17:43:53.745Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 226,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 33818096,
-    "totalTokens": 9925442255,
+    "activeSessions": 0,
+    "todayTokens": 77600944,
+    "totalTokens": 9969225103,
     "recent": [
-      {
-        "id": "sess_24639992-fc57-4559-ba89-128e1d9375cf",
-        "title": "holo 是什么架构的",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-20T17:33:52.996Z",
-        "createdAt": "2026-12-20T17:33:44.822Z",
-        "tokens": 0
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-20T17:27:15.833Z",
+        "updatedAt": "2026-12-20T17:38:48.899Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 2615431364
+        "tokens": 2658492220
+      },
+      {
+        "id": "sess_b0cc8346-c0ac-47b3-9838-8c65894240a1",
+        "title": "分析 A100 模型与最优小模型 hbox 差异",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-20T17:38:41.042Z",
+        "createdAt": "2026-12-19T08:32:32.988Z",
+        "tokens": 4912434
+      },
+      {
+        "id": "sess_24639992-fc57-4559-ba89-128e1d9375cf",
+        "title": "holo 的架构是什么",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-20T17:34:22.565Z",
+        "createdAt": "2026-12-20T17:33:44.822Z",
+        "tokens": 314258
       },
       {
         "id": "sess_0f222501-859f-46cd-9d4f-de9e9da16709",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-19T15:37:40.241Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2709028101
-      },
-      {
-        "id": "sess_20282870-1e97-459d-8f5d-c20ff735a780",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-19T15:34:51.991Z",
-        "createdAt": "2026-12-19T15:00:08.161Z",
-        "tokens": 25350723
       }
     ]
   },
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T17:33:54.168Z",
+    "fetchedAt": "2026-12-20T17:43:53.745Z",
     "error": null
   },
   "runs": [
