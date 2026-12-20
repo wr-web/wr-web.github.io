@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:03:56.108Z",
+  "generatedAt": "2026-12-20T13:13:56.891Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -414,7 +414,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-13T21:43:41Z",
-            "updatedAt": "2026-12-20T13:03:41Z"
+            "updatedAt": "2026-12-20T13:04:22Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T13:03:56.108Z",
+    "fetchedAt": "2026-12-20T13:13:56.891Z",
     "error": null
   },
   "runs": [
