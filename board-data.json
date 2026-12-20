@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T18:33:54.507Z",
+  "generatedAt": "2026-12-20T18:43:54.579Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 227,
     "todaySessions": 2,
-    "activeSessions": 1,
+    "activeSessions": 2,
     "todayTokens": 86008523,
     "totalTokens": 9977632682,
     "recent": [
@@ -14,9 +14,18 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-20T18:31:16.598Z",
+        "updatedAt": "2026-12-20T18:43:54.282Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2664036067
+      },
+      {
+        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
+        "title": "查看贴近真实情况的数据集",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-20T18:43:47.202Z",
+        "createdAt": "2026-12-17T15:11:30.614Z",
+        "tokens": 1342464
       },
       {
         "id": "sess_cf0d3fe3-c53f-4691-99ec-65a519c47eac",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-19T16:31:50.785Z",
         "createdAt": "2026-12-19T16:29:49.036Z",
         "tokens": 1433240
-      },
-      {
-        "id": "sess_f0fbef69-f50d-47b4-b33f-02a79e965b86",
-        "title": "Ray PR 维护 loop（每12小时一次）",
-        "directory": "Ray",
-        "status": "completed",
-        "updatedAt": "2026-12-19T15:56:33.167Z",
-        "createdAt": "2026-12-06T18:47:56.146Z",
-        "tokens": 21176960
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 4.11,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 13,
+          "ready": 12,
           "waiting": 3,
           "needsProof": 1,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -190,9 +190,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T18:33:54.507Z",
+    "fetchedAt": "2026-12-20T18:43:54.579Z",
     "error": null
   },
   "runs": [
