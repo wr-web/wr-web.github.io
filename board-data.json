@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:13:54.582Z",
+  "generatedAt": "2026-12-20T19:23:53.974Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -148,6 +148,24 @@
         "prs": [
           {
             "repo": "openclaw/openclaw",
+            "number": 201414,
+            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
+            "url": "https://github.com/openclaw/openclaw/pull/201414",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-18T19:40:34Z",
+            "updatedAt": "2026-12-20T19:21:24Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 207071,
             "title": "fix(cron): name the automations tool in outcome guidance",
             "url": "https://github.com/openclaw/openclaw/pull/207071",
@@ -181,24 +199,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-12-20T04:03:04Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 201414,
-            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
-            "url": "https://github.com/openclaw/openclaw/pull/201414",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-19T15:41:59Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T19:13:54.582Z",
+    "fetchedAt": "2026-12-20T19:23:53.974Z",
     "error": null
   },
   "runs": [
