@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-20T20:23:53.882Z",
+  "generatedAt": "2026-12-20T20:33:53.499Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 227,
     "todaySessions": 2,
-    "activeSessions": 2,
-    "todayTokens": 156592710,
-    "totalTokens": 10048216869,
+    "activeSessions": 1,
+    "todayTokens": 171301824,
+    "totalTokens": 10062925983,
     "recent": [
-      {
-        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
-        "title": "查看贴近真实情况的数据集",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-20T20:21:32.684Z",
-        "createdAt": "2026-12-17T15:11:30.614Z",
-        "tokens": 8379782
-      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-20T20:21:22.527Z",
+        "updatedAt": "2026-12-20T20:31:41.625Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 2727582936
+        "tokens": 2742292050
+      },
+      {
+        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
+        "title": "查看贴近真实情况的数据集",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-20T20:21:32.684Z",
+        "createdAt": "2026-12-17T15:11:30.614Z",
+        "tokens": 8379782
       },
       {
         "id": "sess_cf0d3fe3-c53f-4691-99ec-65a519c47eac",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T20:23:53.882Z",
+    "fetchedAt": "2026-12-20T20:33:53.499Z",
     "error": null
   },
   "runs": [
