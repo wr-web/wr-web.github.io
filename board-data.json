@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-20T17:43:53.745Z",
+  "generatedAt": "2026-12-20T17:53:57.783Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 226,
-    "todaySessions": 1,
-    "activeSessions": 0,
-    "todayTokens": 77600944,
-    "totalTokens": 9969225103,
+    "totalSessions": 227,
+    "todaySessions": 2,
+    "activeSessions": 2,
+    "todayTokens": 83574072,
+    "totalTokens": 9975198231,
     "recent": [
+      {
+        "id": "sess_cf0d3fe3-c53f-4691-99ec-65a519c47eac",
+        "title": "instaBox 说帮我配置好了，请你帮我看看",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-20T17:53:55.165Z",
+        "createdAt": "2026-12-20T17:50:39.110Z",
+        "tokens": 429281
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-20T17:38:48.899Z",
+        "status": "active",
+        "updatedAt": "2026-12-20T17:52:00.921Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 2658492220
+        "tokens": 2664036067
       },
       {
         "id": "sess_b0cc8346-c0ac-47b3-9838-8c65894240a1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-19T15:56:33.167Z",
         "createdAt": "2026-12-06T18:47:56.146Z",
         "tokens": 21176960
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-19T15:37:40.241Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2709028101
       }
     ]
   },
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T17:43:53.745Z",
+    "fetchedAt": "2026-12-20T17:53:57.783Z",
     "error": null
   },
   "runs": [
