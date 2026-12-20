@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:53:55.177Z",
+  "generatedAt": "2026-12-20T01:03:55.104Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-20T00:53:53.884Z",
+        "updatedAt": "2026-12-20T01:03:54.190Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2422481887
       },
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦞",
             "status": "waiting",
             "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -408,7 +408,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,13 +498,13 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-20T00:49:32Z"
+            "updatedAt": "2026-12-20T01:01:28Z"
           }
         ]
       },
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T00:53:55.177Z",
+    "fetchedAt": "2026-12-20T01:03:55.104Z",
     "error": null
   },
   "runs": [
