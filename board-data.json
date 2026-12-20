@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-20T20:43:55.112Z",
+  "generatedAt": "2026-12-20T20:53:53.794Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 227,
     "todaySessions": 2,
     "activeSessions": 0,
-    "todayTokens": 171301824,
-    "totalTokens": 10062925983,
+    "todayTokens": 172992362,
+    "totalTokens": 10064616521,
     "recent": [
+      {
+        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
+        "title": "查看贴近真实情况的数据集",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-20T20:47:28.697Z",
+        "createdAt": "2026-12-17T15:11:30.614Z",
+        "tokens": 10070320
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
@@ -17,15 +26,6 @@
         "updatedAt": "2026-12-20T20:31:41.625Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2742292050
-      },
-      {
-        "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
-        "title": "查看贴近真实情况的数据集",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-20T20:21:32.684Z",
-        "createdAt": "2026-12-17T15:11:30.614Z",
-        "tokens": 8379782
       },
       {
         "id": "sess_cf0d3fe3-c53f-4691-99ec-65a519c47eac",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-20T20:43:55.112Z",
+    "fetchedAt": "2026-12-20T20:53:53.794Z",
     "error": null
   },
   "runs": [
