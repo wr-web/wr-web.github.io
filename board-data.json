@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-21T15:53:58.380Z",
+  "generatedAt": "2026-12-21T16:03:55.923Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 229,
-    "todaySessions": 4,
-    "activeSessions": 1,
-    "todayTokens": 599071568,
-    "totalTokens": 10490695727,
+    "totalSessions": 230,
+    "todaySessions": 1,
+    "activeSessions": 3,
+    "todayTokens": 3418168,
+    "totalTokens": 10503885850,
     "recent": [
+      {
+        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
+        "title": "反编译 Skydive 以理解核心能力",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T16:03:41.461Z",
+        "createdAt": "2026-12-15T03:31:52.566Z",
+        "tokens": 3108004278
+      },
       {
         "id": "sess_5b84d6a5-dcce-47a9-939d-09b04214f286",
         "title": "查找比较两个模型的session",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T15:53:55.604Z",
+        "updatedAt": "2026-12-21T16:01:52.941Z",
         "createdAt": "2026-12-21T15:10:16.751Z",
-        "tokens": 3643581
+        "tokens": 9392889
       },
       {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
+        "id": "sess_3864bbc1-70db-4a95-baf6-45cb3974769d",
+        "title": "Selection side chat",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T15:13:24.117Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3100563463
+        "status": "active",
+        "updatedAt": "2026-12-21T16:01:39.689Z",
+        "createdAt": "2026-12-21T16:01:38.598Z",
+        "tokens": 0
       },
       {
         "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-20T17:56:28.048Z",
         "createdAt": "2026-12-20T17:50:39.110Z",
         "tokens": 2863732
-      },
-      {
-        "id": "sess_b0cc8346-c0ac-47b3-9838-8c65894240a1",
-        "title": "分析 A100 模型与最优小模型 hbox 差异",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-20T17:38:41.042Z",
-        "createdAt": "2026-12-19T08:32:32.988Z",
-        "tokens": 4912434
       }
     ]
   },
@@ -354,7 +354,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -528,24 +528,6 @@
         "prs": [
           {
             "repo": "ray-project/ray",
-            "number": 68980,
-            "title": "[Data] Add optional dask extra for dask-on-ray",
-            "url": "https://github.com/ray-project/ray/pull/68980",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "REVIEW_REQUIRED",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-12-10T15:23:04Z",
-            "updatedAt": "2026-12-21T15:13:00Z"
-          },
-          {
-            "repo": "ray-project/ray",
             "number": 68884,
             "title": "[Data] Build row-sized output buffers once",
             "url": "https://github.com/ray-project/ray/pull/68884",
@@ -554,13 +536,31 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-06T18:46:42Z",
-            "updatedAt": "2026-12-21T14:50:13Z"
+            "updatedAt": "2026-12-21T16:00:13Z"
+          },
+          {
+            "repo": "ray-project/ray",
+            "number": 68980,
+            "title": "[Data] Add optional dask extra for dask-on-ray",
+            "url": "https://github.com/ray-project/ray/pull/68980",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "REVIEW_REQUIRED",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-10T15:23:04Z",
+            "updatedAt": "2026-12-21T15:13:00Z"
           }
         ]
       },
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T15:53:58.380Z",
+    "fetchedAt": "2026-12-21T16:03:55.923Z",
     "error": null
   },
   "runs": [
