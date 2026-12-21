@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-21T02:13:58.693Z",
+  "generatedAt": "2026-12-21T02:23:57.430Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 228,
     "todaySessions": 3,
     "activeSessions": 2,
-    "todayTokens": 221312533,
-    "totalTokens": 10112936692,
+    "todayTokens": 227277873,
+    "totalTokens": 10118902032,
     "recent": [
-      {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T02:13:23.936Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 2784554717
-      },
       {
         "id": "sess_eb63b08a-991e-42a1-a4a6-6a73dc8d9fae",
         "title": "将 Instabox 算力加入算力池",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T02:11:47.284Z",
+        "updatedAt": "2026-12-21T02:23:54.035Z",
         "createdAt": "2026-12-21T01:45:34.865Z",
-        "tokens": 6057504
+        "tokens": 12022844
+      },
+      {
+        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
+        "title": "反编译 Skydive 以理解核心能力",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T02:23:32.810Z",
+        "createdAt": "2026-12-15T03:31:52.566Z",
+        "tokens": 2784554717
       },
       {
         "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
@@ -324,7 +324,7 @@
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-21T00:54:08Z",
-            "updatedAt": "2026-12-21T02:08:44Z"
+            "updatedAt": "2026-12-21T02:21:23Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T02:13:58.693Z",
+    "fetchedAt": "2026-12-21T02:23:57.430Z",
     "error": null
   },
   "runs": [
