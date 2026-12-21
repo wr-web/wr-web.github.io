@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:03:54.589Z",
+  "generatedAt": "2026-12-21T20:13:56.466Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -418,6 +418,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 201414,
+            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
+            "url": "https://github.com/openclaw/openclaw/pull/201414",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-18T19:40:34Z",
+            "updatedAt": "2026-12-21T20:08:15Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 214815,
             "title": "fix(node): prune superseded node runtime releases after activation",
             "url": "https://github.com/openclaw/openclaw/pull/214815",
@@ -451,24 +469,6 @@
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
             "updatedAt": "2026-12-21T15:14:11Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 201414,
-            "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
-            "url": "https://github.com/openclaw/openclaw/pull/201414",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-20T19:33:01Z"
           }
         ]
       },
@@ -500,7 +500,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1466,7 +1466,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1913,7 +1913,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T20:03:54.589Z",
+    "fetchedAt": "2026-12-21T20:13:56.466Z",
     "error": null
   },
   "runs": [
