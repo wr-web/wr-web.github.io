@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-21T19:53:57.456Z",
+  "generatedAt": "2026-12-21T20:03:54.589Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 245,
     "todaySessions": 16,
-    "activeSessions": 2,
-    "todayTokens": 551261206,
-    "totalTokens": 11051728888,
+    "activeSessions": 0,
+    "todayTokens": 688976986,
+    "totalTokens": 11189444668,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T19:53:53.017Z",
+        "status": "completed",
+        "updatedAt": "2026-12-21T19:54:11.618Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3369702754
+        "tokens": 3382821271
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T19:53:51.523Z",
+        "status": "completed",
+        "updatedAt": "2026-12-21T19:54:00.350Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
-        "tokens": 127359760
+        "tokens": 251957023
       },
       {
         "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
@@ -500,7 +500,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1352,7 +1352,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1913,7 +1913,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T19:53:57.456Z",
+    "fetchedAt": "2026-12-21T20:03:54.589Z",
     "error": null
   },
   "runs": [
