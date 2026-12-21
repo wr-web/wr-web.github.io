@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-21T17:03:57.782Z",
+  "generatedAt": "2026-12-21T17:13:54.655Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 232,
     "todaySessions": 3,
     "activeSessions": 1,
-    "todayTokens": 33271932,
-    "totalTokens": 10533739614,
+    "todayTokens": 56047167,
+    "totalTokens": 10556514849,
     "recent": [
       {
         "id": "sess_e91cb1ec-1fb0-4ce7-9b67-922d1bf49dd3",
         "title": "小米 Technical Report 中 MTP 训练用法",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T17:03:35.406Z",
+        "updatedAt": "2026-12-21T17:13:43.054Z",
         "createdAt": "2026-12-21T16:04:19.700Z",
-        "tokens": 2409488
+        "tokens": 25184723
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T17:03:57.782Z",
+    "fetchedAt": "2026-12-21T17:13:54.655Z",
     "error": null
   },
   "runs": [
