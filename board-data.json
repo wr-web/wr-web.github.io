@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-21T18:23:56.868Z",
+  "generatedAt": "2026-12-21T18:33:58.805Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 241,
     "todaySessions": 12,
-    "activeSessions": 5,
-    "todayTokens": 192967201,
-    "totalTokens": 10693434883,
+    "activeSessions": 3,
+    "todayTokens": 264914056,
+    "totalTokens": 10765381738,
     "recent": [
-      {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T18:23:54.496Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3205490064
-      },
-      {
-        "id": "sess_subagent_agent_e5d767a1-55a6-4d7a-ba49-583b0b0f9d80",
-        "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T18:23:40.223Z",
-        "createdAt": "2026-12-21T18:16:09.869Z",
-        "tokens": 0
-      },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:23:38.958Z",
+        "updatedAt": "2026-12-21T18:33:58.739Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 25052571
+      },
+      {
+        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
+        "title": "反编译 Skydive 以理解核心能力",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T18:32:05.882Z",
+        "createdAt": "2026-12-15T03:31:52.566Z",
+        "tokens": 3267985388
       },
       {
         "id": "sess_subagent_agent_4a0a8f15-cdbf-4741-88d5-b292fae70d9e",
         "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:22:18.158Z",
+        "updatedAt": "2026-12-21T18:29:16.079Z",
         "createdAt": "2026-12-21T18:16:09.563Z",
-        "tokens": 0
+        "tokens": 4332406
+      },
+      {
+        "id": "sess_subagent_agent_e5d767a1-55a6-4d7a-ba49-583b0b0f9d80",
+        "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-21T18:25:28.045Z",
+        "createdAt": "2026-12-21T18:16:09.869Z",
+        "tokens": 5119125
       },
       {
         "id": "sess_subagent_agent_dd91f3b5-a90e-4acf-a31d-2dcda528e039",
         "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-21T18:22:17.105Z",
         "createdAt": "2026-12-21T18:16:09.436Z",
         "tokens": 2494231
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1370,7 +1370,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T18:23:56.868Z",
+    "fetchedAt": "2026-12-21T18:33:58.805Z",
     "error": null
   },
   "runs": [
