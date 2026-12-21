@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-21T18:33:58.805Z",
+  "generatedAt": "2026-12-21T18:43:57.015Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 241,
-    "todaySessions": 12,
-    "activeSessions": 3,
-    "todayTokens": 264914056,
-    "totalTokens": 10765381738,
+    "totalSessions": 244,
+    "todaySessions": 15,
+    "activeSessions": 5,
+    "todayTokens": 273580506,
+    "totalTokens": 10774048188,
     "recent": [
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:33:58.739Z",
+        "updatedAt": "2026-12-21T18:43:56.586Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 25052571
+      },
+      {
+        "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
+        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T18:43:47.408Z",
+        "createdAt": "2026-12-21T18:42:15.756Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_4f51176d-d53d-4bf2-9b4b-f61e566dd3bf",
+        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T18:43:40.446Z",
+        "createdAt": "2026-12-21T18:42:15.898Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_b30f55bb-d934-43a3-bbcb-929e37c0ef07",
+        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T18:43:40.270Z",
+        "createdAt": "2026-12-21T18:42:16.090Z",
+        "tokens": 0
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:32:05.882Z",
+        "updatedAt": "2026-12-21T18:43:13.865Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3267985388
+        "tokens": 3276651838
       },
       {
         "id": "sess_subagent_agent_4a0a8f15-cdbf-4741-88d5-b292fae70d9e",
         "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-21T18:29:16.079Z",
         "createdAt": "2026-12-21T18:16:09.563Z",
         "tokens": 4332406
-      },
-      {
-        "id": "sess_subagent_agent_e5d767a1-55a6-4d7a-ba49-583b0b0f9d80",
-        "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T18:25:28.045Z",
-        "createdAt": "2026-12-21T18:16:09.869Z",
-        "tokens": 5119125
-      },
-      {
-        "id": "sess_subagent_agent_dd91f3b5-a90e-4acf-a31d-2dcda528e039",
-        "title": "Repo: C:/Users/lucien/.zcode/workspace/e7f4d8df-d9ff-4db2...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T18:22:17.105Z",
-        "createdAt": "2026-12-21T18:16:09.436Z",
-        "tokens": 2494231
-      },
-      {
-        "id": "sess_subagent_agent_5b45e951-60c9-4e8a-a146-d0c9b721ec40",
-        "title": "You are working in the OpenSkydive temporary work directo...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T17:47:16.245Z",
-        "createdAt": "2026-12-21T17:35:32.855Z",
-        "tokens": 5450402
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T18:33:58.805Z",
+    "fetchedAt": "2026-12-21T18:43:57.015Z",
     "error": null
   },
   "runs": [
