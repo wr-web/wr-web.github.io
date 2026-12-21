@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-21T19:03:55.660Z",
+  "generatedAt": "2026-12-21T19:13:53.551Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 245,
     "todaySessions": 16,
-    "activeSessions": 5,
-    "todayTokens": 339279288,
-    "totalTokens": 10839746970,
+    "activeSessions": 2,
+    "todayTokens": 357077940,
+    "totalTokens": 10857545622,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T19:03:55.229Z",
+        "updatedAt": "2026-12-21T19:13:33.655Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 3277826677
-      },
-      {
-        "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
-        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T19:03:47.523Z",
-        "createdAt": "2026-12-21T18:42:15.756Z",
-        "tokens": 0
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T19:03:40.867Z",
+        "updatedAt": "2026-12-21T19:12:10.368Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 25052571
+      },
+      {
+        "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
+        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-21T19:04:30.921Z",
+        "createdAt": "2026-12-21T18:42:15.756Z",
+        "tokens": 17798652
       },
       {
         "id": "sess_81352571-2e29-4415-a99e-a7156d5480a4",
         "title": "dev_acc 客户端 action 新协议适配",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-21T19:02:44.299Z",
         "createdAt": "2026-12-21T18:46:12.393Z",
         "tokens": 37921379
@@ -49,7 +49,7 @@
         "id": "sess_subagent_agent_4f51176d-d53d-4bf2-9b4b-f61e566dd3bf",
         "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-21T19:02:03.414Z",
         "createdAt": "2026-12-21T18:42:15.898Z",
         "tokens": 11826108
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 59,
+    "total": 58,
     "projectCount": 37,
-    "averageScore": 3.89,
-    "scored": 19,
+    "averageScore": 3.83,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 19,
-        "averageScore": 3.89,
+        "total": 18,
+        "scored": 18,
+        "averageScore": 3.83,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 14,
+          "ready": 13,
           "waiting": 2,
           "needsProof": 2,
           "conflict": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 201469,
-            "title": "fix(onboard): wait for a Gateway this run started under --skip-health",
-            "url": "https://github.com/openclaw/openclaw/pull/201469",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-18T21:47:40Z",
-            "updatedAt": "2026-12-21T19:03:30Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 194487,
@@ -688,11 +670,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +686,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1913,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T19:03:55.660Z",
+    "fetchedAt": "2026-12-21T19:13:53.551Z",
     "error": null
   },
   "runs": [
