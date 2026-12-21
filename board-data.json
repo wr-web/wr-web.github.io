@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-21T18:53:57.142Z",
+  "generatedAt": "2026-12-21T19:03:55.660Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 245,
     "todaySessions": 16,
-    "activeSessions": 6,
-    "todayTokens": 274280842,
-    "totalTokens": 10774748524,
+    "activeSessions": 5,
+    "todayTokens": 339279288,
+    "totalTokens": 10839746970,
     "recent": [
+      {
+        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
+        "title": "反编译 Skydive 以理解核心能力",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T19:03:55.229Z",
+        "createdAt": "2026-12-15T03:31:52.566Z",
+        "tokens": 3277826677
+      },
       {
         "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
         "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:53:53.173Z",
+        "updatedAt": "2026-12-21T19:03:47.523Z",
         "createdAt": "2026-12-21T18:42:15.756Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_81352571-2e29-4415-a99e-a7156d5480a4",
-        "title": "在 dev_acc 上，改造客户端，根据 action 的新协议做适配，输出 action，action 的序列，...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T18:53:50.891Z",
-        "createdAt": "2026-12-21T18:46:12.393Z",
         "tokens": 0
       },
       {
@@ -32,36 +32,36 @@
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:53:48.049Z",
+        "updatedAt": "2026-12-21T19:03:40.867Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 25052571
+      },
+      {
+        "id": "sess_81352571-2e29-4415-a99e-a7156d5480a4",
+        "title": "dev_acc 客户端 action 新协议适配",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T19:02:44.299Z",
+        "createdAt": "2026-12-21T18:46:12.393Z",
+        "tokens": 37921379
       },
       {
         "id": "sess_subagent_agent_4f51176d-d53d-4bf2-9b4b-f61e566dd3bf",
         "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T18:53:28.224Z",
+        "updatedAt": "2026-12-21T19:02:03.414Z",
         "createdAt": "2026-12-21T18:42:15.898Z",
-        "tokens": 0
+        "tokens": 11826108
       },
       {
         "id": "sess_subagent_agent_b30f55bb-d934-43a3-bbcb-929e37c0ef07",
         "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T18:52:49.113Z",
+        "status": "completed",
+        "updatedAt": "2026-12-21T18:58:32.592Z",
         "createdAt": "2026-12-21T18:42:16.090Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-21T18:52:46.151Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3277352174
+        "tokens": 14776456
       }
     ]
   },
@@ -156,13 +156,13 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-18T21:47:40Z",
-            "updatedAt": "2026-12-21T18:52:30Z"
+            "updatedAt": "2026-12-21T19:03:30Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T18:53:57.142Z",
+    "fetchedAt": "2026-12-21T19:03:55.660Z",
     "error": null
   },
   "runs": [
