@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:53:53.989Z",
+  "generatedAt": "2026-12-21T17:03:57.782Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "小米 Technical Report 中 MTP 训练用法",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T16:53:48.384Z",
+        "updatedAt": "2026-12-21T17:03:35.406Z",
         "createdAt": "2026-12-21T16:04:19.700Z",
         "tokens": 2409488
       },
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1931,7 +1931,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T16:53:53.989Z",
+    "fetchedAt": "2026-12-21T17:03:57.782Z",
     "error": null
   },
   "runs": [
