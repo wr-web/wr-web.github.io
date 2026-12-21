@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-21T01:43:54.166Z",
+  "generatedAt": "2026-12-21T01:53:56.801Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 227,
-    "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 195791686,
-    "totalTokens": 10087415845,
+    "totalSessions": 228,
+    "todaySessions": 3,
+    "activeSessions": 2,
+    "todayTokens": 218099781,
+    "totalTokens": 10109723940,
     "recent": [
+      {
+        "id": "sess_eb63b08a-991e-42a1-a4a6-6a73dc8d9fae",
+        "title": "将 Instabox 算力加入算力池",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-21T01:53:44.096Z",
+        "createdAt": "2026-12-21T01:45:34.865Z",
+        "tokens": 2844752
+      },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T01:43:33.057Z",
+        "updatedAt": "2026-12-21T01:52:00.534Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 2765091374
+        "tokens": 2784554717
       },
       {
         "id": "sess_27ee7c0f-4611-4990-8504-c6b8f112bf46",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-20T17:34:22.565Z",
         "createdAt": "2026-12-20T17:33:44.822Z",
         "tokens": 314258
-      },
-      {
-        "id": "sess_0f222501-859f-46cd-9d4f-de9e9da16709",
-        "title": "为啥会这样：“但创建 A100 仍持续返回 HTTP 503，提示需要先用新账号在浏览器打开一次 https://...",
-        "directory": "workspace",
-        "status": "interrupted",
-        "updatedAt": "2026-12-19T16:31:50.785Z",
-        "createdAt": "2026-12-19T16:29:49.036Z",
-        "tokens": 1433240
       }
     ]
   },
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T01:43:54.166Z",
+    "fetchedAt": "2026-12-21T01:53:56.801Z",
     "error": null
   },
   "runs": [
