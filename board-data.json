@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:53:55.247Z",
+  "generatedAt": "2026-12-21T10:03:55.821Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "将 Instabox 算力加入算力池",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T09:53:55.072Z",
+        "updatedAt": "2026-12-21T10:03:54.155Z",
         "createdAt": "2026-12-21T01:45:34.865Z",
         "tokens": 12022844
       },
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -542,7 +542,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-10T15:23:04Z",
-            "updatedAt": "2026-12-15T16:16:17Z"
+            "updatedAt": "2026-12-21T09:58:38Z"
           },
           {
             "repo": "ray-project/ray",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T09:53:55.247Z",
+    "fetchedAt": "2026-12-21T10:03:55.821Z",
     "error": null
   },
   "runs": [
