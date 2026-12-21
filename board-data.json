@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T15:43:55.519Z",
+  "generatedAt": "2026-12-21T15:53:58.380Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 229,
     "todaySessions": 4,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 599071568,
     "totalTokens": 10490695727,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_5b84d6a5-dcce-47a9-939d-09b04214f286",
         "title": "查找比较两个模型的session",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T15:15:29.595Z",
+        "status": "active",
+        "updatedAt": "2026-12-21T15:53:55.604Z",
         "createdAt": "2026-12-21T15:10:16.751Z",
         "tokens": 3643581
       },
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -762,7 +762,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -780,7 +780,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T15:43:55.519Z",
+    "fetchedAt": "2026-12-21T15:53:58.380Z",
     "error": null
   },
   "runs": [
