@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:44:03.305Z",
+  "generatedAt": "2026-12-21T03:53:54.287Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-21T03:38:22.576Z",
+        "updatedAt": "2026-12-21T03:48:39.448Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 2803515694
       },
@@ -310,6 +310,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 194487,
+            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
+            "url": "https://github.com/openclaw/openclaw/pull/194487",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-07T05:15:49Z",
+            "updatedAt": "2026-12-21T03:50:27Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 229131,
             "title": "fix(doctor): keep automatically selected ACP models during repair",
             "url": "https://github.com/openclaw/openclaw/pull/229131",
@@ -343,24 +361,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-22T18:46:36Z",
             "updatedAt": "2026-12-20T10:12:22Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194487,
-            "title": "fix(gateway): record mid-turn command exchanges after the active turn settles",
-            "url": "https://github.com/openclaw/openclaw/pull/194487",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-20T04:38:40Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T03:44:03.305Z",
+    "fetchedAt": "2026-12-21T03:53:54.287Z",
     "error": null
   },
   "runs": [
