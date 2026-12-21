@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-21T14:44:07.059Z",
+  "generatedAt": "2026-12-21T14:53:55.387Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 228,
     "todaySessions": 3,
     "activeSessions": 1,
-    "todayTokens": 505934996,
-    "totalTokens": 10397559155,
+    "todayTokens": 540323558,
+    "totalTokens": 10431947717,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-21T14:44:06.773Z",
+        "updatedAt": "2026-12-21T14:53:55.389Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3016434855
+        "tokens": 3050823417
       },
       {
         "id": "sess_eb63b08a-991e-42a1-a4a6-6a73dc8d9fae",
@@ -454,6 +454,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 214815,
+            "title": "fix(node): prune superseded node runtime releases after activation",
+            "url": "https://github.com/openclaw/openclaw/pull/214815",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-07T12:48:12Z",
+            "updatedAt": "2026-12-21T14:53:24Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -469,24 +487,6 @@
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
             "updatedAt": "2026-12-21T09:13:22Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214815,
-            "title": "fix(node): prune superseded node runtime releases after activation",
-            "url": "https://github.com/openclaw/openclaw/pull/214815",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-21T06:45:43Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -542,7 +542,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-06T18:46:42Z",
-            "updatedAt": "2026-12-21T12:23:32Z"
+            "updatedAt": "2026-12-21T14:50:13Z"
           },
           {
             "repo": "ray-project/ray",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1388,7 +1388,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1949,7 +1949,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-21T14:44:07.059Z",
+    "fetchedAt": "2026-12-21T14:53:55.387Z",
     "error": null
   },
   "runs": [
