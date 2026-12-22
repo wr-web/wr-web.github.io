@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:04:10.990Z",
+  "generatedAt": "2026-12-22T16:14:09.659Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -7,25 +7,25 @@
     "todaySessions": 0,
     "activeSessions": 2,
     "todayTokens": 0,
-    "totalTokens": 11616771483,
+    "totalTokens": 11679912971,
     "recent": [
-      {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-22T16:04:10.219Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3484317613
-      },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T16:04:06.018Z",
+        "updatedAt": "2026-12-22T16:14:07.291Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 576241293
+      },
+      {
+        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
+        "title": "反编译 Skydive 以理解核心能力",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-22T16:13:48.886Z",
+        "createdAt": "2026-12-15T03:31:52.566Z",
+        "tokens": 3547459101
       },
       {
         "id": "sess_2b5ab234-c92c-4f99-a9e0-5ff2071de4e6",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T16:04:10.990Z",
+    "fetchedAt": "2026-12-22T16:14:09.659Z",
     "error": null
   },
   "runs": [
