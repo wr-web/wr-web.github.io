@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-22T07:34:05.781Z",
+  "generatedAt": "2026-12-22T07:44:00.319Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 246,
     "todaySessions": 17,
-    "activeSessions": 0,
-    "todayTokens": 1017595656,
-    "totalTokens": 11518063338,
+    "activeSessions": 1,
+    "todayTokens": 1043338314,
+    "totalTokens": 11543805996,
     "recent": [
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-22T06:02:38.600Z",
+        "status": "active",
+        "updatedAt": "2026-12-22T07:41:05.479Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
-        "tokens": 507125421
+        "tokens": 532868079
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T07:34:05.781Z",
+    "fetchedAt": "2026-12-22T07:44:00.319Z",
     "error": null
   },
   "runs": [
