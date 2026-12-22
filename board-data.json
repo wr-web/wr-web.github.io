@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T15:54:02.416Z",
+  "generatedAt": "2026-12-22T16:04:10.990Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 246,
-    "todaySessions": 17,
+    "todaySessions": 0,
     "activeSessions": 2,
-    "todayTokens": 1116303801,
+    "todayTokens": 0,
     "totalTokens": 11616771483,
     "recent": [
       {
@@ -14,7 +14,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T15:53:44.795Z",
+        "updatedAt": "2026-12-22T16:04:10.219Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 3484317613
       },
@@ -23,7 +23,7 @@
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T15:53:25.487Z",
+        "updatedAt": "2026-12-22T16:04:06.018Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 576241293
       },
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T15:54:02.416Z",
+    "fetchedAt": "2026-12-22T16:04:10.990Z",
     "error": null
   },
   "runs": [
