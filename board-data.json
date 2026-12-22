@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:23:55.627Z",
+  "generatedAt": "2026-12-22T01:33:58.219Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -123,8 +123,8 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
-    "projectCount": 37,
+    "total": 57,
+    "projectCount": 36,
     "averageScore": 3.83,
     "scored": 18,
     "projects": [
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1017,44 +1017,6 @@
             "proof": "",
             "createdAt": "2026-05-10T10:04:21Z",
             "updatedAt": "2026-12-15T17:44:12Z"
-          }
-        ]
-      },
-      {
-        "repo": "Asuswrt-Merlin/asuswrt-merlin.ng-3004.gnuton",
-        "total": 1,
-        "scored": 0,
-        "averageScore": 0,
-        "latestCreatedAt": "2026-05-10T09:54:38.000Z",
-        "counts": {
-          "ready": 0,
-          "waiting": 0,
-          "needsProof": 0,
-          "conflict": 0,
-          "draft": 0,
-          "changes": 0,
-          "approved": 0,
-          "open": 1,
-          "unknown": 0
-        },
-        "prs": [
-          {
-            "repo": "Asuswrt-Merlin/asuswrt-merlin.ng-3004.gnuton",
-            "number": 958,
-            "title": "Fix reference counting for PyList_SetItem",
-            "url": "https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng-3004.gnuton/pull/958",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "",
-            "proof": "",
-            "createdAt": "2026-05-10T09:54:38Z",
-            "updatedAt": "2026-09-05T14:27:38Z"
           }
         ]
       },
@@ -1913,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T01:23:55.627Z",
+    "fetchedAt": "2026-12-22T01:33:58.219Z",
     "error": null
   },
   "runs": [
