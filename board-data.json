@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-22T03:03:57.317Z",
+  "generatedAt": "2026-12-22T03:13:58.633Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 246,
     "todaySessions": 17,
     "activeSessions": 0,
-    "todayTokens": 866657730,
-    "totalTokens": 11367125412,
+    "todayTokens": 867477859,
+    "totalTokens": 11367945541,
     "recent": [
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-22T02:40:27.651Z",
+        "updatedAt": "2026-12-22T03:04:26.938Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
-        "tokens": 356187495
+        "tokens": 357007624
       },
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -670,11 +670,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -686,9 +686,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T03:03:57.317Z",
+    "fetchedAt": "2026-12-22T03:13:58.633Z",
     "error": null
   },
   "runs": [
