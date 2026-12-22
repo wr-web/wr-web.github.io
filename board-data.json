@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:24:11.340Z",
+  "generatedAt": "2026-12-22T16:34:10.375Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T16:24:10.898Z",
+        "updatedAt": "2026-12-22T16:34:09.913Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 576241293
       },
@@ -23,7 +23,7 @@
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T16:23:44.456Z",
+        "updatedAt": "2026-12-22T16:34:05.021Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
         "tokens": 3547459101
       },
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -518,7 +518,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T16:24:11.340Z",
+    "fetchedAt": "2026-12-22T16:34:10.375Z",
     "error": null
   },
   "runs": [
