@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:03:59.420Z",
+  "generatedAt": "2026-12-22T04:13:58.233Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T04:03:59.233Z",
+        "updatedAt": "2026-12-22T04:13:29.124Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 375623168
       },
@@ -125,18 +125,18 @@
   "pullRequests": {
     "total": 57,
     "projectCount": 36,
-    "averageScore": 3.83,
+    "averageScore": 3.72,
     "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 18,
         "scored": 18,
-        "averageScore": 3.83,
+        "averageScore": 3.72,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 13,
-          "waiting": 2,
+          "ready": 12,
+          "waiting": 3,
           "needsProof": 2,
           "conflict": 0,
           "draft": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 202745,
-            "title": "fix(gateway): count posted messages as session activity",
-            "url": "https://github.com/openclaw/openclaw/pull/202745",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-20T22:02:25Z",
-            "updatedAt": "2026-12-22T03:52:54Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 194487,
@@ -361,6 +343,24 @@
             "proof": "sufficient",
             "createdAt": "2026-12-11T18:47:36Z",
             "updatedAt": "2026-12-14T21:52:20Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 202745,
+            "title": "fix(gateway): count posted messages as session activity",
+            "url": "https://github.com/openclaw/openclaw/pull/202745",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-20T22:02:25Z",
+            "updatedAt": "2026-12-22T04:06:17Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -670,11 +670,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -686,9 +686,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -726,7 +726,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -744,7 +744,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T04:03:59.420Z",
+    "fetchedAt": "2026-12-22T04:13:58.233Z",
     "error": null
   },
   "runs": [
