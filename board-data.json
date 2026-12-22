@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:54:03.331Z",
+  "generatedAt": "2026-12-22T13:04:00.299Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -156,13 +156,13 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
             "proof": "sufficient",
             "createdAt": "2026-11-07T05:15:49Z",
-            "updatedAt": "2026-12-22T12:49:00Z"
+            "updatedAt": "2026-12-22T13:00:01Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -382,6 +382,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 216038,
+            "title": "fix(telegram): clear a failed progress preview instead of stranding it",
+            "url": "https://github.com/openclaw/openclaw/pull/216038",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-08T15:43:33Z",
+            "updatedAt": "2026-12-22T12:56:57Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 191118,
             "title": "fix(matrix): expand access groups in DM and room allowlists",
             "url": "https://github.com/openclaw/openclaw/pull/191118",
@@ -390,13 +408,13 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
-            "updatedAt": "2026-12-22T12:53:50Z"
+            "updatedAt": "2026-12-22T12:55:35Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -415,24 +433,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-13T21:43:41Z",
             "updatedAt": "2026-12-20T15:31:19Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 216038,
-            "title": "fix(telegram): clear a failed progress preview instead of stranding it",
-            "url": "https://github.com/openclaw/openclaw/pull/216038",
-            "score": 3,
-            "rating": "gold shrimp",
-            "ratingEmoji": "🦐",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-08T15:43:33Z",
-            "updatedAt": "2026-12-19T09:15:09Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T12:54:03.331Z",
+    "fetchedAt": "2026-12-22T13:04:00.299Z",
     "error": null
   },
   "runs": [
