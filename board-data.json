@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T07:44:00.319Z",
+  "generatedAt": "2026-12-22T07:54:06.789Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 246,
     "todaySessions": 17,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 1043338314,
     "totalTokens": 11543805996,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-22T07:41:05.479Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
         "tokens": 532868079
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T07:44:00.319Z",
+    "fetchedAt": "2026-12-22T07:54:06.789Z",
     "error": null
   },
   "runs": [
