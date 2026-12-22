@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-22T14:14:01.564Z",
+  "generatedAt": "2026-12-22T14:24:01.817Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 246,
     "todaySessions": 17,
-    "activeSessions": 2,
-    "todayTokens": 1068458768,
-    "totalTokens": 11568926450,
+    "activeSessions": 1,
+    "todayTokens": 1116303801,
+    "totalTokens": 11616771483,
     "recent": [
       {
         "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
         "title": "反编译 Skydive 以理解核心能力",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-22T14:13:58.772Z",
+        "updatedAt": "2026-12-22T14:20:00.210Z",
         "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3454725340
+        "tokens": 3484317613
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-22T14:13:55.869Z",
+        "status": "completed",
+        "updatedAt": "2026-12-22T14:15:15.441Z",
         "createdAt": "2026-12-21T17:44:37.399Z",
-        "tokens": 557988533
+        "tokens": 576241293
       },
       {
         "id": "sess_2b5ab234-c92c-4f99-a9e0-5ff2071de4e6",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -744,7 +744,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -762,7 +762,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-22T14:14:01.564Z",
+    "fetchedAt": "2026-12-22T14:24:01.817Z",
     "error": null
   },
   "runs": [
