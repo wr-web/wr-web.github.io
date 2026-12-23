@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-23T18:34:34.471Z",
+  "generatedAt": "2026-12-23T18:44:35.065Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 276,
     "todaySessions": 28,
-    "activeSessions": 6,
-    "todayTokens": 700183907,
-    "totalTokens": 13329724865,
+    "activeSessions": 7,
+    "todayTokens": 814480812,
+    "totalTokens": 13444021770,
     "recent": [
-      {
-        "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
-        "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:34:34.373Z",
-        "createdAt": "2026-12-23T18:00:11.564Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_6ca6744c-2f6e-4de2-b9b2-4fbe68f54a1c",
-        "title": "You are the QA/diversity/leakage audit worker for new Ins...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:34:24.491Z",
-        "createdAt": "2026-12-23T18:00:10.902Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:33:53.047Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 643581581
-      },
       {
         "id": "sess_subagent_agent_a823075e-d6c7-4ca8-a745-c61e549511f5",
         "title": "You are the Linux InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:33:51.429Z",
+        "updatedAt": "2026-12-23T18:44:33.309Z",
         "createdAt": "2026-12-23T18:00:10.712Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_1f62ab1e-4c64-4c66-895c-49e0c256e508",
-        "title": "You are one worker in a data-swarming effort for OpenSkyd...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:33:47.670Z",
-        "createdAt": "2026-12-23T17:01:11.112Z",
-        "tokens": 63753269
       },
       {
         "id": "sess_subagent_agent_e6b5dc31-a647-461e-979c-8599d6c0c039",
         "title": "You are the Windows InstaBox data-factory worker for Open...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:33:43.250Z",
+        "updatedAt": "2026-12-23T18:44:19.141Z",
         "createdAt": "2026-12-23T18:00:10.805Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_1698cc13-63ec-45ff-832e-c7b5f1f541a2",
+        "title": "You are the common exporter/schema worker for InstaBox re...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:44:17.178Z",
+        "createdAt": "2026-12-23T18:00:11.429Z",
+        "tokens": 50155322
+      },
+      {
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:43:49.385Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 23467370
+      },
+      {
+        "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
+        "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:43:48.599Z",
+        "createdAt": "2026-12-23T18:00:11.564Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_423ecd37-9dca-4e2f-b25c-6c531c6a4fda",
+        "title": "You are the InstaBox RL rollout/verifier engine worker. W...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:41:43.651Z",
+        "createdAt": "2026-12-23T18:00:11.989Z",
+        "tokens": 36634123
       }
     ]
   },
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T18:34:34.471Z",
+    "fetchedAt": "2026-12-23T18:44:35.065Z",
     "error": null
   },
   "runs": [
