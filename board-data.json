@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-23T20:44:35.134Z",
+  "generatedAt": "2026-12-23T20:54:35.036Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 281,
     "todaySessions": 33,
-    "activeSessions": 5,
-    "todayTokens": 1445614815,
-    "totalTokens": 14075155773,
+    "activeSessions": 3,
+    "todayTokens": 1451637082,
+    "totalTokens": 14081178040,
     "recent": [
-      {
-        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
-        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T20:44:26.976Z",
-        "createdAt": "2026-12-23T19:37:35.655Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
         "title": "You are the Windows scale-out data worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:44:26.240Z",
+        "updatedAt": "2026-12-23T20:53:43.715Z",
         "createdAt": "2026-12-23T19:37:35.739Z",
         "tokens": 0
       },
@@ -32,7 +23,7 @@
         "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:44:15.482Z",
+        "updatedAt": "2026-12-23T20:53:28.198Z",
         "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 64745122
       },
@@ -41,18 +32,27 @@
         "title": "You are the web-scale worker for OpenSkydive stage3_v3 In...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:43:53.735Z",
+        "updatedAt": "2026-12-23T20:52:43.212Z",
         "createdAt": "2026-12-23T20:40:06.588Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
+        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-23T20:47:56.917Z",
+        "createdAt": "2026-12-23T19:37:35.655Z",
         "tokens": 0
       },
       {
         "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
         "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T20:43:17.586Z",
+        "status": "completed",
+        "updatedAt": "2026-12-23T20:46:09.036Z",
         "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 92559729
+        "tokens": 98581996
       },
       {
         "id": "sess_subagent_agent_411bf614-de8b-4b34-81dc-af13c73c4476",
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T20:44:35.134Z",
+    "fetchedAt": "2026-12-23T20:54:35.036Z",
     "error": null
   },
   "runs": [
