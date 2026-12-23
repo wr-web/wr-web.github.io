@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:44:11.885Z",
+  "generatedAt": "2026-12-23T10:54:11.401Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T10:44:09.567Z",
+        "updatedAt": "2026-12-23T10:54:06.075Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 64623822
       },
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T10:44:11.885Z",
+    "fetchedAt": "2026-12-23T10:54:11.401Z",
     "error": null
   },
   "runs": [
