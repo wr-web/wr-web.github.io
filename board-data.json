@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-23T01:34:06.595Z",
+  "generatedAt": "2026-12-23T01:44:07.918Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 246,
-    "todaySessions": 0,
-    "activeSessions": 0,
+    "totalSessions": 247,
+    "todaySessions": 1,
+    "activeSessions": 1,
     "todayTokens": 37992050,
     "totalTokens": 11937344126,
     "recent": [
+      {
+        "id": "sess_932e3df9-7e34-4ed8-bf9b-79b73b9df6ce",
+        "title": "有一个pr 帮我 ros2 1090，有一个人给了很具体的commenys，帮我小改一下并回复一下他。",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T01:44:01.523Z",
+        "createdAt": "2026-12-23T01:40:51.271Z",
+        "tokens": 0
+      },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
         "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-21T19:02:44.299Z",
         "createdAt": "2026-12-21T18:46:12.393Z",
         "tokens": 37921379
-      },
-      {
-        "id": "sess_subagent_agent_4f51176d-d53d-4bf2-9b4b-f61e566dd3bf",
-        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T19:02:03.414Z",
-        "createdAt": "2026-12-21T18:42:15.898Z",
-        "tokens": 11826108
       }
     ]
   },
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T01:34:06.595Z",
+    "fetchedAt": "2026-12-23T01:44:07.918Z",
     "error": null
   },
   "runs": [
