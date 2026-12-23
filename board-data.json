@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:34:36.677Z",
+  "generatedAt": "2026-12-23T21:44:34.463Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are the web-scale worker for OpenSkydive stage3_v3 In...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:34:32.544Z",
+        "updatedAt": "2026-12-23T21:44:14.926Z",
         "createdAt": "2026-12-23T20:40:06.588Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "You are the Windows scale-out data worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:34:18.486Z",
+        "updatedAt": "2026-12-23T21:43:13.908Z",
         "createdAt": "2026-12-23T19:37:35.739Z",
         "tokens": 0
       },
@@ -32,7 +32,7 @@
         "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:32:08.824Z",
+        "updatedAt": "2026-12-23T21:41:59.685Z",
         "createdAt": "2026-12-23T17:55:01.595Z",
         "tokens": 101442354
       },
@@ -482,7 +482,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -500,7 +500,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T21:34:36.677Z",
+    "fetchedAt": "2026-12-23T21:44:34.463Z",
     "error": null
   },
   "runs": [
