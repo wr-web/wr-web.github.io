@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-23T19:24:35.557Z",
+  "generatedAt": "2026-12-23T19:34:39.182Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 276,
     "todaySessions": 28,
-    "activeSessions": 4,
+    "activeSessions": 2,
     "todayTokens": 1010128266,
     "totalTokens": 13639669224,
     "recent": [
-      {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T19:22:56.468Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 27078133
-      },
       {
         "id": "sess_subagent_agent_a823075e-d6c7-4ca8-a745-c61e549511f5",
         "title": "You are the Linux InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T19:22:18.350Z",
+        "updatedAt": "2026-12-23T19:33:58.995Z",
         "createdAt": "2026-12-23T18:00:10.712Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T19:30:13.937Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 27078133
       },
       {
         "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
         "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-23T19:21:08.707Z",
         "createdAt": "2026-12-23T18:00:11.564Z",
         "tokens": 64350473
@@ -40,7 +40,7 @@
         "id": "sess_subagent_agent_e6b5dc31-a647-461e-979c-8599d6c0c039",
         "title": "You are the Windows InstaBox data-factory worker for Open...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-23T19:20:25.226Z",
         "createdAt": "2026-12-23T18:00:10.805Z",
         "tokens": 38976907
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T19:24:35.557Z",
+    "fetchedAt": "2026-12-23T19:34:39.182Z",
     "error": null
   },
   "runs": [
