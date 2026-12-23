@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-23T21:54:37.841Z",
+  "generatedAt": "2026-12-23T22:04:37.774Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 281,
     "todaySessions": 33,
-    "activeSessions": 3,
-    "todayTokens": 1684950914,
-    "totalTokens": 14314491872,
+    "activeSessions": 2,
+    "todayTokens": 1819515008,
+    "totalTokens": 14449055966,
     "recent": [
       {
-        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
-        "title": "You are the Windows scale-out data worker for OpenSkydive...",
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:54:32.273Z",
-        "createdAt": "2026-12-23T19:37:35.739Z",
-        "tokens": 0
+        "updatedAt": "2026-12-23T22:02:32.739Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 117697989
       },
       {
         "id": "sess_subagent_agent_25df2afe-02d2-4560-92be-022ccc4d2c4e",
         "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:52:48.262Z",
+        "updatedAt": "2026-12-23T22:01:59.923Z",
         "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 110497304
       },
       {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
+        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
+        "title": "You are the Windows scale-out data worker for OpenSkydive...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T21:50:24.346Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 115584601
+        "status": "completed",
+        "updatedAt": "2026-12-23T21:58:32.509Z",
+        "createdAt": "2026-12-23T19:37:35.739Z",
+        "tokens": 132450706
       },
       {
         "id": "sess_subagent_agent_849815c9-0b61-4539-b1a6-169fd6b9400e",
@@ -482,7 +482,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -500,7 +500,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T21:54:37.841Z",
+    "fetchedAt": "2026-12-23T22:04:37.773Z",
     "error": null
   },
   "runs": [
