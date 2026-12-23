@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:04:35.038Z",
+  "generatedAt": "2026-12-23T21:14:33.952Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are the Windows scale-out data worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:04:34.520Z",
+        "updatedAt": "2026-12-23T21:14:33.932Z",
         "createdAt": "2026-12-23T19:37:35.739Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "You are the Linux scale-out data worker for OpenSkydive s...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:04:21.082Z",
+        "updatedAt": "2026-12-23T21:14:33.456Z",
         "createdAt": "2026-12-23T19:37:35.655Z",
         "tokens": 0
       },
@@ -32,7 +32,7 @@
         "title": "You are the web-scale worker for OpenSkydive stage3_v3 In...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:04:01.980Z",
+        "updatedAt": "2026-12-23T21:13:46.938Z",
         "createdAt": "2026-12-23T20:40:06.588Z",
         "tokens": 0
       },
@@ -41,7 +41,7 @@
         "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T21:02:35.010Z",
+        "updatedAt": "2026-12-23T21:13:46.869Z",
         "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 64745122
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 12,
           "waiting": 2,
-          "needsProof": 1,
-          "conflict": 1,
+          "needsProof": 2,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -408,7 +408,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -442,9 +442,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T21:04:35.038Z",
+    "fetchedAt": "2026-12-23T21:14:33.952Z",
     "error": null
   },
   "runs": [
