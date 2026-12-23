@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T01:44:07.918Z",
+  "generatedAt": "2026-12-23T01:54:06.229Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 247,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 37992050,
-    "totalTokens": 11937344126,
+    "activeSessions": 0,
+    "todayTokens": 40399964,
+    "totalTokens": 11939752040,
     "recent": [
       {
         "id": "sess_932e3df9-7e34-4ed8-bf9b-79b73b9df6ce",
-        "title": "有一个pr 帮我 ros2 1090，有一个人给了很具体的commenys，帮我小改一下并回复一下他。",
+        "title": "处理 ROS2 1090 PR 评论并回复",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T01:44:01.523Z",
+        "status": "completed",
+        "updatedAt": "2026-12-23T01:48:36.085Z",
         "createdAt": "2026-12-23T01:40:51.271Z",
-        "tokens": 0
+        "tokens": 2407914
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
@@ -618,7 +618,7 @@
             "priority": "",
             "proof": "",
             "createdAt": "2026-12-08T15:42:56Z",
-            "updatedAt": "2026-12-22T23:28:55Z"
+            "updatedAt": "2026-12-23T01:53:45Z"
           },
           {
             "repo": "ros2/launch",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T01:44:07.918Z",
+    "fetchedAt": "2026-12-23T01:54:06.229Z",
     "error": null
   },
   "runs": [
