@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-23T22:04:37.774Z",
+  "generatedAt": "2026-12-23T22:14:39.274Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 281,
     "todaySessions": 33,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 1819515008,
     "totalTokens": 14449055966,
     "recent": [
-      {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T22:02:32.739Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 117697989
-      },
       {
         "id": "sess_subagent_agent_25df2afe-02d2-4560-92be-022ccc4d2c4e",
         "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T22:01:59.923Z",
+        "updatedAt": "2026-12-23T22:14:13.701Z",
         "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 110497304
+      },
+      {
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-23T22:02:32.739Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 117697989
       },
       {
         "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T22:04:37.773Z",
+    "fetchedAt": "2026-12-23T22:14:39.274Z",
     "error": null
   },
   "runs": [
