@@ -1,39 +1,30 @@
 {
-  "generatedAt": "2026-12-23T20:14:38.728Z",
+  "generatedAt": "2026-12-23T20:24:37.300Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 280,
     "todaySessions": 32,
-    "activeSessions": 5,
-    "todayTokens": 1170449542,
-    "totalTokens": 13799990500,
+    "activeSessions": 4,
+    "todayTokens": 1172100085,
+    "totalTokens": 13801641043,
     "recent": [
-      {
-        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
-        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T20:14:37.479Z",
-        "createdAt": "2026-12-23T19:37:35.655Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
-        "title": "You are the Windows scale-out data worker for OpenSkydive...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T20:14:37.312Z",
-        "createdAt": "2026-12-23T19:37:35.739Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_411bf614-de8b-4b34-81dc-af13c73c4476",
         "title": "You are the local-web-fixtures worker for OpenSkydive sta...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:14:37.066Z",
+        "updatedAt": "2026-12-23T20:24:33.999Z",
         "createdAt": "2026-12-23T19:37:35.905Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_25df2afe-02d2-4560-92be-022ccc4d2c4e",
+        "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T20:24:33.913Z",
+        "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 0
       },
       {
@@ -41,17 +32,26 @@
         "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:14:15.199Z",
+        "updatedAt": "2026-12-23T20:24:33.692Z",
         "createdAt": "2026-12-23T18:00:11.564Z",
         "tokens": 64350473
       },
       {
-        "id": "sess_subagent_agent_25df2afe-02d2-4560-92be-022ccc4d2c4e",
-        "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
+        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
+        "title": "You are the Windows scale-out data worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T20:13:54.519Z",
-        "createdAt": "2026-12-23T19:37:35.820Z",
+        "updatedAt": "2026-12-23T20:23:59.788Z",
+        "createdAt": "2026-12-23T19:37:35.739Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
+        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-23T20:19:17.151Z",
+        "createdAt": "2026-12-23T19:37:35.655Z",
         "tokens": 0
       },
       {
@@ -59,9 +59,9 @@
         "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-23T20:05:09.066Z",
+        "updatedAt": "2026-12-23T20:15:11.760Z",
         "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 80973572
+        "tokens": 82624115
       }
     ]
   },
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T20:14:38.728Z",
+    "fetchedAt": "2026-12-23T20:24:37.300Z",
     "error": null
   },
   "runs": [
