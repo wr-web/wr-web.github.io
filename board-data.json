@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T15:34:36.697Z",
+  "generatedAt": "2026-12-23T15:44:37.419Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 248,
     "todaySessions": 2,
-    "activeSessions": 1,
-    "todayTokens": 724777499,
-    "totalTokens": 12624129575,
+    "activeSessions": 0,
+    "todayTokens": 727779316,
+    "totalTokens": 12627131392,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T15:32:28.953Z",
+        "status": "completed",
+        "updatedAt": "2026-12-23T15:37:23.898Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 587420142
+        "tokens": 590421959
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T15:34:36.697Z",
+    "fetchedAt": "2026-12-23T15:44:37.419Z",
     "error": null
   },
   "runs": [
