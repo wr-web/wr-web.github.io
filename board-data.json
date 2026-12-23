@@ -1,21 +1,48 @@
 {
-  "generatedAt": "2026-12-23T19:54:34.704Z",
+  "generatedAt": "2026-12-23T20:04:36.242Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 280,
     "todaySessions": 32,
-    "activeSessions": 7,
+    "activeSessions": 6,
     "todayTokens": 1145465669,
     "totalTokens": 13775006627,
     "recent": [
       {
-        "id": "sess_subagent_agent_411bf614-de8b-4b34-81dc-af13c73c4476",
-        "title": "You are the local-web-fixtures worker for OpenSkydive sta...",
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T19:54:31.180Z",
-        "createdAt": "2026-12-23T19:37:35.905Z",
+        "updatedAt": "2026-12-23T20:04:31.211Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 55989699
+      },
+      {
+        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
+        "title": "You are the Windows scale-out data worker for OpenSkydive...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T20:04:17.399Z",
+        "createdAt": "2026-12-23T19:37:35.739Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
+        "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T20:04:16.775Z",
+        "createdAt": "2026-12-23T18:00:11.564Z",
+        "tokens": 64350473
+      },
+      {
+        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
+        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T20:03:18.124Z",
+        "createdAt": "2026-12-23T19:37:35.655Z",
         "tokens": 0
       },
       {
@@ -23,45 +50,18 @@
         "title": "You are the InstaBox recovery-real worker for OpenSkydive...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T19:54:28.739Z",
+        "updatedAt": "2026-12-23T20:03:05.632Z",
         "createdAt": "2026-12-23T19:37:35.820Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_6d391356-0c2a-4efb-a19e-d2bb2bdfc638",
-        "title": "You are the Linux scale-out data worker for OpenSkydive s...",
+        "id": "sess_subagent_agent_411bf614-de8b-4b34-81dc-af13c73c4476",
+        "title": "You are the local-web-fixtures worker for OpenSkydive sta...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T19:54:25.970Z",
-        "createdAt": "2026-12-23T19:37:35.655Z",
+        "updatedAt": "2026-12-23T20:02:39.526Z",
+        "createdAt": "2026-12-23T19:37:35.905Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_67fb44a1-1db3-4280-a6ba-a59b9d6bf481",
-        "title": "You are the Windows scale-out data worker for OpenSkydive...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T19:53:55.122Z",
-        "createdAt": "2026-12-23T19:37:35.739Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T19:53:45.171Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 55989699
-      },
-      {
-        "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
-        "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T19:53:34.957Z",
-        "createdAt": "2026-12-23T18:00:11.564Z",
-        "tokens": 64350473
       }
     ]
   },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 12,
           "waiting": 2,
-          "needsProof": 2,
-          "conflict": 0,
+          "needsProof": 1,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -192,7 +192,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -408,7 +408,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -442,9 +442,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T19:54:34.704Z",
+    "fetchedAt": "2026-12-23T20:04:36.242Z",
     "error": null
   },
   "runs": [
