@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-23T16:44:36.470Z",
+  "generatedAt": "2026-12-23T16:54:35.562Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 248,
-    "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 7707345,
-    "totalTokens": 12637248303,
+    "totalSessions": 249,
+    "todaySessions": 1,
+    "activeSessions": 2,
+    "todayTokens": 15562795,
+    "totalTokens": 12645103753,
     "recent": [
+      {
+        "id": "sess_8423f57a-5466-4350-80bf-bba5362b8a79",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T16:52:41.471Z",
+        "createdAt": "2026-12-23T16:50:54.008Z",
+        "tokens": 5780586
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T16:42:47.279Z",
+        "updatedAt": "2026-12-23T16:50:55.811Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 600538870
+        "tokens": 602613734
       },
       {
         "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-22T02:28:08.614Z",
         "createdAt": "2026-12-22T02:25:16.283Z",
         "tokens": 1546203
-      },
-      {
-        "id": "sess_subagent_agent_fb11a845-a214-4c6f-8203-91114700b01a",
-        "title": "You are working in repo `C:/Users/lucien/.zcode/workspace...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-21T19:04:30.921Z",
-        "createdAt": "2026-12-21T18:42:15.756Z",
-        "tokens": 17798652
       }
     ]
   },
@@ -708,7 +708,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -726,7 +726,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T16:44:36.470Z",
+    "fetchedAt": "2026-12-23T16:54:35.562Z",
     "error": null
   },
   "runs": [
