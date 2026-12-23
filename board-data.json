@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T11:14:09.695Z",
+  "generatedAt": "2026-12-23T11:24:10.421Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 248,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 333910436,
-    "totalTokens": 12233262512,
+    "todayTokens": 382940003,
+    "totalTokens": 12282292079,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T11:14:02.885Z",
+        "updatedAt": "2026-12-23T11:24:10.177Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 293510472
+        "tokens": 342540039
       },
       {
         "id": "sess_932e3df9-7e34-4ed8-bf9b-79b73b9df6ce",
@@ -135,10 +135,10 @@
         "averageScore": 3.82,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 12,
           "waiting": 2,
           "needsProof": 2,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T11:14:09.695Z",
+    "fetchedAt": "2026-12-23T11:24:10.421Z",
     "error": null
   },
   "runs": [
