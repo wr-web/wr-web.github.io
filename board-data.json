@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:04:19.503Z",
+  "generatedAt": "2026-12-23T07:44:10.743Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,9 +1857,8 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T06:54:08.628Z",
-    "error": "Post \"https://api.github.com/graphql\": EOF",
-    "stale": true
+    "fetchedAt": "2026-12-23T07:44:10.743Z",
+    "error": null
   },
   "runs": [
     {
