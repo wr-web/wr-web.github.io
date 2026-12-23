@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T13:34:09.740Z",
+  "generatedAt": "2026-12-23T13:44:08.895Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 248,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 553097130,
-    "totalTokens": 12452449206,
+    "todayTokens": 562209996,
+    "totalTokens": 12461562072,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T13:34:08.732Z",
+        "updatedAt": "2026-12-23T13:43:20.234Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 512697166
+        "tokens": 521810032
       },
       {
         "id": "sess_932e3df9-7e34-4ed8-bf9b-79b73b9df6ce",
@@ -520,11 +520,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -536,9 +536,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T13:34:09.740Z",
+    "fetchedAt": "2026-12-23T13:44:08.895Z",
     "error": null
   },
   "runs": [
