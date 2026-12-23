@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-23T16:54:35.562Z",
+  "generatedAt": "2026-12-23T17:04:36.429Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 249,
-    "todaySessions": 1,
-    "activeSessions": 2,
-    "todayTokens": 15562795,
-    "totalTokens": 12645103753,
+    "totalSessions": 261,
+    "todaySessions": 13,
+    "activeSessions": 13,
+    "todayTokens": 28678570,
+    "totalTokens": 12658219528,
     "recent": [
       {
-        "id": "sess_8423f57a-5466-4350-80bf-bba5362b8a79",
-        "title": "查看 antigravity 两个任务执行进度(2)",
+        "id": "sess_subagent_agent_21917f13-4937-49ba-8d58-56efd39565ba",
+        "title": "You are one worker in a data-swarming effort for OpenSkyd...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T16:52:41.471Z",
-        "createdAt": "2026-12-23T16:50:54.008Z",
-        "tokens": 5780586
+        "updatedAt": "2026-12-23T17:04:36.002Z",
+        "createdAt": "2026-12-23T17:01:10.759Z",
+        "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_7d1abb61-14e9-400a-885c-d79275f05539",
+        "title": "You are the dedicated recovery-data worker in a data-swar...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T16:50:55.811Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 602613734
+        "updatedAt": "2026-12-23T17:04:35.284Z",
+        "createdAt": "2026-12-23T17:02:44.036Z",
+        "tokens": 0
       },
       {
-        "id": "sess_11f80f64-5af6-4f4c-ae01-35b533a64c2a",
-        "title": "现在我们有新的协议，但是没有新的数据，我需要你结合我们的 action，去收集各种比如画师的数据（视频）、游戏的数...",
+        "id": "sess_subagent_agent_1bb86921-39d7-4761-b426-26aecbea01a2",
+        "title": "You are the dedicated dataset curation/scaling-mix worker...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-23T15:13:21.455Z",
-        "createdAt": "2026-12-21T17:44:37.399Z",
-        "tokens": 892637791
+        "status": "active",
+        "updatedAt": "2026-12-23T17:04:34.770Z",
+        "createdAt": "2026-12-23T17:03:17.369Z",
+        "tokens": 0
       },
       {
-        "id": "sess_932e3df9-7e34-4ed8-bf9b-79b73b9df6ce",
-        "title": "处理 ROS2 1090 PR 评论并回复",
+        "id": "sess_subagent_agent_ef42150c-a8af-4003-b1a2-b4052c27b28e",
+        "title": "You are the dedicated skill/action-coverage worker in a s...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-23T01:48:36.085Z",
-        "createdAt": "2026-12-23T01:40:51.271Z",
-        "tokens": 2407914
+        "status": "active",
+        "updatedAt": "2026-12-23T17:04:34.035Z",
+        "createdAt": "2026-12-23T17:03:17.492Z",
+        "tokens": 0
       },
       {
-        "id": "sess_c9da954d-ccab-4b76-a8d8-c16c2acf2723",
-        "title": "反编译 Skydive 以理解核心能力",
+        "id": "sess_subagent_agent_4e317fd4-2725-444e-91b0-7e6d4704a115",
+        "title": "You are one worker in a data-swarming effort for OpenSkyd...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-22T16:35:07.063Z",
-        "createdAt": "2026-12-15T03:31:52.566Z",
-        "tokens": 3585451151
+        "status": "active",
+        "updatedAt": "2026-12-23T17:04:32.910Z",
+        "createdAt": "2026-12-23T17:01:10.919Z",
+        "tokens": 0
       },
       {
-        "id": "sess_2b5ab234-c92c-4f99-a9e0-5ff2071de4e6",
-        "title": "将新分支合并到 main",
+        "id": "sess_subagent_agent_faeab20a-5637-487a-afb1-478d04e2fdc0",
+        "title": "You are one worker in a data-swarming effort for OpenSkyd...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-22T02:28:08.614Z",
-        "createdAt": "2026-12-22T02:25:16.283Z",
-        "tokens": 1546203
+        "status": "active",
+        "updatedAt": "2026-12-23T17:04:30.644Z",
+        "createdAt": "2026-12-23T17:01:10.664Z",
+        "tokens": 0
       }
     ]
   },
@@ -708,7 +708,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -726,7 +726,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T16:54:35.562Z",
+    "fetchedAt": "2026-12-23T17:04:36.429Z",
     "error": null
   },
   "runs": [
