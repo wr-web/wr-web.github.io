@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:14:05.061Z",
+  "generatedAt": "2026-12-23T05:24:06.357Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T05:14:00.356Z",
+        "updatedAt": "2026-12-23T05:24:05.021Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 5336018
       },
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
+    "total": 57,
     "projectCount": 36,
     "averageScore": 3.89,
-    "scored": 19,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 19,
+        "total": 18,
+        "scored": 18,
         "averageScore": 3.89,
         "latestCreatedAt": "2026-12-22T06:58:43.000Z",
         "counts": {
-          "ready": 14,
+          "ready": 13,
           "waiting": 2,
           "needsProof": 2,
           "conflict": 0,
@@ -346,24 +346,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 203597,
-            "title": "fix(oc-path): keep JSON integers past 2^53 exact in find and resolve",
-            "url": "https://github.com/openclaw/openclaw/pull/203597",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-22T18:46:36Z",
-            "updatedAt": "2026-12-20T10:12:22Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 218545,
             "title": "fix(bedrock): retry transient IMDS credential failures",
             "url": "https://github.com/openclaw/openclaw/pull/218545",
@@ -462,7 +444,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1893,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T05:14:05.061Z",
+    "fetchedAt": "2026-12-23T05:24:06.357Z",
     "error": null
   },
   "runs": [
