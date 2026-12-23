@@ -1,39 +1,48 @@
 {
-  "generatedAt": "2026-12-23T18:04:36.754Z",
+  "generatedAt": "2026-12-23T18:14:36.345Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 276,
     "todaySessions": 28,
-    "activeSessions": 13,
-    "todayTokens": 406212719,
-    "totalTokens": 13035753677,
+    "activeSessions": 12,
+    "todayTokens": 494845890,
+    "totalTokens": 13124386848,
     "recent": [
+      {
+        "id": "sess_subagent_agent_1f62ab1e-4c64-4c66-895c-49e0c256e508",
+        "title": "You are one worker in a data-swarming effort for OpenSkyd...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:14:36.004Z",
+        "createdAt": "2026-12-23T17:01:11.112Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_1698cc13-63ec-45ff-832e-c7b5f1f541a2",
+        "title": "You are the common exporter/schema worker for InstaBox re...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-23T18:14:33.470Z",
+        "createdAt": "2026-12-23T18:00:11.429Z",
+        "tokens": 0
+      },
       {
         "id": "sess_subagent_agent_2430d530-eb76-4c78-92db-dbaa4243212c",
         "title": "You are the task-bank/scenario-diversity worker for Insta...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:04:36.223Z",
+        "updatedAt": "2026-12-23T18:14:30.882Z",
         "createdAt": "2026-12-23T18:00:11.289Z",
         "tokens": 0
       },
       {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
+        "id": "sess_subagent_agent_a823075e-d6c7-4ca8-a745-c61e549511f5",
+        "title": "You are the Linux InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:04:35.391Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 12820055
-      },
-      {
-        "id": "sess_subagent_agent_89d6f946-812b-4587-a28d-a72311acb622",
-        "title": "You are the recovery/failure-injection data designer for ...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:04:34.777Z",
-        "createdAt": "2026-12-23T18:00:11.094Z",
+        "updatedAt": "2026-12-23T18:14:26.377Z",
+        "createdAt": "2026-12-23T18:00:10.712Z",
         "tokens": 0
       },
       {
@@ -41,17 +50,8 @@
         "title": "You are the InstaBox RL rollout/verifier engine worker. W...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:04:34.573Z",
+        "updatedAt": "2026-12-23T18:14:24.054Z",
         "createdAt": "2026-12-23T18:00:11.989Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_6ca6744c-2f6e-4de2-b9b2-4fbe68f54a1c",
-        "title": "You are the QA/diversity/leakage audit worker for new Ins...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:04:34.339Z",
-        "createdAt": "2026-12-23T18:00:10.902Z",
         "tokens": 0
       },
       {
@@ -59,7 +59,7 @@
         "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:04:34.159Z",
+        "updatedAt": "2026-12-23T18:14:18.461Z",
         "createdAt": "2026-12-23T18:00:11.564Z",
         "tokens": 0
       }
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T18:04:36.754Z",
+    "fetchedAt": "2026-12-23T18:14:36.345Z",
     "error": null
   },
   "runs": [
