@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:24:04.616Z",
+  "generatedAt": "2026-12-23T06:34:05.925Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
+    "total": 56,
     "projectCount": 36,
-    "averageScore": 3.89,
-    "scored": 18,
+    "averageScore": 3.82,
+    "scored": 17,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 18,
-        "scored": 18,
-        "averageScore": 3.89,
-        "latestCreatedAt": "2026-12-22T06:58:43.000Z",
+        "total": 17,
+        "scored": 17,
+        "averageScore": 3.82,
+        "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 13,
+          "ready": 12,
           "waiting": 2,
           "needsProof": 2,
           "conflict": 0,
@@ -199,24 +199,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-20T22:02:25Z",
             "updatedAt": "2026-12-22T09:27:40Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 230136,
-            "title": "fix: let Scribe learn from complete replies with long thinking previews",
-            "url": "https://github.com/openclaw/openclaw/pull/230136",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-22T06:58:43Z",
-            "updatedAt": "2026-12-22T07:09:44Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1875,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T06:24:04.616Z",
+    "fetchedAt": "2026-12-23T06:34:05.925Z",
     "error": null
   },
   "runs": [
