@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T18:44:35.065Z",
+  "generatedAt": "2026-12-23T18:54:34.947Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 276,
     "todaySessions": 28,
-    "activeSessions": 7,
+    "activeSessions": 4,
     "todayTokens": 814480812,
     "totalTokens": 13444021770,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "You are the Linux InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:44:33.309Z",
+        "updatedAt": "2026-12-23T18:54:33.287Z",
         "createdAt": "2026-12-23T18:00:10.712Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "You are the Windows InstaBox data-factory worker for Open...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:44:19.141Z",
+        "updatedAt": "2026-12-23T18:54:25.070Z",
         "createdAt": "2026-12-23T18:00:10.805Z",
         "tokens": 0
       },
@@ -32,33 +32,33 @@
         "title": "You are the common exporter/schema worker for InstaBox re...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:44:17.178Z",
+        "updatedAt": "2026-12-23T18:54:05.468Z",
         "createdAt": "2026-12-23T18:00:11.429Z",
         "tokens": 50155322
-      },
-      {
-        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
-        "title": "查看 antigravity 两个任务执行进度(2)",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-23T18:43:49.385Z",
-        "createdAt": "2026-12-23T17:55:01.595Z",
-        "tokens": 23467370
       },
       {
         "id": "sess_subagent_agent_5fa6f94c-323e-49e7-9362-de27ccc0d1be",
         "title": "You are the macOS InstaBox data-factory worker for OpenSk...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-23T18:43:48.599Z",
+        "updatedAt": "2026-12-23T18:53:31.174Z",
         "createdAt": "2026-12-23T18:00:11.564Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-23T18:43:49.385Z",
+        "createdAt": "2026-12-23T17:55:01.595Z",
+        "tokens": 23467370
       },
       {
         "id": "sess_subagent_agent_423ecd37-9dca-4e2f-b25c-6c531c6a4fda",
         "title": "You are the InstaBox RL rollout/verifier engine worker. W...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-23T18:41:43.651Z",
         "createdAt": "2026-12-23T18:00:11.989Z",
         "tokens": 36634123
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T18:44:35.065Z",
+    "fetchedAt": "2026-12-23T18:54:34.947Z",
     "error": null
   },
   "runs": [
