@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-24T10:45:52.340Z",
+  "generatedAt": "2026-12-24T10:55:52.072Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 313,
-    "todaySessions": 65,
+    "totalSessions": 314,
+    "todaySessions": 66,
     "activeSessions": 1,
-    "todayTokens": 3982485632,
-    "totalTokens": 16612026590,
+    "todayTokens": 4020060272,
+    "totalTokens": 16649601230,
     "recent": [
       {
-        "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
+        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:44:14.011Z",
-        "createdAt": "2026-12-24T06:40:36.725Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T10:39:50.749Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
+        "updatedAt": "2026-12-24T10:54:42.303Z",
+        "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
       {
@@ -32,9 +23,27 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T10:33:21.387Z",
+        "updatedAt": "2026-12-24T10:50:43.590Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 814272325
+        "tokens": 815934583
+      },
+      {
+        "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
+        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T10:50:32.226Z",
+        "createdAt": "2026-12-24T06:40:36.725Z",
+        "tokens": 35912382
+      },
+      {
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-24T10:49:56.111Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-24T10:30:17.552Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 348196779
-      },
-      {
-        "id": "sess_subagent_agent_0203ea1b-c7a0-4eb7-8602-02aa7c2303d7",
-        "title": "You are a local network/egress optimization agent in C:\\U...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T10:28:03.996Z",
-        "createdAt": "2026-12-24T10:11:36.980Z",
-        "tokens": 4498636
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T10:45:52.340Z",
+    "fetchedAt": "2026-12-24T10:55:52.072Z",
     "error": null
   },
   "runs": [
