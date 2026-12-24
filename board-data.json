@@ -1,57 +1,21 @@
 {
-  "generatedAt": "2026-12-24T12:35:50.425Z",
+  "generatedAt": "2026-12-24T12:45:53.505Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 320,
     "todaySessions": 72,
     "activeSessions": 6,
-    "todayTokens": 4220663979,
-    "totalTokens": 16850204937,
+    "todayTokens": 4250556938,
+    "totalTokens": 16880097896,
     "recent": [
-      {
-        "id": "sess_subagent_agent_4bb1e86f-aae9-4448-88f6-b472d91266fb",
-        "title": "You are a client/gateway architecture adaptation agent in...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T12:35:49.498Z",
-        "createdAt": "2026-12-24T12:27:08.849Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_32a724cb-2c39-4075-b7ea-0185047fb03e",
-        "title": "You are the Wave-2 component-cleaning worker in C:\\Users\\...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T12:35:48.982Z",
-        "createdAt": "2026-12-24T12:17:40.832Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_0225b91a-7128-4623-a86f-185a059d3e5d",
         "title": "You are the Wave-2 remediation lead in C:\\Users\\lucien\\.z...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T12:35:48.882Z",
+        "updatedAt": "2026-12-24T12:45:50.921Z",
         "createdAt": "2026-12-24T12:17:40.683Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_513613c2-e377-4ade-89ee-764f3f7462a9",
-        "title": "You are the Wave-2 final data integration worker in C:\\Us...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T12:34:49.450Z",
-        "createdAt": "2026-12-24T11:01:07.997Z",
-        "tokens": 55335596
-      },
-      {
-        "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
-        "title": "You are a desktop client adaptation agent in C:\\Users\\luc...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T12:34:45.746Z",
-        "createdAt": "2026-12-24T12:27:08.678Z",
         "tokens": 0
       },
       {
@@ -59,9 +23,45 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T12:34:25.022Z",
+        "updatedAt": "2026-12-24T12:45:45.000Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 842811036
+        "tokens": 844817874
+      },
+      {
+        "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
+        "title": "You are a desktop client adaptation agent in C:\\Users\\luc...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T12:45:44.058Z",
+        "createdAt": "2026-12-24T12:27:08.678Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
+        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T12:44:59.794Z",
+        "createdAt": "2026-12-24T10:50:39.743Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_32a724cb-2c39-4075-b7ea-0185047fb03e",
+        "title": "You are the Wave-2 component-cleaning worker in C:\\Users\\...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T12:44:58.883Z",
+        "createdAt": "2026-12-24T12:17:40.832Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T12:43:37.829Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
+        "tokens": 0
       }
     ]
   },
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T12:35:50.425Z",
+    "fetchedAt": "2026-12-24T12:45:53.505Z",
     "error": null
   },
   "runs": [
