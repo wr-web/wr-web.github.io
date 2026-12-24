@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-24T14:35:50.430Z",
+  "generatedAt": "2026-12-24T14:45:47.964Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 321,
     "todaySessions": 73,
-    "activeSessions": 0,
-    "todayTokens": 4791546563,
-    "totalTokens": 17421087521,
+    "activeSessions": 1,
+    "todayTokens": 4800390797,
+    "totalTokens": 17429931755,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T14:45:47.798Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 923249288
+      },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "idle",
-        "updatedAt": "2026-12-24T14:28:58.243Z",
+        "updatedAt": "2026-12-24T14:37:40.946Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T13:54:17.168Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 914405054
       },
       {
         "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T14:35:50.430Z",
+    "fetchedAt": "2026-12-24T14:45:47.964Z",
     "error": null
   },
   "runs": [
