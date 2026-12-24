@@ -1,29 +1,38 @@
 {
-  "generatedAt": "2026-12-24T22:25:48.317Z",
+  "generatedAt": "2026-12-24T22:35:52.634Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 338,
     "todaySessions": 11,
-    "activeSessions": 0,
-    "todayTokens": 732942907,
-    "totalTokens": 18735333799,
+    "activeSessions": 3,
+    "todayTokens": 754119711,
+    "totalTokens": 18756510603,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T22:31:19.741Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1161382298
+      },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T22:19:03.253Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T22:31:18.873Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 108046923
+        "tokens": 125125627
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T22:16:38.956Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T22:31:00.567Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-24T22:02:43.731Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2878597888
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T21:37:13.568Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1157284198
       },
       {
         "id": "sess_0434e54e-62f6-4391-8c46-c05a50ce3c7b",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🦪",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T22:25:48.317Z",
+    "fetchedAt": "2026-12-24T22:35:52.634Z",
     "error": null
   },
   "runs": [
