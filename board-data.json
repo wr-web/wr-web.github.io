@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-24T06:28:54.088Z",
+  "generatedAt": "2026-12-24T06:38:57.889Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 305,
     "todaySessions": 57,
-    "activeSessions": 15,
-    "todayTokens": 2619506166,
-    "totalTokens": 15249047124,
+    "activeSessions": 12,
+    "todayTokens": 2636604193,
+    "totalTokens": 15266145151,
     "recent": [
       {
-        "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "id": "sess_subagent_agent_da38a4db-78f0-474e-9fa5-71dc307a2fec",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:28:52.540Z",
-        "createdAt": "2026-12-24T03:46:34.237Z",
-        "tokens": 0
+        "updatedAt": "2026-12-24T06:38:56.656Z",
+        "createdAt": "2026-12-24T03:50:18.066Z",
+        "tokens": 25435088
       },
       {
-        "id": "sess_subagent_agent_976fb5c4-50de-4f55-b26c-b77315fbf218",
-        "title": "You are finishing a Wave-2 worker in C:\\Users\\lucien\\.zco...",
+        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:28:51.588Z",
-        "createdAt": "2026-12-24T05:30:06.265Z",
-        "tokens": 0
+        "updatedAt": "2026-12-24T06:38:41.660Z",
+        "createdAt": "2026-12-24T03:50:18.793Z",
+        "tokens": 29590512
       },
       {
         "id": "sess_subagent_agent_01fc16be-8f3e-4eb3-bfc1-c9d77bbb2fc5",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:28:47.244Z",
+        "updatedAt": "2026-12-24T06:38:33.554Z",
         "createdAt": "2026-12-24T03:46:20.414Z",
         "tokens": 11781415
       },
       {
-        "id": "sess_subagent_agent_da38a4db-78f0-474e-9fa5-71dc307a2fec",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "id": "sess_subagent_agent_e8cc0cea-ae2a-4d2c-ab31-b94d8ce40269",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:28:42.822Z",
-        "createdAt": "2026-12-24T03:50:18.066Z",
-        "tokens": 25435088
-      },
-      {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T06:28:40.435Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
+        "updatedAt": "2026-12-24T06:38:27.060Z",
+        "createdAt": "2026-12-24T03:46:34.407Z",
         "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:28:35.814Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 781460110
+        "updatedAt": "2026-12-24T06:38:25.358Z",
+        "createdAt": "2026-12-24T03:46:20.009Z",
+        "tokens": 27735382
+      },
+      {
+        "id": "sess_subagent_agent_46bbb716-4df4-476b-8595-40364c0f0f0b",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T06:38:22.176Z",
+        "createdAt": "2026-12-24T03:50:17.955Z",
+        "tokens": 18137107
       }
     ]
   },
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T06:28:54.088Z",
+    "fetchedAt": "2026-12-24T06:38:57.889Z",
     "error": null
   },
   "runs": [
