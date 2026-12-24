@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:45:49.911Z",
+  "generatedAt": "2026-12-24T11:55:54.241Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are an INDEPENDENT data sample auditor in C:\\Users\\lu...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:45:46.906Z",
+        "updatedAt": "2026-12-24T11:55:52.430Z",
         "createdAt": "2026-12-24T11:23:22.234Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:45:40.182Z",
+        "updatedAt": "2026-12-24T11:55:52.204Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
@@ -32,7 +32,7 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:44:15.330Z",
+        "updatedAt": "2026-12-24T11:54:22.912Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
       },
@@ -41,7 +41,7 @@
         "title": "You are the Wave-2 final data integration worker in C:\\Us...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:42:18.176Z",
+        "updatedAt": "2026-12-24T11:54:05.167Z",
         "createdAt": "2026-12-24T11:01:07.997Z",
         "tokens": 0
       },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T11:45:49.911Z",
+    "fetchedAt": "2026-12-24T11:55:54.241Z",
     "error": null
   },
   "runs": [
