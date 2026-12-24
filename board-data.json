@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-24T21:55:50.292Z",
+  "generatedAt": "2026-12-24T22:05:51.065Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 338,
     "todaySessions": 11,
     "activeSessions": 1,
-    "todayTokens": 670972297,
-    "totalTokens": 18673363189,
+    "todayTokens": 732942907,
+    "totalTokens": 18735333799,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-24T21:55:19.203Z",
+        "updatedAt": "2026-12-24T22:02:43.731Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2816627278
-      },
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T21:47:18.842Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 108046923
+        "tokens": 2878597888
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T21:47:16.863Z",
+        "updatedAt": "2026-12-24T21:57:22.755Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T21:57:22.716Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 108046923
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -123,17 +123,17 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
+    "total": 58,
     "projectCount": 36,
     "averageScore": 3.78,
     "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 18,
+        "total": 19,
         "scored": 18,
         "averageScore": 3.78,
-        "latestCreatedAt": "2026-12-24T19:23:44.000Z",
+        "latestCreatedAt": "2026-12-24T21:58:16.000Z",
         "counts": {
           "ready": 13,
           "waiting": 1,
@@ -142,7 +142,7 @@
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 2,
           "unknown": 0
         },
         "prs": [
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -469,6 +469,24 @@
             "proof": "",
             "createdAt": "2026-12-07T12:48:12Z",
             "updatedAt": "2026-12-21T15:15:17Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 232310,
+            "title": "fix(sessions): keep long transcripts readable after a revision rewind",
+            "url": "https://github.com/openclaw/openclaw/pull/232310",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-24T21:58:16Z",
+            "updatedAt": "2026-12-24T22:04:08Z"
           }
         ]
       },
@@ -1875,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T21:55:50.292Z",
+    "fetchedAt": "2026-12-24T22:05:51.065Z",
     "error": null
   },
   "runs": [
