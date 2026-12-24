@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-24T17:05:51.000Z",
+  "generatedAt": "2026-12-24T17:15:49.065Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 330,
     "todaySessions": 3,
-    "activeSessions": 4,
-    "todayTokens": 30973964,
-    "totalTokens": 17922482475,
+    "activeSessions": 5,
+    "todayTokens": 56851423,
+    "totalTokens": 17948359934,
     "recent": [
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
+        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T17:05:44.274Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1095182388
-      },
-      {
-        "id": "sess_subagent_agent_aa840698-4b18-445c-930c-12f5679b5762",
-        "title": "Maximize real macOS data output from the two unexpired pa...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T17:05:40.434Z",
-        "createdAt": "2026-12-24T16:50:21.290Z",
+        "updatedAt": "2026-12-24T17:15:48.807Z",
+        "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
       {
@@ -32,27 +23,36 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T17:05:18.175Z",
+        "updatedAt": "2026-12-24T17:15:47.906Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
+      },
+      {
+        "id": "sess_subagent_agent_aa840698-4b18-445c-930c-12f5679b5762",
+        "title": "Maximize real macOS data output from the two unexpired pa...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T17:15:31.945Z",
+        "createdAt": "2026-12-24T16:50:21.290Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T17:12:41.907Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1106826872
       },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T17:02:44.035Z",
+        "updatedAt": "2026-12-24T17:11:50.938Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
-        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T16:57:38.164Z",
-        "createdAt": "2026-12-24T10:50:39.743Z",
-        "tokens": 0
+        "tokens": 8910674
       },
       {
         "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T17:05:51.000Z",
+    "fetchedAt": "2026-12-24T17:15:49.065Z",
     "error": null
   },
   "runs": [
