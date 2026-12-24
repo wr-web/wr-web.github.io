@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-24T01:44:36.478Z",
+  "generatedAt": "2026-12-24T01:54:34.082Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 281,
     "todaySessions": 33,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 1871926031,
     "totalTokens": 14501466989,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T01:54:21.330Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 643581581
+      },
       {
         "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
         "title": "查看 antigravity 两个任务执行进度(2)",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-23T21:19:13.453Z",
         "createdAt": "2026-12-23T19:37:35.655Z",
         "tokens": 106002213
-      },
-      {
-        "id": "sess_subagent_agent_411bf614-de8b-4b34-81dc-af13c73c4476",
-        "title": "You are the local-web-fixtures worker for OpenSkydive sta...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-23T20:37:16.083Z",
-        "createdAt": "2026-12-23T19:37:35.905Z",
-        "tokens": 135727955
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T01:44:36.478Z",
+    "fetchedAt": "2026-12-24T01:54:34.082Z",
     "error": null
   },
   "runs": [
