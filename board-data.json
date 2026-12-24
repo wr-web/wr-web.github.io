@@ -1,56 +1,47 @@
 {
-  "generatedAt": "2026-12-24T09:25:51.762Z",
+  "generatedAt": "2026-12-24T09:35:49.917Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 311,
     "todaySessions": 63,
     "activeSessions": 6,
-    "todayTokens": 3409304875,
-    "totalTokens": 16038845833,
+    "todayTokens": 3574106136,
+    "totalTokens": 16203647094,
     "recent": [
       {
         "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:25:50.470Z",
+        "updatedAt": "2026-12-24T09:35:08.021Z",
         "createdAt": "2026-12-24T06:40:36.725Z",
         "tokens": 0
       },
       {
-        "id": "sess_a89144dd-1b5b-41e5-b31e-d99448446fc2",
-        "title": "帮我做一个球的模型，模型上有很多名字。注意3d打印的精度。名字：锣辑、彰盖、怪力、饮雨Massie、穹渊、启舒、琉...",
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:25:45.805Z",
-        "createdAt": "2026-12-24T09:10:59.533Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_a251055a-c42d-4468-8a66-d85295aa7116",
-        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T09:24:57.888Z",
-        "createdAt": "2026-12-24T07:05:40.719Z",
-        "tokens": 0
+        "updatedAt": "2026-12-24T09:34:50.749Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 802904846
       },
       {
         "id": "sess_subagent_agent_bb9617e5-e462-492e-a2ca-2494d20f912a",
         "title": "You are a Wave-2 InstaBox action-coverage worker in C:\\Us...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:24:21.343Z",
+        "updatedAt": "2026-12-24T09:34:46.902Z",
         "createdAt": "2026-12-24T07:21:53.884Z",
-        "tokens": 0
+        "tokens": 85623796
       },
       {
         "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:22:59.070Z",
+        "updatedAt": "2026-12-24T09:33:26.057Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 27735382
       },
@@ -59,9 +50,18 @@
         "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:22:44.894Z",
+        "updatedAt": "2026-12-24T09:32:50.542Z",
         "createdAt": "2026-12-24T07:05:40.904Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_a251055a-c42d-4468-8a66-d85295aa7116",
+        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T09:32:11.635Z",
+        "createdAt": "2026-12-24T07:05:40.719Z",
+        "tokens": 57572850
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T09:25:51.762Z",
+    "fetchedAt": "2026-12-24T09:35:49.917Z",
     "error": null
   },
   "runs": [
