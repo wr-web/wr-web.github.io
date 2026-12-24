@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:45:51.551Z",
+  "generatedAt": "2026-12-24T21:55:50.292Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-24T21:44:58.429Z",
+        "updatedAt": "2026-12-24T21:55:19.203Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2816627278
       },
@@ -23,9 +23,18 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T21:37:15.483Z",
+        "updatedAt": "2026-12-24T21:47:18.842Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 108046923
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T21:47:16.863Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-24T21:37:13.568Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1157284198
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T21:37:11.211Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
       },
       {
         "id": "sess_0434e54e-62f6-4391-8c46-c05a50ce3c7b",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1314,7 +1314,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T21:45:51.551Z",
+    "fetchedAt": "2026-12-24T21:55:50.292Z",
     "error": null
   },
   "runs": [
