@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-24T05:27:21.411Z",
+  "generatedAt": "2026-12-24T05:37:48.506Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 301,
-    "todaySessions": 53,
-    "activeSessions": 17,
-    "todayTokens": 2305257188,
-    "totalTokens": 14934798146,
+    "totalSessions": 303,
+    "todaySessions": 55,
+    "activeSessions": 16,
+    "todayTokens": 2352016796,
+    "totalTokens": 14981557754,
     "recent": [
       {
-        "id": "sess_subagent_agent_bdd132ce-5212-4210-b4e1-66552fd7295d",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:27:20.337Z",
-        "createdAt": "2026-12-24T03:50:18.173Z",
-        "tokens": 19369423
-      },
-      {
-        "id": "sess_subagent_agent_43921185-12ef-49af-b98b-a3ee9cc36c6d",
+        "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:27:16.827Z",
-        "createdAt": "2026-12-24T03:46:34.149Z",
+        "updatedAt": "2026-12-24T05:37:47.801Z",
+        "createdAt": "2026-12-24T03:46:20.009Z",
+        "tokens": 27735382
+      },
+      {
+        "id": "sess_subagent_agent_46bbb716-4df4-476b-8595-40364c0f0f0b",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:37:46.311Z",
+        "createdAt": "2026-12-24T03:50:17.955Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_976fb5c4-50de-4f55-b26c-b77315fbf218",
+        "title": "You are finishing a Wave-2 worker in C:\\Users\\lucien\\.zco...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:37:46.004Z",
+        "createdAt": "2026-12-24T05:30:06.265Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_4433886a-7897-4eb1-8a77-0afda4419060",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:37:44.605Z",
+        "createdAt": "2026-12-24T03:46:20.250Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_d945a821-492a-420c-8a68-05290ea484f6",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:37:43.079Z",
+        "createdAt": "2026-12-24T03:46:20.088Z",
+        "tokens": 27953495
       },
       {
         "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:27:16.170Z",
+        "updatedAt": "2026-12-24T05:37:39.276Z",
         "createdAt": "2026-12-24T03:46:34.237Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_c8a5e2b9-86a1-4b56-8927-6b7bd148a376",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:27:12.987Z",
-        "createdAt": "2026-12-24T03:46:34.686Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:27:10.725Z",
-        "createdAt": "2026-12-24T03:50:18.793Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:27:08.173Z",
-        "createdAt": "2026-12-24T03:46:20.009Z",
-        "tokens": 27735382
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 3.82,
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 11,
           "waiting": 2,
-          "needsProof": 2,
-          "conflict": 0,
+          "needsProof": 1,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -408,7 +408,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -442,9 +442,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T05:27:21.411Z",
+    "fetchedAt": "2026-12-24T05:37:48.506Z",
     "error": null
   },
   "runs": [
