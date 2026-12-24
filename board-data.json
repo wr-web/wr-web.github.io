@@ -1,48 +1,57 @@
 {
-  "generatedAt": "2026-12-24T04:35:07.722Z",
+  "generatedAt": "2026-12-24T04:45:13.956Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 301,
     "todaySessions": 53,
-    "activeSessions": 18,
-    "todayTokens": 2058734745,
-    "totalTokens": 14688275703,
+    "activeSessions": 19,
+    "todayTokens": 2105157065,
+    "totalTokens": 14734698023,
     "recent": [
-      {
-        "id": "sess_subagent_agent_00520c5d-8539-45a5-8055-e7b82004d017",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T04:35:06.912Z",
-        "createdAt": "2026-12-24T03:50:18.311Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T04:35:05.331Z",
+        "updatedAt": "2026-12-24T04:45:13.742Z",
         "createdAt": "2026-12-24T03:46:34.237Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_f7206ce9-cb84-4cdb-979e-05b9dc4514dc",
+        "id": "sess_subagent_agent_d94a0b8b-7520-41e3-9fc9-c5496a44ed62",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T04:35:04.547Z",
-        "createdAt": "2026-12-24T03:46:20.723Z",
+        "updatedAt": "2026-12-24T04:45:13.528Z",
+        "createdAt": "2026-12-24T03:46:20.168Z",
+        "tokens": 1881407
+      },
+      {
+        "id": "sess_subagent_agent_17d3a945-8860-42ae-9559-b45ac6b83709",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T04:45:11.580Z",
+        "createdAt": "2026-12-24T03:46:34.054Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "id": "sess_subagent_agent_4433886a-7897-4eb1-8a77-0afda4419060",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T04:35:03.105Z",
-        "createdAt": "2026-12-24T03:50:18.793Z",
+        "updatedAt": "2026-12-24T04:45:10.386Z",
+        "createdAt": "2026-12-24T03:46:20.250Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_01fc16be-8f3e-4eb3-bfc1-c9d77bbb2fc5",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T04:45:10.295Z",
+        "createdAt": "2026-12-24T03:46:20.414Z",
         "tokens": 0
       },
       {
@@ -50,17 +59,8 @@
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T04:35:01.862Z",
+        "updatedAt": "2026-12-24T04:45:05.891Z",
         "createdAt": "2026-12-24T03:46:34.149Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_bdd132ce-5212-4210-b4e1-66552fd7295d",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T04:35:01.358Z",
-        "createdAt": "2026-12-24T03:50:18.173Z",
         "tokens": 0
       }
     ]
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T04:35:07.722Z",
+    "fetchedAt": "2026-12-24T04:45:13.956Z",
     "error": null
   },
   "runs": [
