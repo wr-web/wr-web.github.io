@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-24T14:55:48.810Z",
+  "generatedAt": "2026-12-24T15:05:48.083Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 321,
-    "todaySessions": 73,
-    "activeSessions": 2,
-    "todayTokens": 4820474283,
-    "totalTokens": 17450015241,
+    "totalSessions": 327,
+    "todaySessions": 79,
+    "activeSessions": 8,
+    "todayTokens": 4836752324,
+    "totalTokens": 17466293282,
     "recent": [
       {
-        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
-        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
+        "id": "sess_subagent_agent_83095faf-8f7a-4fe5-abda-edfdf7bc8af5",
+        "title": "Task: Close the ink/drawing/vector/annotation and recover...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T14:55:06.533Z",
-        "createdAt": "2026-12-24T10:50:39.743Z",
+        "updatedAt": "2026-12-24T15:05:48.057Z",
+        "createdAt": "2026-12-24T15:03:36.025Z",
         "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_de5a3abe-f88e-4800-a253-989613e0bf00",
+        "title": "Task: Clean existing outcome pools and extend verified ro...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T14:51:01.001Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 943332774
+        "updatedAt": "2026-12-24T15:05:47.802Z",
+        "createdAt": "2026-12-24T15:03:35.910Z",
+        "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "id": "sess_subagent_agent_47582982-5dae-4b31-ba4c-c8b8107cdd97",
+        "title": "Task: Build paired native-audio CrossLink training data u...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T13:51:19.084Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 222999883
+        "status": "active",
+        "updatedAt": "2026-12-24T15:05:47.355Z",
+        "createdAt": "2026-12-24T15:03:36.197Z",
+        "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_fcb86575-64e9-4878-82bc-888bbed03218",
-        "title": "Task: Port the current uncommitted Holo4-35B-A3B gateway ...",
+        "id": "sess_subagent_agent_32e4f84f-6357-4c69-91c6-d4db20a613f8",
+        "title": "Task: Build an expanded clean SFT mix (~220,000 rows) for...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T13:45:39.431Z",
-        "createdAt": "2026-12-24T13:38:35.246Z",
-        "tokens": 10712766
+        "status": "active",
+        "updatedAt": "2026-12-24T15:05:40.728Z",
+        "createdAt": "2026-12-24T15:03:36.287Z",
+        "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
-        "title": "You are a desktop client adaptation agent in C:\\Users\\luc...",
+        "id": "sess_subagent_agent_52bfd286-0c6d-43cd-a9e9-b7f31cc5fafc",
+        "title": "Task: Expand the deterministic RL/verifier task pool unde...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T12:56:53.439Z",
-        "createdAt": "2026-12-24T12:27:08.678Z",
-        "tokens": 76983541
+        "status": "active",
+        "updatedAt": "2026-12-24T15:05:24.850Z",
+        "createdAt": "2026-12-24T15:03:36.586Z",
+        "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_0225b91a-7128-4623-a86f-185a059d3e5d",
-        "title": "You are the Wave-2 remediation lead in C:\\Users\\lucien\\.z...",
+        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
+        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T12:56:51.498Z",
-        "createdAt": "2026-12-24T12:17:40.683Z",
-        "tokens": 130074928
+        "status": "active",
+        "updatedAt": "2026-12-24T15:04:34.891Z",
+        "createdAt": "2026-12-24T15:03:36.113Z",
+        "tokens": 0
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T14:55:48.810Z",
+    "fetchedAt": "2026-12-24T15:05:48.083Z",
     "error": null
   },
   "runs": [
