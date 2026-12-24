@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T11:35:53.049Z",
+  "generatedAt": "2026-12-24T11:45:49.911Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 316,
     "todaySessions": 68,
-    "activeSessions": 3,
-    "todayTokens": 4029563117,
-    "totalTokens": 16659104075,
+    "activeSessions": 4,
+    "todayTokens": 4032963442,
+    "totalTokens": 16662504400,
     "recent": [
       {
         "id": "sess_subagent_agent_8f541958-155c-4cf0-8427-67aba17ef3ce",
         "title": "You are an INDEPENDENT data sample auditor in C:\\Users\\lu...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:35:50.510Z",
+        "updatedAt": "2026-12-24T11:45:46.906Z",
         "createdAt": "2026-12-24T11:23:22.234Z",
         "tokens": 0
       },
@@ -23,7 +23,7 @@
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:34:51.753Z",
+        "updatedAt": "2026-12-24T11:45:40.182Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
@@ -32,7 +32,7 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:34:00.451Z",
+        "updatedAt": "2026-12-24T11:44:15.330Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
       },
@@ -40,8 +40,8 @@
         "id": "sess_subagent_agent_513613c2-e377-4ade-89ee-764f3f7462a9",
         "title": "You are the Wave-2 final data integration worker in C:\\Us...",
         "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T11:29:54.914Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T11:42:18.176Z",
         "createdAt": "2026-12-24T11:01:07.997Z",
         "tokens": 0
       },
@@ -50,9 +50,9 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T11:23:25.110Z",
+        "updatedAt": "2026-12-24T11:39:51.399Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 821828242
+        "tokens": 825228567
       },
       {
         "id": "sess_a89144dd-1b5b-41e5-b31e-d99448446fc2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T11:35:53.049Z",
+    "fetchedAt": "2026-12-24T11:45:49.911Z",
     "error": null
   },
   "runs": [
