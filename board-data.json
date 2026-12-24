@@ -1,20 +1,38 @@
 {
-  "generatedAt": "2026-12-24T18:25:50.436Z",
+  "generatedAt": "2026-12-24T18:35:50.958Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 330,
     "todaySessions": 3,
-    "activeSessions": 3,
-    "todayTokens": 91275398,
-    "totalTokens": 17982783909,
+    "activeSessions": 6,
+    "todayTokens": 93315086,
+    "totalTokens": 17984823597,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-24T18:35:47.347Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2709028101
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T18:35:18.933Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1122636479
+      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T18:24:42.128Z",
+        "updatedAt": "2026-12-24T18:34:47.700Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -23,45 +41,27 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T18:23:20.248Z",
+        "updatedAt": "2026-12-24T18:33:23.297Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 29564730
+      },
+      {
+        "id": "sess_subagent_agent_aa840698-4b18-445c-930c-12f5679b5762",
+        "title": "Maximize real macOS data output from the two unexpired pa...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T18:31:51.770Z",
+        "createdAt": "2026-12-24T16:50:21.290Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T18:22:26.220Z",
+        "updatedAt": "2026-12-24T18:31:08.818Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_aa840698-4b18-445c-930c-12f5679b5762",
-        "title": "Maximize real macOS data output from the two unexpired pa...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T18:16:13.645Z",
-        "createdAt": "2026-12-24T16:50:21.290Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T18:12:48.833Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1120596791
-      },
-      {
-        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
-        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T16:34:43.162Z",
-        "createdAt": "2026-12-24T15:03:36.113Z",
-        "tokens": 75728551
       }
     ]
   },
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T18:25:50.436Z",
+    "fetchedAt": "2026-12-24T18:35:50.958Z",
     "error": null
   },
   "runs": [
