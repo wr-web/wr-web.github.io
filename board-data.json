@@ -1,47 +1,38 @@
 {
-  "generatedAt": "2026-12-24T16:35:48.066Z",
+  "generatedAt": "2026-12-24T16:45:51.408Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 329,
     "todaySessions": 2,
-    "activeSessions": 5,
-    "todayTokens": 4840282,
-    "totalTokens": 17896348793,
+    "activeSessions": 3,
+    "todayTokens": 21592053,
+    "totalTokens": 17913100564,
     "recent": [
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T16:35:11.968Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 0
-      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T16:34:53.892Z",
+        "updatedAt": "2026-12-24T16:45:43.721Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1069048706
+        "tokens": 1085800477
       },
       {
-        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
-        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T16:34:43.162Z",
-        "createdAt": "2026-12-24T15:03:36.113Z",
-        "tokens": 75728551
+        "updatedAt": "2026-12-24T16:43:11.884Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T16:32:46.539Z",
+        "updatedAt": "2026-12-24T16:42:53.149Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 0
       },
@@ -49,10 +40,19 @@
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T16:31:19.760Z",
+        "status": "idle",
+        "updatedAt": "2026-12-24T16:40:08.971Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
+        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T16:34:43.162Z",
+        "createdAt": "2026-12-24T15:03:36.113Z",
+        "tokens": 75728551
       },
       {
         "id": "sess_subagent_agent_83095faf-8f7a-4fe5-abda-edfdf7bc8af5",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T16:35:48.066Z",
+    "fetchedAt": "2026-12-24T16:45:51.408Z",
     "error": null
   },
   "runs": [
