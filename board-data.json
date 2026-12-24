@@ -1,48 +1,30 @@
 {
-  "generatedAt": "2026-12-24T10:15:52.986Z",
+  "generatedAt": "2026-12-24T10:25:52.999Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 313,
     "todaySessions": 65,
-    "activeSessions": 7,
-    "todayTokens": 3578934318,
-    "totalTokens": 16208475276,
+    "activeSessions": 6,
+    "todayTokens": 3582180581,
+    "totalTokens": 16211721539,
     "recent": [
-      {
-        "id": "sess_subagent_agent_0203ea1b-c7a0-4eb7-8602-02aa7c2303d7",
-        "title": "You are a local network/egress optimization agent in C:\\U...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T10:15:48.396Z",
-        "createdAt": "2026-12-24T10:11:36.980Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_4d374838-71a3-4695-bb12-d70545d7595f",
         "title": "You are a training-artifact/network workflow agent in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:15:46.063Z",
+        "updatedAt": "2026-12-24T10:25:52.978Z",
         "createdAt": "2026-12-24T10:11:55.682Z",
         "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_0203ea1b-c7a0-4eb7-8602-02aa7c2303d7",
+        "title": "You are a local network/egress optimization agent in C:\\U...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:15:29.107Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 807733028
-      },
-      {
-        "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
-        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T10:15:28.731Z",
-        "createdAt": "2026-12-24T07:05:40.904Z",
+        "updatedAt": "2026-12-24T10:25:50.017Z",
+        "createdAt": "2026-12-24T10:11:36.980Z",
         "tokens": 0
       },
       {
@@ -50,18 +32,36 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:14:59.334Z",
+        "updatedAt": "2026-12-24T10:25:16.090Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T10:23:22.548Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 810979291
       },
       {
         "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:14:48.375Z",
+        "updatedAt": "2026-12-24T10:22:05.946Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 27735382
+      },
+      {
+        "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
+        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T10:22:01.455Z",
+        "createdAt": "2026-12-24T07:05:40.904Z",
+        "tokens": 0
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T10:15:52.986Z",
+    "fetchedAt": "2026-12-24T10:25:52.999Z",
     "error": null
   },
   "runs": [
