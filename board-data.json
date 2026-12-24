@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-24T02:14:37.570Z",
+  "generatedAt": "2026-12-24T02:24:36.915Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 281,
     "todaySessions": 33,
-    "activeSessions": 2,
-    "todayTokens": 1873633184,
-    "totalTokens": 14503174142,
+    "activeSessions": 1,
+    "todayTokens": 1907065993,
+    "totalTokens": 14536606951,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T02:13:54.362Z",
+        "updatedAt": "2026-12-24T02:24:30.055Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 643581581
+        "tokens": 677014390
       },
       {
         "id": "sess_f10e7382-54b8-4da9-afec-d16ad31de8cd",
         "title": "查看 antigravity 两个任务执行进度(2)",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-24T02:12:03.113Z",
         "createdAt": "2026-12-23T17:55:01.595Z",
         "tokens": 129268383
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -708,7 +708,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -726,7 +726,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T02:14:37.570Z",
+    "fetchedAt": "2026-12-24T02:24:36.915Z",
     "error": null
   },
   "runs": [
