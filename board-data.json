@@ -1,31 +1,49 @@
 {
-  "generatedAt": "2026-12-24T10:55:52.072Z",
+  "generatedAt": "2026-12-24T11:05:52.912Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 314,
-    "todaySessions": 66,
-    "activeSessions": 1,
-    "todayTokens": 4020060272,
-    "totalTokens": 16649601230,
+    "totalSessions": 315,
+    "todaySessions": 67,
+    "activeSessions": 3,
+    "todayTokens": 4022569256,
+    "totalTokens": 16652110214,
     "recent": [
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T10:54:42.303Z",
+        "updatedAt": "2026-12-24T11:05:16.231Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_513613c2-e377-4ade-89ee-764f3f7462a9",
+        "title": "You are the Wave-2 final data integration worker in C:\\Us...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T11:05:13.521Z",
+        "createdAt": "2026-12-24T11:01:07.997Z",
         "tokens": 0
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T10:50:43.590Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T11:01:13.294Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 815934583
+        "tokens": 818443567
+      },
+      {
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-24T11:00:01.509Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
@@ -37,15 +55,6 @@
         "tokens": 35912382
       },
       {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T10:49:56.111Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 0
-      },
-      {
         "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
         "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
         "directory": "workspace",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-24T10:33:17.161Z",
         "createdAt": "2026-12-24T07:05:40.904Z",
         "tokens": 62231281
-      },
-      {
-        "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T10:30:17.552Z",
-        "createdAt": "2026-12-24T03:46:20.009Z",
-        "tokens": 348196779
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T10:55:52.072Z",
+    "fetchedAt": "2026-12-24T11:05:52.912Z",
     "error": null
   },
   "runs": [
