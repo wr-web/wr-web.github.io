@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-24T05:48:49.050Z",
+  "generatedAt": "2026-12-24T05:58:25.395Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 304,
     "todaySessions": 56,
-    "activeSessions": 18,
-    "todayTokens": 2380403244,
-    "totalTokens": 15009944202,
+    "activeSessions": 17,
+    "todayTokens": 2412117841,
+    "totalTokens": 15041658799,
     "recent": [
       {
-        "id": "sess_subagent_agent_1ef6a923-8fe4-404b-bf76-cd3d3d5d78f0",
-        "title": "You are finishing a Wave-2 worker in C:\\Users\\lucien\\.zco...",
+        "id": "sess_subagent_agent_4433886a-7897-4eb1-8a77-0afda4419060",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:48:46.284Z",
-        "createdAt": "2026-12-24T05:34:04.930Z",
+        "updatedAt": "2026-12-24T05:58:23.641Z",
+        "createdAt": "2026-12-24T03:46:20.250Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_976fb5c4-50de-4f55-b26c-b77315fbf218",
-        "title": "You are finishing a Wave-2 worker in C:\\Users\\lucien\\.zco...",
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:48:44.403Z",
-        "createdAt": "2026-12-24T05:30:06.265Z",
-        "tokens": 0
+        "updatedAt": "2026-12-24T05:57:48.684Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 772728769
+      },
+      {
+        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:57:46.007Z",
+        "createdAt": "2026-12-24T03:50:18.793Z",
+        "tokens": 29590512
+      },
+      {
+        "id": "sess_subagent_agent_da38a4db-78f0-474e-9fa5-71dc307a2fec",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T05:57:33.094Z",
+        "createdAt": "2026-12-24T03:50:18.066Z",
+        "tokens": 25435088
       },
       {
         "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:48:40.435Z",
+        "updatedAt": "2026-12-24T05:57:24.047Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 27735382
       },
       {
-        "id": "sess_subagent_agent_97e614c4-2bd8-43f4-9249-4e72dc34ac25",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:48:39.781Z",
-        "createdAt": "2026-12-24T05:45:36.036Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_bdd132ce-5212-4210-b4e1-66552fd7295d",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T05:48:38.397Z",
-        "createdAt": "2026-12-24T03:50:18.173Z",
-        "tokens": 19369423
-      },
-      {
-        "id": "sess_subagent_agent_01fc16be-8f3e-4eb3-bfc1-c9d77bbb2fc5",
+        "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T05:48:34.156Z",
-        "createdAt": "2026-12-24T03:46:20.414Z",
-        "tokens": 11781415
+        "updatedAt": "2026-12-24T05:57:23.396Z",
+        "createdAt": "2026-12-24T03:46:34.237Z",
+        "tokens": 0
       }
     ]
   },
@@ -482,7 +482,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -500,7 +500,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T05:48:49.050Z",
+    "fetchedAt": "2026-12-24T05:58:25.395Z",
     "error": null
   },
   "runs": [
