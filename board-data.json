@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-24T09:45:52.495Z",
+  "generatedAt": "2026-12-24T09:55:51.928Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 311,
     "todaySessions": 63,
-    "activeSessions": 4,
+    "activeSessions": 3,
     "todayTokens": 3574106136,
     "totalTokens": 16203647094,
     "recent": [
+      {
+        "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
+        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T09:55:01.274Z",
+        "createdAt": "2026-12-24T07:05:40.904Z",
+        "tokens": 0
+      },
       {
         "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:43:41.977Z",
+        "updatedAt": "2026-12-24T09:53:25.953Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 27735382
       },
@@ -23,25 +32,16 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:43:04.127Z",
+        "updatedAt": "2026-12-24T09:53:18.064Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_a8f5f5a2-d313-4ccd-a966-53b0acc9a8d4",
-        "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T09:42:53.447Z",
-        "createdAt": "2026-12-24T07:05:40.904Z",
         "tokens": 0
       },
       {
         "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T09:42:50.243Z",
+        "status": "idle",
+        "updatedAt": "2026-12-24T09:50:51.725Z",
         "createdAt": "2026-12-24T06:40:36.725Z",
         "tokens": 0
       },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T09:45:52.495Z",
+    "fetchedAt": "2026-12-24T09:55:51.928Z",
     "error": null
   },
   "runs": [
