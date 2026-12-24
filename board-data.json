@@ -1,29 +1,56 @@
 {
-  "generatedAt": "2026-12-24T06:48:51.640Z",
+  "generatedAt": "2026-12-24T06:58:51.544Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 307,
     "todaySessions": 59,
-    "activeSessions": 11,
+    "activeSessions": 9,
     "todayTokens": 2763102666,
     "totalTokens": 15392643624,
     "recent": [
+      {
+        "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T06:58:50.849Z",
+        "createdAt": "2026-12-24T03:46:34.237Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T06:58:49.683Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
+        "tokens": 0
+      },
       {
         "id": "sess_subagent_agent_d945a821-492a-420c-8a68-05290ea484f6",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:48:51.302Z",
+        "updatedAt": "2026-12-24T06:58:49.006Z",
         "createdAt": "2026-12-24T03:46:20.088Z",
         "tokens": 27953495
+      },
+      {
+        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
+        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T06:58:48.199Z",
+        "createdAt": "2026-12-24T03:50:18.793Z",
+        "tokens": 29590512
       },
       {
         "id": "sess_subagent_agent_97e614c4-2bd8-43f4-9249-4e72dc34ac25",
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:48:47.972Z",
+        "updatedAt": "2026-12-24T06:58:44.061Z",
         "createdAt": "2026-12-24T05:45:36.036Z",
         "tokens": 685167
       },
@@ -32,36 +59,9 @@
         "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T06:48:32.582Z",
+        "updatedAt": "2026-12-24T06:58:03.545Z",
         "createdAt": "2026-12-24T03:50:18.066Z",
         "tokens": 25435088
-      },
-      {
-        "id": "sess_subagent_agent_368a41f8-53b5-4354-ab5d-74dab60c66a7",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T06:48:31.745Z",
-        "createdAt": "2026-12-24T03:46:20.009Z",
-        "tokens": 27735382
-      },
-      {
-        "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
-        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T06:48:25.353Z",
-        "createdAt": "2026-12-24T03:46:34.237Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
-        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T06:48:05.461Z",
-        "createdAt": "2026-12-24T06:40:36.725Z",
-        "tokens": 0
       }
     ]
   },
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T06:48:51.640Z",
+    "fetchedAt": "2026-12-24T06:58:51.544Z",
     "error": null
   },
   "runs": [
