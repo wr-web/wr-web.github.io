@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-24T13:15:47.767Z",
+  "generatedAt": "2026-12-24T13:25:47.900Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 320,
     "todaySessions": 72,
-    "activeSessions": 3,
+    "activeSessions": 2,
     "todayTokens": 4495682599,
     "totalTokens": 17125223557,
     "recent": [
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T13:14:41.012Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 852253739
-      },
       {
         "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T13:14:32.776Z",
+        "updatedAt": "2026-12-24T13:25:46.313Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T13:24:24.409Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 852253739
       },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T13:11:31.588Z",
+        "status": "idle",
+        "updatedAt": "2026-12-24T13:20:14.110Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T13:15:47.767Z",
+    "fetchedAt": "2026-12-24T13:25:47.900Z",
     "error": null
   },
   "runs": [
