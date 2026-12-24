@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-24T19:25:57.736Z",
+  "generatedAt": "2026-12-24T19:35:50.309Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 337,
     "todaySessions": 10,
-    "activeSessions": 3,
-    "todayTokens": 330618648,
-    "totalTokens": 18333009540,
+    "activeSessions": 1,
+    "todayTokens": 438217825,
+    "totalTokens": 18440608717,
     "recent": [
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T19:25:57.388Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 29564730
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T19:25:33.024Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
-      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-24T19:23:48.835Z",
+        "updatedAt": "2026-12-24T19:33:27.574Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2709028101
+        "tokens": 2816627278
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T19:30:33.584Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T19:26:14.064Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 29564730
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -138,11 +138,11 @@
           "ready": 12,
           "waiting": 1,
           "needsProof": 3,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 2,
           "unknown": 0
         },
         "prs": [
@@ -460,15 +460,15 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-24T19:24:54Z"
+            "updatedAt": "2026-12-24T19:34:38Z"
           }
         ]
       },
@@ -1314,7 +1314,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T19:25:57.736Z",
+    "fetchedAt": "2026-12-24T19:35:50.309Z",
     "error": null
   },
   "runs": [
