@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-24T11:15:53.185Z",
+  "generatedAt": "2026-12-24T11:25:52.454Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 315,
-    "todaySessions": 67,
-    "activeSessions": 3,
-    "todayTokens": 4026178442,
-    "totalTokens": 16655719400,
+    "totalSessions": 316,
+    "todaySessions": 68,
+    "activeSessions": 4,
+    "todayTokens": 4029563117,
+    "totalTokens": 16659104075,
     "recent": [
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:15:51.199Z",
+        "updatedAt": "2026-12-24T11:25:07.298Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_513613c2-e377-4ade-89ee-764f3f7462a9",
-        "title": "You are the Wave-2 final data integration worker in C:\\Us...",
+        "id": "sess_subagent_agent_8f541958-155c-4cf0-8427-67aba17ef3ce",
+        "title": "You are an INDEPENDENT data sample auditor in C:\\Users\\lu...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:15:35.520Z",
-        "createdAt": "2026-12-24T11:01:07.997Z",
+        "updatedAt": "2026-12-24T11:24:01.651Z",
+        "createdAt": "2026-12-24T11:23:22.234Z",
         "tokens": 0
       },
       {
@@ -32,8 +32,26 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T11:13:40.508Z",
+        "updatedAt": "2026-12-24T11:23:54.435Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T11:23:25.110Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 821828242
+      },
+      {
+        "id": "sess_subagent_agent_513613c2-e377-4ade-89ee-764f3f7462a9",
+        "title": "You are the Wave-2 final data integration worker in C:\\Us...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-24T11:16:40.723Z",
+        "createdAt": "2026-12-24T11:01:07.997Z",
         "tokens": 0
       },
       {
@@ -44,24 +62,6 @@
         "updatedAt": "2026-12-24T11:10:31.179Z",
         "createdAt": "2026-12-24T09:10:59.533Z",
         "tokens": 23619161
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T11:01:13.294Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 818443567
-      },
-      {
-        "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
-        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T10:50:32.226Z",
-        "createdAt": "2026-12-24T06:40:36.725Z",
-        "tokens": 35912382
       }
     ]
   },
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T11:15:53.185Z",
+    "fetchedAt": "2026-12-24T11:25:52.454Z",
     "error": null
   },
   "runs": [
