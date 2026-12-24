@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:45:51.804Z",
+  "generatedAt": "2026-12-24T20:55:51.211Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T20:38:44.730Z",
+        "updatedAt": "2026-12-24T20:48:51.105Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -23,7 +23,7 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T20:38:41.760Z",
+        "updatedAt": "2026-12-24T20:48:45.861Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 85172679
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 12,
           "waiting": 1,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -406,9 +406,9 @@
             "score": 2,
             "rating": "silver shellfish",
             "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -426,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -726,7 +726,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -744,7 +744,7 @@
             "ratingEmoji": "",
             "status": "changes",
             "statusText": "需修改",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "CHANGES_REQUESTED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T20:45:51.804Z",
+    "fetchedAt": "2026-12-24T20:55:51.211Z",
     "error": null
   },
   "runs": [
