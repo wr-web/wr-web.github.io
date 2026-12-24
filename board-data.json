@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-24T03:54:39.182Z",
+  "generatedAt": "2026-12-24T04:04:44.420Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 301,
     "todaySessions": 53,
-    "activeSessions": 21,
-    "todayTokens": 1977860328,
-    "totalTokens": 14607401286,
+    "activeSessions": 18,
+    "todayTokens": 1999575529,
+    "totalTokens": 14629116487,
     "recent": [
       {
-        "id": "sess_subagent_agent_46bbb716-4df4-476b-8595-40364c0f0f0b",
-        "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T03:54:39.036Z",
-        "createdAt": "2026-12-24T03:50:17.955Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_8abc033c-bef8-4c6d-88af-2e7ee6a8592e",
-        "title": "You are working in the OpenSkydive repo at C:\\Users\\lucie...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T03:54:38.755Z",
-        "createdAt": "2026-12-24T03:41:58.670Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_f7206ce9-cb84-4cdb-979e-05b9dc4514dc",
+        "id": "sess_subagent_agent_43921185-12ef-49af-b98b-a3ee9cc36c6d",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T03:54:38.544Z",
-        "createdAt": "2026-12-24T03:46:20.723Z",
+        "updatedAt": "2026-12-24T04:04:44.178Z",
+        "createdAt": "2026-12-24T03:46:34.149Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_d94a0b8b-7520-41e3-9fc9-c5496a44ed62",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T04:04:43.235Z",
+        "createdAt": "2026-12-24T03:46:20.168Z",
+        "tokens": 1881407
       },
       {
         "id": "sess_subagent_agent_c89dce7a-ac3c-4806-8a63-1c6c7afc297a",
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T03:54:38.407Z",
+        "updatedAt": "2026-12-24T04:04:42.030Z",
         "createdAt": "2026-12-24T03:46:20.330Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_46fbeba4-8977-4d8a-ada6-af79ecb11a15",
+        "id": "sess_subagent_agent_da38a4db-78f0-474e-9fa5-71dc307a2fec",
         "title": "You are a Wave-2 InstaBox outcome worker in C:\\Users\\luci...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T03:54:38.340Z",
-        "createdAt": "2026-12-24T03:50:18.793Z",
+        "updatedAt": "2026-12-24T04:04:41.904Z",
+        "createdAt": "2026-12-24T03:50:18.066Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_91cda37f-65a5-4532-91ae-37ac02cb8c75",
-        "title": "You are working in the OpenSkydive repo at C:\\Users\\lucie...",
+        "id": "sess_subagent_agent_8e240769-da28-4db7-9ea2-3ea5513b47ae",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T03:54:37.200Z",
-        "createdAt": "2026-12-24T03:41:58.800Z",
+        "updatedAt": "2026-12-24T04:04:41.704Z",
+        "createdAt": "2026-12-24T03:46:34.237Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_01fc16be-8f3e-4eb3-bfc1-c9d77bbb2fc5",
+        "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T04:04:40.986Z",
+        "createdAt": "2026-12-24T03:46:20.414Z",
         "tokens": 0
       }
     ]
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T03:54:39.182Z",
+    "fetchedAt": "2026-12-24T04:04:44.420Z",
     "error": null
   },
   "runs": [
