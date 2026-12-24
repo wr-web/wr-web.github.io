@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:15:48.800Z",
+  "generatedAt": "2026-12-24T22:25:48.317Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,22 +10,22 @@
     "totalTokens": 18735333799,
     "recent": [
       {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T22:07:29.196Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
-      },
-      {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-24T22:07:26.720Z",
+        "updatedAt": "2026-12-24T22:19:03.253Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 108046923
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T22:16:38.956Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T22:15:48.800Z",
+    "fetchedAt": "2026-12-24T22:25:48.317Z",
     "error": null
   },
   "runs": [
