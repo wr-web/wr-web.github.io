@@ -1,38 +1,29 @@
 {
-  "generatedAt": "2026-12-24T13:45:50.552Z",
+  "generatedAt": "2026-12-24T13:55:52.086Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 321,
     "todaySessions": 73,
-    "activeSessions": 4,
-    "todayTokens": 4537130153,
-    "totalTokens": 17166671111,
+    "activeSessions": 3,
+    "todayTokens": 4791546563,
+    "totalTokens": 17421087521,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T13:45:48.115Z",
+        "updatedAt": "2026-12-24T13:54:17.168Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 882988527
-      },
-      {
-        "id": "sess_subagent_agent_fcb86575-64e9-4878-82bc-888bbed03218",
-        "title": "Task: Port the current uncommitted Holo4-35B-A3B gateway ...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T13:45:39.431Z",
-        "createdAt": "2026-12-24T13:38:35.246Z",
-        "tokens": 10712766
+        "tokens": 914405054
       },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T13:45:16.552Z",
+        "updatedAt": "2026-12-24T13:53:59.360Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
       },
@@ -41,9 +32,18 @@
         "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T13:44:57.366Z",
+        "updatedAt": "2026-12-24T13:51:19.084Z",
         "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 0
+        "tokens": 222999883
+      },
+      {
+        "id": "sess_subagent_agent_fcb86575-64e9-4878-82bc-888bbed03218",
+        "title": "Task: Port the current uncommitted Holo4-35B-A3B gateway ...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T13:45:39.431Z",
+        "createdAt": "2026-12-24T13:38:35.246Z",
+        "tokens": 10712766
       },
       {
         "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1410,7 +1410,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T13:45:50.552Z",
+    "fetchedAt": "2026-12-24T13:55:52.086Z",
     "error": null
   },
   "runs": [
