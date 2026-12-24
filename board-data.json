@@ -1,47 +1,29 @@
 {
-  "generatedAt": "2026-12-24T19:05:49.371Z",
+  "generatedAt": "2026-12-24T19:16:00.908Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 337,
     "todaySessions": 10,
-    "activeSessions": 12,
-    "todayTokens": 212172438,
-    "totalTokens": 18103680949,
+    "activeSessions": 7,
+    "todayTokens": 256867772,
+    "totalTokens": 18259258664,
     "recent": [
-      {
-        "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
-        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T19:05:49.106Z",
-        "createdAt": "2026-12-24T10:50:39.743Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T19:05:48.158Z",
+        "updatedAt": "2026-12-24T19:15:59.441Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
-      },
-      {
-        "id": "sess_subagent_agent_22af4a05-ade7-443d-8d0a-111a26fb0ae5",
-        "title": "Medium risk: current S2a data (D0 168,242 rows) has struc...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T19:05:41.899Z",
-        "createdAt": "2026-12-24T18:41:17.798Z",
-        "tokens": 0
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-24T19:05:39.069Z",
+        "updatedAt": "2026-12-24T19:15:59.164Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2709028101
       },
@@ -50,8 +32,17 @@
         "title": "Follow-up on eval/holdout/RL risk audit: implement non-de...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T19:05:32.347Z",
+        "updatedAt": "2026-12-24T19:15:56.682Z",
         "createdAt": "2026-12-24T19:04:55.268Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_22af4a05-ade7-443d-8d0a-111a26fb0ae5",
+        "title": "Medium risk: current S2a data (D0 168,242 rows) has struc...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T19:15:17.211Z",
+        "createdAt": "2026-12-24T18:41:17.798Z",
         "tokens": 0
       },
       {
@@ -59,9 +50,18 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T19:05:01.608Z",
+        "updatedAt": "2026-12-24T19:13:36.756Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1136995176
+        "tokens": 1139985139
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T19:13:35.159Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 29564730
       }
     ]
   },
@@ -136,8 +136,8 @@
         "latestCreatedAt": "2026-12-19T01:08:48.000Z",
         "counts": {
           "ready": 10,
-          "waiting": 1,
-          "needsProof": 1,
+          "waiting": 0,
+          "needsProof": 2,
           "conflict": 4,
           "draft": 0,
           "changes": 0,
@@ -246,7 +246,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -264,7 +264,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -300,7 +300,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -406,15 +406,15 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "waiting",
-            "statusText": "⏳ waiting on author",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
             "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
-            "proof": "sufficient",
+            "proof": "",
             "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-24T19:05:13Z"
+            "updatedAt": "2026-12-24T19:14:55Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T19:05:49.371Z",
+    "fetchedAt": "2026-12-24T19:16:00.908Z",
     "error": null
   },
   "runs": [
