@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-24T19:35:50.309Z",
+  "generatedAt": "2026-12-24T19:45:51.133Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 337,
     "todaySessions": 10,
-    "activeSessions": 1,
-    "todayTokens": 438217825,
-    "totalTokens": 18440608717,
+    "activeSessions": 3,
+    "todayTokens": 485205091,
+    "totalTokens": 18487595983,
     "recent": [
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-24T19:33:27.574Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2816627278
-      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T19:30:33.584Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T19:45:49.173Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -31,19 +22,28 @@
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T19:26:14.064Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T19:42:40.434Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 29564730
+        "tokens": 72697688
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T19:19:41.599Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T19:42:34.388Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1142254556
+        "tokens": 1146108864
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-24T19:33:27.574Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2816627278
       },
       {
         "id": "sess_subagent_agent_bc5a8b5f-e66f-44c4-8748-7e7a9d7a2dbc",
@@ -125,24 +125,24 @@
   "pullRequests": {
     "total": 57,
     "projectCount": 36,
-    "averageScore": 3.82,
-    "scored": 17,
+    "averageScore": 3.72,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 18,
-        "scored": 17,
-        "averageScore": 3.82,
+        "scored": 18,
+        "averageScore": 3.72,
         "latestCreatedAt": "2026-12-24T19:23:44.000Z",
         "counts": {
           "ready": 12,
           "waiting": 1,
           "needsProof": 3,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 2,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -400,6 +400,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 232227,
+            "title": "fix(update): read status release metadata through npm so mirrors apply",
+            "url": "https://github.com/openclaw/openclaw/pull/232227",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-24T19:23:44Z",
+            "updatedAt": "2026-12-24T19:41:24Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 201414,
             "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
             "url": "https://github.com/openclaw/openclaw/pull/201414",
@@ -451,24 +469,6 @@
             "proof": "",
             "createdAt": "2026-12-07T12:48:12Z",
             "updatedAt": "2026-12-21T15:15:17Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 232227,
-            "title": "fix(update): read status release metadata through npm so mirrors apply",
-            "url": "https://github.com/openclaw/openclaw/pull/232227",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-24T19:34:38Z"
           }
         ]
       },
@@ -1314,7 +1314,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T19:35:50.309Z",
+    "fetchedAt": "2026-12-24T19:45:51.133Z",
     "error": null
   },
   "runs": [
