@@ -1,39 +1,48 @@
 {
-  "generatedAt": "2026-12-24T13:35:48.100Z",
+  "generatedAt": "2026-12-24T13:45:50.552Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 320,
-    "todaySessions": 72,
-    "activeSessions": 2,
-    "todayTokens": 4520402738,
-    "totalTokens": 17149943696,
+    "totalSessions": 321,
+    "todaySessions": 73,
+    "activeSessions": 4,
+    "todayTokens": 4537130153,
+    "totalTokens": 17166671111,
     "recent": [
-      {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T13:33:59.852Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 0
-      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T13:32:22.254Z",
+        "updatedAt": "2026-12-24T13:45:48.115Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 876973878
+        "tokens": 882988527
+      },
+      {
+        "id": "sess_subagent_agent_fcb86575-64e9-4878-82bc-888bbed03218",
+        "title": "Task: Port the current uncommitted Holo4-35B-A3B gateway ...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T13:45:39.431Z",
+        "createdAt": "2026-12-24T13:38:35.246Z",
+        "tokens": 10712766
       },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T13:28:37.072Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T13:45:16.552Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T13:44:57.366Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
       },
       {
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-24T12:56:51.498Z",
         "createdAt": "2026-12-24T12:17:40.683Z",
         "tokens": 130074928
-      },
-      {
-        "id": "sess_subagent_agent_32a724cb-2c39-4075-b7ea-0185047fb03e",
-        "title": "You are the Wave-2 component-cleaning worker in C:\\Users\\...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T12:50:22.596Z",
-        "createdAt": "2026-12-24T12:17:40.832Z",
-        "tokens": 30631327
       }
     ]
   },
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T13:35:48.100Z",
+    "fetchedAt": "2026-12-24T13:45:50.552Z",
     "error": null
   },
   "runs": [
