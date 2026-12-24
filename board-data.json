@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-24T21:25:50.245Z",
+  "generatedAt": "2026-12-24T21:35:50.984Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 338,
     "todaySessions": 11,
-    "activeSessions": 2,
-    "todayTokens": 522957688,
-    "totalTokens": 18525348580,
+    "activeSessions": 5,
+    "todayTokens": 669351066,
+    "totalTokens": 18671741958,
     "recent": [
       {
-        "id": "sess_0434e54e-62f6-4391-8c46-c05a50ce3c7b",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-24T21:25:34.610Z",
-        "createdAt": "2026-12-24T21:00:09.005Z",
-        "tokens": 0
+        "updatedAt": "2026-12-24T21:35:49.250Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2816627278
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-24T21:35:00.680Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
       },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T21:25:10.818Z",
+        "updatedAt": "2026-12-24T21:34:57.668Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 102512044
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T21:19:29.557Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
+        "tokens": 108046923
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T21:14:53.214Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T21:34:38.607Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1154047105
+        "tokens": 1155662967
       },
       {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
+        "id": "sess_0434e54e-62f6-4391-8c46-c05a50ce3c7b",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-24T19:33:27.574Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2816627278
+        "status": "active",
+        "updatedAt": "2026-12-24T21:33:46.460Z",
+        "createdAt": "2026-12-24T21:00:09.005Z",
+        "tokens": 139242637
       },
       {
         "id": "sess_subagent_agent_bc5a8b5f-e66f-44c4-8748-7e7a9d7a2dbc",
@@ -408,13 +408,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-24T19:41:24Z"
+            "updatedAt": "2026-12-24T21:33:12Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -426,13 +426,13 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-18T19:40:34Z",
-            "updatedAt": "2026-12-24T19:14:55Z"
+            "updatedAt": "2026-12-24T21:32:03Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1428,7 +1428,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T21:25:50.245Z",
+    "fetchedAt": "2026-12-24T21:35:50.984Z",
     "error": null
   },
   "runs": [
