@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T09:15:55.358Z",
+  "generatedAt": "2026-12-24T09:25:51.762Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 311,
     "todaySessions": 63,
-    "activeSessions": 7,
-    "todayTokens": 3224060092,
-    "totalTokens": 15853601050,
+    "activeSessions": 6,
+    "todayTokens": 3409304875,
+    "totalTokens": 16038845833,
     "recent": [
       {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
+        "id": "sess_subagent_agent_f7fab7b9-5bb3-4174-98a1-7a9f3f0c802a",
+        "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:15:53.745Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
+        "updatedAt": "2026-12-24T09:25:50.470Z",
+        "createdAt": "2026-12-24T06:40:36.725Z",
         "tokens": 0
       },
       {
@@ -23,7 +23,7 @@
         "title": "帮我做一个球的模型，模型上有很多名字。注意3d打印的精度。名字：锣辑、彰盖、怪力、饮雨Massie、穹渊、启舒、琉...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:15:42.722Z",
+        "updatedAt": "2026-12-24T09:25:45.805Z",
         "createdAt": "2026-12-24T09:10:59.533Z",
         "tokens": 0
       },
@@ -32,7 +32,7 @@
         "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:15:17.503Z",
+        "updatedAt": "2026-12-24T09:24:57.888Z",
         "createdAt": "2026-12-24T07:05:40.719Z",
         "tokens": 0
       },
@@ -41,7 +41,7 @@
         "title": "You are a Wave-2 InstaBox action-coverage worker in C:\\Us...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:15:04.387Z",
+        "updatedAt": "2026-12-24T09:24:21.343Z",
         "createdAt": "2026-12-24T07:21:53.884Z",
         "tokens": 0
       },
@@ -50,7 +50,7 @@
         "title": "You are a Wave-2 data worker in C:\\Users\\lucien\\.zcode\\wo...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:13:57.791Z",
+        "updatedAt": "2026-12-24T09:22:59.070Z",
         "createdAt": "2026-12-24T03:46:20.009Z",
         "tokens": 27735382
       },
@@ -59,7 +59,7 @@
         "title": "You are a Wave-2 audio worker in C:\\Users\\lucien\\.zcode\\w...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T09:12:40.845Z",
+        "updatedAt": "2026-12-24T09:22:44.894Z",
         "createdAt": "2026-12-24T07:05:40.904Z",
         "tokens": 0
       }
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T09:15:55.358Z",
+    "fetchedAt": "2026-12-24T09:25:51.762Z",
     "error": null
   },
   "runs": [
