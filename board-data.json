@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-24T15:55:48.059Z",
+  "generatedAt": "2026-12-24T16:05:50.877Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 327,
-    "todaySessions": 79,
+    "todaySessions": 0,
     "activeSessions": 4,
-    "todayTokens": 4907721897,
+    "todayTokens": 0,
     "totalTokens": 17537262855,
     "recent": [
-      {
-        "id": "sess_subagent_agent_83095faf-8f7a-4fe5-abda-edfdf7bc8af5",
-        "title": "Task: Close the ink/drawing/vector/annotation and recover...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T15:55:47.823Z",
-        "createdAt": "2026-12-24T15:03:36.025Z",
-        "tokens": 0
-      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T15:55:45.725Z",
+        "updatedAt": "2026-12-24T16:05:50.433Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 959610815
       },
@@ -32,26 +23,35 @@
         "title": "Task: Clean existing outcome pools and extend verified ro...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T15:54:02.522Z",
+        "updatedAt": "2026-12-24T16:05:49.931Z",
         "createdAt": "2026-12-24T15:03:35.910Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
-        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
+        "id": "sess_subagent_agent_83095faf-8f7a-4fe5-abda-edfdf7bc8af5",
+        "title": "Task: Close the ink/drawing/vector/annotation and recover...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T15:52:42.217Z",
-        "createdAt": "2026-12-24T15:03:36.113Z",
+        "updatedAt": "2026-12-24T16:05:34.469Z",
+        "createdAt": "2026-12-24T15:03:36.025Z",
         "tokens": 0
       },
       {
         "id": "sess_subagent_agent_6ec67be0-c6df-454c-bd63-2de1a752b3dd",
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T15:47:32.187Z",
+        "status": "active",
+        "updatedAt": "2026-12-24T16:05:09.885Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_299b4736-2845-4ad4-a258-50d757062fa5",
+        "title": "Task: Close the Qwen4 grounding/history data gap with rea...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-24T16:00:15.096Z",
+        "createdAt": "2026-12-24T15:03:36.113Z",
         "tokens": 0
       },
       {
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T15:55:48.059Z",
+    "fetchedAt": "2026-12-24T16:05:50.877Z",
     "error": null
   },
   "runs": [
