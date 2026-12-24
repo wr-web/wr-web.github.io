@@ -1,39 +1,30 @@
 {
-  "generatedAt": "2026-12-24T12:55:50.577Z",
+  "generatedAt": "2026-12-24T13:05:48.644Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 320,
     "todaySessions": 72,
-    "activeSessions": 4,
-    "todayTokens": 4288624130,
-    "totalTokens": 16918165088,
+    "activeSessions": 3,
+    "todayTokens": 4495682599,
+    "totalTokens": 17125223557,
     "recent": [
-      {
-        "id": "sess_subagent_agent_0225b91a-7128-4623-a86f-185a059d3e5d",
-        "title": "You are the Wave-2 remediation lead in C:\\Users\\lucien\\.z...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-24T12:55:48.778Z",
-        "createdAt": "2026-12-24T12:17:40.683Z",
-        "tokens": 0
-      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T12:55:45.571Z",
+        "updatedAt": "2026-12-24T13:05:20.517Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 852253739
       },
       {
-        "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
-        "title": "You are a desktop client adaptation agent in C:\\Users\\luc...",
+        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
+        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T12:55:32.587Z",
-        "createdAt": "2026-12-24T12:27:08.678Z",
+        "updatedAt": "2026-12-24T13:04:20.562Z",
+        "createdAt": "2026-12-24T06:10:30.346Z",
         "tokens": 0
       },
       {
@@ -41,9 +32,27 @@
         "title": "You are continuing Wave-2 macOS InstaBox outcome collecti...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-24T12:54:08.593Z",
+        "updatedAt": "2026-12-24T13:02:49.313Z",
         "createdAt": "2026-12-24T10:50:39.743Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_7c73a583-ddb1-41dc-87c0-0eba19ce6418",
+        "title": "You are a desktop client adaptation agent in C:\\Users\\luc...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T12:56:53.439Z",
+        "createdAt": "2026-12-24T12:27:08.678Z",
+        "tokens": 76983541
+      },
+      {
+        "id": "sess_subagent_agent_0225b91a-7128-4623-a86f-185a059d3e5d",
+        "title": "You are the Wave-2 remediation lead in C:\\Users\\lucien\\.z...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-24T12:56:51.498Z",
+        "createdAt": "2026-12-24T12:17:40.683Z",
+        "tokens": 130074928
       },
       {
         "id": "sess_subagent_agent_32a724cb-2c39-4075-b7ea-0185047fb03e",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-24T12:50:22.596Z",
         "createdAt": "2026-12-24T12:17:40.832Z",
         "tokens": 30631327
-      },
-      {
-        "id": "sess_subagent_agent_b93f9ac0-d2de-451b-9b60-1de59b8daa31",
-        "title": "You are finishing a Wave-2 InstaBox outcome worker in C:\\...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-24T12:48:45.049Z",
-        "createdAt": "2026-12-24T06:10:30.346Z",
-        "tokens": 0
       }
     ]
   },
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1296,7 +1296,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T12:55:50.577Z",
+    "fetchedAt": "2026-12-24T13:05:48.644Z",
     "error": null
   },
   "runs": [
