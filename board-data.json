@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-25T16:16:04.276Z",
+  "generatedAt": "2026-12-25T16:25:58.039Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 360,
-    "todaySessions": 0,
-    "activeSessions": 2,
-    "todayTokens": 6418198,
-    "totalTokens": 20000663601,
+    "totalSessions": 362,
+    "todaySessions": 2,
+    "activeSessions": 6,
+    "todayTokens": 17576366,
+    "totalTokens": 20011821769,
     "recent": [
-      {
-        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T16:16:03.834Z",
-        "createdAt": "2026-12-25T15:00:00.355Z",
-        "tokens": 0
-      },
       {
         "id": "sess_24236f8f-151f-468b-89e9-d775358c2b2a",
         "title": "帮我看看我的 C 盘为什么这么大，什么占了很多空间",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T16:15:50.301Z",
+        "updatedAt": "2026-12-25T16:25:51.166Z",
         "createdAt": "2026-12-25T15:45:03.821Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "id": "sess_subagent_agent_0ffa795f-8843-4d95-8bdb-b5a7511555cb",
+        "title": "HIGH PRIORITY data task. User identified a real training/...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T16:08:04.837Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 278012434
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T16:06:22.576Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 232979560
+        "status": "active",
+        "updatedAt": "2026-12-25T16:25:36.518Z",
+        "createdAt": "2026-12-25T16:20:25.866Z",
+        "tokens": 0
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T16:05:13.695Z",
+        "status": "active",
+        "updatedAt": "2026-12-25T16:25:00.398Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1361381120
+        "tokens": 1370489490
       },
       {
-        "id": "sess_4c30b6e4-1a6a-468b-8469-318192a297cf",
-        "title": "评估 OpenSkydive 建议与现有训练是否冲突",
+        "id": "sess_subagent_agent_5b5d5f1c-954a-41d8-a32d-ea1f659484ba",
+        "title": "Repo code task (working tree only; no commit/push unless ...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T16:01:10.482Z",
-        "createdAt": "2026-12-25T15:54:10.565Z",
-        "tokens": 2960293
+        "status": "active",
+        "updatedAt": "2026-12-25T16:24:53.461Z",
+        "createdAt": "2026-12-25T16:20:25.677Z",
+        "tokens": 1741238
+      },
+      {
+        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T16:23:36.228Z",
+        "createdAt": "2026-12-25T15:00:00.355Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T16:21:51.510Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 232979560
       }
     ]
   },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T16:16:04.276Z",
+    "fetchedAt": "2026-12-25T16:25:58.039Z",
     "error": null
   },
   "runs": [
