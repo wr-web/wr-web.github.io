@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-25T17:05:58.198Z",
+  "generatedAt": "2026-12-25T17:16:01.855Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 364,
     "todaySessions": 4,
-    "activeSessions": 5,
-    "todayTokens": 52165162,
-    "totalTokens": 20051872699,
+    "activeSessions": 2,
+    "todayTokens": 57507993,
+    "totalTokens": 20057215530,
     "recent": [
       {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
+        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T17:05:56.911Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 232979560
-      },
-      {
-        "id": "sess_subagent_agent_98ee1534-6e63-4ad1-bcf0-1733fc96b29e",
-        "title": "Independent read-only audit of newly materialized D1-v4 p...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T17:05:48.297Z",
-        "createdAt": "2026-12-25T17:01:59.528Z",
+        "updatedAt": "2026-12-25T17:15:50.240Z",
+        "createdAt": "2026-12-25T15:00:00.355Z",
         "tokens": 0
       },
       {
@@ -32,27 +23,36 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T17:05:24.188Z",
+        "updatedAt": "2026-12-25T17:15:30.734Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 278012434
-      },
-      {
-        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T17:04:53.137Z",
-        "createdAt": "2026-12-25T15:00:00.355Z",
-        "tokens": 0
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T17:02:02.711Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T17:09:36.723Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1381754687
+        "tokens": 1387097518
+      },
+      {
+        "id": "sess_subagent_agent_98ee1534-6e63-4ad1-bcf0-1733fc96b29e",
+        "title": "Independent read-only audit of newly materialized D1-v4 p...",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-25T17:08:18.215Z",
+        "createdAt": "2026-12-25T17:01:59.528Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T17:07:33.997Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 232979560
       },
       {
         "id": "sess_subagent_agent_5eab82b2-8126-4b94-a45d-30dd9262d121",
@@ -135,10 +135,10 @@
         "averageScore": 3.95,
         "latestCreatedAt": "2026-12-25T03:46:20.000Z",
         "counts": {
-          "ready": 15,
+          "ready": 14,
           "waiting": 1,
           "needsProof": 3,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -154,9 +154,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T17:05:58.198Z",
+    "fetchedAt": "2026-12-25T17:16:01.855Z",
     "error": null
   },
   "runs": [
