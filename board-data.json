@@ -1,39 +1,30 @@
 {
-  "generatedAt": "2026-12-25T18:26:00.180Z",
+  "generatedAt": "2026-12-25T18:36:26.496Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 369,
     "todaySessions": 9,
     "activeSessions": 6,
-    "todayTokens": 85540039,
-    "totalTokens": 20393247587,
+    "todayTokens": 86788335,
+    "totalTokens": 20394495883,
     "recent": [
-      {
-        "id": "sess_subagent_agent_17b101af-5a5d-4f60-935a-caec04bba93f",
-        "title": "Implement longer generation token budgets for long/low-le...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T18:26:00.137Z",
-        "createdAt": "2026-12-25T18:23:24.060Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T18:25:58.314Z",
-        "createdAt": "2026-12-25T18:24:55.966Z",
-        "tokens": 0
-      },
       {
         "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:25:54.054Z",
+        "updatedAt": "2026-12-25T18:36:26.527Z",
         "createdAt": "2026-12-25T18:24:55.851Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_17b101af-5a5d-4f60-935a-caec04bba93f",
+        "title": "Implement longer generation token budgets for long/low-le...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T18:36:20.743Z",
+        "createdAt": "2026-12-25T18:23:24.060Z",
         "tokens": 0
       },
       {
@@ -41,7 +32,7 @@
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:25:28.259Z",
+        "updatedAt": "2026-12-25T18:36:16.863Z",
         "createdAt": "2026-12-25T18:24:56.338Z",
         "tokens": 0
       },
@@ -50,18 +41,27 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:25:02.316Z",
+        "updatedAt": "2026-12-25T18:36:14.125Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1397675622
+        "tokens": 1398686407
       },
       {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:24:42.059Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 232979560
+        "updatedAt": "2026-12-25T18:36:00.000Z",
+        "createdAt": "2026-12-25T18:24:55.966Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_22ac9bf8-0976-48aa-94c3-ea70b046e7b8",
+        "title": "查看 antigravity 两个任务执行进度(2)",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T18:33:15.661Z",
+        "createdAt": "2026-12-25T18:05:24.288Z",
+        "tokens": 4260792
       }
     ]
   },
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T18:26:00.180Z",
+    "fetchedAt": "2026-12-25T18:36:26.496Z",
     "error": null
   },
   "runs": [
