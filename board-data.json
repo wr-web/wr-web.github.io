@@ -1,40 +1,49 @@
 {
-  "generatedAt": "2026-12-25T12:36:00.492Z",
+  "generatedAt": "2026-12-25T12:45:59.703Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 356,
-    "todaySessions": 29,
-    "activeSessions": 2,
-    "todayTokens": 1939579199,
-    "totalTokens": 19941970091,
+    "totalSessions": 357,
+    "todaySessions": 30,
+    "activeSessions": 1,
+    "todayTokens": 1956178708,
+    "totalTokens": 19958569600,
     "recent": [
+      {
+        "id": "sess_subagent_agent_d8b798a3-5c56-4a57-8f73-1cd2ad82ab63",
+        "title": "TIME-CRITICAL fork/resume execution. You own InstaBox ops...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T12:44:48.464Z",
+        "createdAt": "2026-12-25T12:39:01.536Z",
+        "tokens": 0
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T12:35:51.906Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T12:40:44.291Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2958292825
-      },
-      {
-        "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
-        "title": "GPU experiment runner task. You own the training box `ope...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T12:34:31.809Z",
-        "createdAt": "2026-12-25T10:18:57.298Z",
-        "tokens": 26324424
+        "tokens": 2967041958
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T12:24:34.309Z",
+        "updatedAt": "2026-12-25T12:39:06.649Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1342642343
+        "tokens": 1344906861
+      },
+      {
+        "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
+        "title": "GPU experiment runner task. You own the training box `ope...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T12:38:38.520Z",
+        "createdAt": "2026-12-25T10:18:57.298Z",
+        "tokens": 31910282
       },
       {
         "id": "sess_41c76014-4825-43c8-8a2c-9b3bfa5589fe",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-25T10:29:42.388Z",
         "createdAt": "2026-12-25T09:52:53.184Z",
         "tokens": 14674822
-      },
-      {
-        "id": "sess_subagent_agent_9ee2262a-a8d8-4ea8-8cf4-5c9391e16c31",
-        "title": "Independent read-only audit of newly materialized D1-v3 p...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T10:25:51.800Z",
-        "createdAt": "2026-12-25T09:52:53.099Z",
-        "tokens": 20216801
       }
     ]
   },
@@ -462,13 +462,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T11:01:55Z"
+            "updatedAt": "2026-12-25T12:41:14Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T12:36:00.492Z",
+    "fetchedAt": "2026-12-25T12:45:59.703Z",
     "error": null
   },
   "runs": [
