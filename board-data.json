@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-25T10:36:00.439Z",
+  "generatedAt": "2026-12-25T10:45:57.371Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 356,
     "todaySessions": 29,
     "activeSessions": 3,
-    "todayTokens": 1721484309,
-    "totalTokens": 19723875201,
+    "todayTokens": 1728675252,
+    "totalTokens": 19731066144,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T10:45:45.861Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1339695261
+      },
       {
         "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
         "title": "GPU experiment runner task. You own the training box `ope...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T10:36:00.080Z",
+        "updatedAt": "2026-12-25T10:45:44.552Z",
         "createdAt": "2026-12-25T10:18:57.298Z",
         "tokens": 0
       },
@@ -23,18 +32,9 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T10:35:51.996Z",
+        "updatedAt": "2026-12-25T10:41:03.311Z",
         "createdAt": "2026-12-25T09:00:07.274Z",
         "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T10:33:48.861Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1332504318
       },
       {
         "id": "sess_subagent_agent_0d69c401-e116-4f4a-86c7-99800153f44a",
@@ -468,7 +468,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T10:26:59Z"
+            "updatedAt": "2026-12-25T10:40:23Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1464,7 +1464,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T10:36:00.439Z",
+    "fetchedAt": "2026-12-25T10:45:57.371Z",
     "error": null
   },
   "runs": [
