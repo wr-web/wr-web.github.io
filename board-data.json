@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-25T03:45:48.586Z",
+  "generatedAt": "2026-12-25T03:55:50.179Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 339,
     "todaySessions": 12,
-    "activeSessions": 3,
-    "todayTokens": 914458968,
-    "totalTokens": 18916849860,
+    "activeSessions": 2,
+    "todayTokens": 1024176460,
+    "totalTokens": 19026567352,
     "recent": [
       {
-        "id": "sess_6a5f6aba-d346-4acd-ad3b-c262c079cb7a",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T03:45:44.258Z",
-        "createdAt": "2026-12-25T03:00:17.987Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T03:45:28.910Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2905158524
+        "updatedAt": "2026-12-25T03:55:41.953Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1184390181
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T03:44:21.580Z",
+        "updatedAt": "2026-12-25T03:54:28.701Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-25T03:49:15.021Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2939771010
+      },
+      {
+        "id": "sess_6a5f6aba-d346-4acd-ad3b-c262c079cb7a",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "completed",
+        "updatedAt": "2026-12-25T03:47:28.475Z",
+        "createdAt": "2026-12-25T03:00:17.987Z",
+        "tokens": 75105006
       },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T03:36:00.764Z",
+        "updatedAt": "2026-12-25T03:46:04.715Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 235896365
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T03:35:53.355Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1184390181
       },
       {
         "id": "sess_0434e54e-62f6-4391-8c46-c05a50ce3c7b",
@@ -123,26 +123,26 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
+    "total": 59,
     "projectCount": 36,
-    "averageScore": 3.78,
-    "scored": 18,
+    "averageScore": 3.6,
+    "scored": 20,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 18,
-        "averageScore": 3.78,
-        "latestCreatedAt": "2026-12-24T21:58:16.000Z",
+        "total": 20,
+        "scored": 20,
+        "averageScore": 3.6,
+        "latestCreatedAt": "2026-12-25T03:46:20.000Z",
         "counts": {
           "ready": 13,
-          "waiting": 1,
-          "needsProof": 3,
+          "waiting": 2,
+          "needsProof": 4,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 2,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -346,6 +346,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 232310,
+            "title": "fix(sessions): keep long transcripts readable after a revision rewind",
+            "url": "https://github.com/openclaw/openclaw/pull/232310",
+            "score": 3,
+            "rating": "gold shrimp",
+            "ratingEmoji": "🦐",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-24T21:58:16Z",
+            "updatedAt": "2026-12-25T03:50:28Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 201414,
             "title": "fix(media): read owner WebChat reply media without the toolsBySender overlay",
             "url": "https://github.com/openclaw/openclaw/pull/201414",
@@ -418,6 +436,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 232471,
+            "title": "fix(text): stop holding bracket candidates ended by another '<'",
+            "url": "https://github.com/openclaw/openclaw/pull/232471",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-25T03:46:20Z",
+            "updatedAt": "2026-12-25T03:55:00Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 232227,
             "title": "fix(update): read status release metadata through npm so mirrors apply",
             "url": "https://github.com/openclaw/openclaw/pull/232227",
@@ -426,13 +462,13 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T03:24:58Z"
+            "updatedAt": "2026-12-25T03:54:03Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -469,24 +505,6 @@
             "proof": "",
             "createdAt": "2026-12-07T12:48:12Z",
             "updatedAt": "2026-12-21T15:15:17Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 232310,
-            "title": "fix(sessions): keep long transcripts readable after a revision rewind",
-            "url": "https://github.com/openclaw/openclaw/pull/232310",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-24T21:58:16Z",
-            "updatedAt": "2026-12-25T03:43:15Z"
           }
         ]
       },
@@ -688,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T03:45:48.586Z",
+    "fetchedAt": "2026-12-25T03:55:50.179Z",
     "error": null
   },
   "runs": [
