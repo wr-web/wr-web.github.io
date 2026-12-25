@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:17:19.019Z",
+  "generatedAt": "2026-12-25T20:27:17.409Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,9 +14,18 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T20:11:14.566Z",
+        "updatedAt": "2026-12-25T20:20:40.443Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T20:18:00.123Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -26,15 +35,6 @@
         "updatedAt": "2026-12-25T20:09:04.281Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1402163840
-      },
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T20:07:56.432Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 333766171
       },
       {
         "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T20:17:19.019Z",
+    "fetchedAt": "2026-12-25T20:27:17.409Z",
     "error": null
   },
   "runs": [
