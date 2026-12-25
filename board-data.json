@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-25T08:35:51.314Z",
+  "generatedAt": "2026-12-25T08:45:50.887Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 344,
     "todaySessions": 17,
     "activeSessions": 3,
-    "todayTokens": 1480475469,
-    "totalTokens": 19482866361,
+    "todayTokens": 1516375222,
+    "totalTokens": 19518766114,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T08:45:21.057Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1281970601
+      },
       {
         "id": "sess_subagent_agent_1bb78760-35f9-4e48-bf88-216d1090c297",
         "title": "You are an independent data quality auditor. User request...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T08:35:49.930Z",
+        "updatedAt": "2026-12-25T08:45:14.127Z",
         "createdAt": "2026-12-25T08:34:48.021Z",
-        "tokens": 0
+        "tokens": 7791575
       },
       {
         "id": "sess_subagent_agent_3910c130-0516-4d73-848a-3d4c88afaae7",
         "title": "You are an independent data quality auditor. User request...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T08:35:47.950Z",
+        "updatedAt": "2026-12-25T08:43:39.473Z",
         "createdAt": "2026-12-25T08:34:47.878Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T08:35:38.269Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1263379424
+        "tokens": 9517001
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T08:35:51.314Z",
+    "fetchedAt": "2026-12-25T08:45:50.887Z",
     "error": null
   },
   "runs": [
