@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:25:59.323Z",
+  "generatedAt": "2026-12-25T12:36:00.492Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,22 +10,31 @@
     "totalTokens": 19941970091,
     "recent": [
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T12:24:34.309Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1342642343
+        "updatedAt": "2026-12-25T12:35:51.906Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2958292825
       },
       {
         "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
         "title": "GPU experiment runner task. You own the training box `ope...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T12:24:24.493Z",
+        "updatedAt": "2026-12-25T12:34:31.809Z",
         "createdAt": "2026-12-25T10:18:57.298Z",
         "tokens": 26324424
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T12:24:34.309Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1342642343
       },
       {
         "id": "sess_41c76014-4825-43c8-8a2c-9b3bfa5589fe",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-25T10:25:51.800Z",
         "createdAt": "2026-12-25T09:52:53.099Z",
         "tokens": 20216801
-      },
-      {
-        "id": "sess_subagent_agent_d63ff1c1-6dfa-4acd-bc71-d9e91f19b27b",
-        "title": "CPU-only evaluation-fix task. Do NOT modify frozen holdou...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T10:22:50.598Z",
-        "createdAt": "2026-12-25T09:52:53.005Z",
-        "tokens": 16632323
       }
     ]
   },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T12:25:59.323Z",
+    "fetchedAt": "2026-12-25T12:36:00.492Z",
     "error": null
   },
   "runs": [
