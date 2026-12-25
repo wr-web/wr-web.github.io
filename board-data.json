@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-25T13:45:59.048Z",
+  "generatedAt": "2026-12-25T13:55:56.910Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 357,
     "todaySessions": 30,
-    "activeSessions": 1,
-    "todayTokens": 1956178708,
-    "totalTokens": 19958569600,
+    "activeSessions": 2,
+    "todayTokens": 1957702174,
+    "totalTokens": 19960093066,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T13:52:40.656Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1346430327
+      },
       {
         "id": "sess_subagent_agent_d8b798a3-5c56-4a57-8f73-1cd2ad82ab63",
         "title": "TIME-CRITICAL fork/resume execution. You own InstaBox ops...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T13:42:39.466Z",
+        "updatedAt": "2026-12-25T13:52:34.628Z",
         "createdAt": "2026-12-25T12:39:01.536Z",
         "tokens": 0
       },
@@ -26,15 +35,6 @@
         "updatedAt": "2026-12-25T12:40:44.291Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2967041958
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T12:39:06.649Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1344906861
       },
       {
         "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T13:45:59.048Z",
+    "fetchedAt": "2026-12-25T13:55:56.910Z",
     "error": null
   },
   "runs": [
