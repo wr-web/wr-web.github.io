@@ -1,56 +1,20 @@
 {
-  "generatedAt": "2026-12-25T19:17:27.906Z",
+  "generatedAt": "2026-12-25T19:27:19.155Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 370,
     "todaySessions": 10,
-    "activeSessions": 7,
-    "todayTokens": 106572291,
-    "totalTokens": 20414279839,
+    "activeSessions": 5,
+    "todayTokens": 214240457,
+    "totalTokens": 20521948005,
     "recent": [
-      {
-        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:17:25.460Z",
-        "createdAt": "2026-12-25T18:24:56.338Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:17:22.189Z",
-        "createdAt": "2026-12-25T18:24:55.851Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:16:53.324Z",
-        "createdAt": "2026-12-25T18:24:55.966Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:16:43.009Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 232979560
-      },
       {
         "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
         "title": "Build and, if possible, prove an ASYNCHRONOUS off-box can...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T19:16:29.602Z",
+        "updatedAt": "2026-12-25T19:27:16.653Z",
         "createdAt": "2026-12-25T18:38:33.278Z",
         "tokens": 0
       },
@@ -59,9 +23,45 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T19:14:27.008Z",
+        "updatedAt": "2026-12-25T19:27:07.679Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2979334840
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:26:08.156Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 232979560
+      },
+      {
+        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:24:55.251Z",
+        "createdAt": "2026-12-25T18:24:56.338Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:24:15.529Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
+      },
+      {
+        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T19:20:19.725Z",
+        "createdAt": "2026-12-25T18:24:55.851Z",
+        "tokens": 55046788
       }
     ]
   },
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T19:17:27.906Z",
+    "fetchedAt": "2026-12-25T19:27:19.155Z",
     "error": null
   },
   "runs": [
