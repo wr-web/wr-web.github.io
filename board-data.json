@@ -1,20 +1,38 @@
 {
-  "generatedAt": "2026-12-25T02:55:48.423Z",
+  "generatedAt": "2026-12-25T03:05:48.540Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 338,
-    "todaySessions": 11,
-    "activeSessions": 0,
-    "todayTokens": 890581224,
-    "totalTokens": 18892972116,
+    "totalSessions": 339,
+    "todaySessions": 12,
+    "activeSessions": 2,
+    "todayTokens": 892329087,
+    "totalTokens": 18894719979,
     "recent": [
+      {
+        "id": "sess_6a5f6aba-d346-4acd-ad3b-c262c079cb7a",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T03:05:39.164Z",
+        "createdAt": "2026-12-25T03:00:17.987Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T03:05:20.704Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1181742400
+      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T02:50:07.381Z",
+        "updatedAt": "2026-12-25T03:00:09.585Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -23,18 +41,9 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T02:49:20.688Z",
+        "updatedAt": "2026-12-25T02:59:25.060Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 216414265
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T02:19:25.408Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1179994537
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-24T21:33:46.460Z",
         "createdAt": "2026-12-24T21:00:09.005Z",
         "tokens": 139242637
-      },
-      {
-        "id": "sess_subagent_agent_bc5a8b5f-e66f-44c4-8748-7e7a9d7a2dbc",
-        "title": "Follow-up on eval/holdout/RL risk audit: implement non-de...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-24T19:19:29.996Z",
-        "createdAt": "2026-12-24T19:04:55.268Z",
-        "tokens": 17919737
       }
     ]
   },
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T02:55:48.423Z",
+    "fetchedAt": "2026-12-25T03:05:48.540Z",
     "error": null
   },
   "runs": [
