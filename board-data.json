@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-25T01:25:50.597Z",
+  "generatedAt": "2026-12-25T01:35:49.889Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 338,
     "todaySessions": 11,
-    "activeSessions": 2,
-    "todayTokens": 822752551,
-    "totalTokens": 18825143443,
+    "activeSessions": 0,
+    "todayTokens": 869578653,
+    "totalTokens": 18871969545,
     "recent": [
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T01:25:20.646Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 158015372
-      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T01:24:47.950Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T01:27:23.675Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -32,9 +23,18 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T01:14:31.197Z",
+        "updatedAt": "2026-12-25T01:27:23.351Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1170564757
+        "tokens": 1173111249
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T01:27:11.563Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 202294982
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T01:25:50.597Z",
+    "fetchedAt": "2026-12-25T01:35:49.889Z",
     "error": null
   },
   "runs": [
