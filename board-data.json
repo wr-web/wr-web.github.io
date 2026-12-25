@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-25T20:07:18.856Z",
+  "generatedAt": "2026-12-25T20:17:19.019Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 370,
     "todaySessions": 10,
-    "activeSessions": 2,
-    "todayTokens": 346603863,
-    "totalTokens": 20654311411,
+    "activeSessions": 0,
+    "todayTokens": 347342381,
+    "totalTokens": 20655049929,
     "recent": [
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T20:03:52.461Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T20:11:14.566Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
-      },
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T20:02:38.394Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 333766171
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T19:43:43.033Z",
+        "updatedAt": "2026-12-25T20:09:04.281Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1401425322
+        "tokens": 1402163840
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T20:07:56.432Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
       },
       {
         "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T20:07:18.856Z",
+    "fetchedAt": "2026-12-25T20:17:19.019Z",
     "error": null
   },
   "runs": [
