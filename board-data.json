@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-25T04:35:48.430Z",
+  "generatedAt": "2026-12-25T04:45:47.863Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 339,
     "todaySessions": 12,
     "activeSessions": 1,
-    "todayTokens": 1025953616,
-    "totalTokens": 19028344508,
+    "todayTokens": 1027741081,
+    "totalTokens": 19030131973,
     "recent": [
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T04:30:52.125Z",
+        "updatedAt": "2026-12-25T04:40:54.682Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 235896365
-      },
-      {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T04:27:02.900Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T03:56:16.401Z",
+        "updatedAt": "2026-12-25T04:40:18.981Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1186167337
+        "tokens": 1187954802
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T04:39:38.919Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T04:35:48.430Z",
+    "fetchedAt": "2026-12-25T04:45:47.863Z",
     "error": null
   },
   "runs": [
