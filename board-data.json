@@ -1,20 +1,38 @@
 {
-  "generatedAt": "2026-12-25T06:25:50.602Z",
+  "generatedAt": "2026-12-25T06:35:50.436Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 342,
     "todaySessions": 15,
     "activeSessions": 1,
-    "todayTokens": 1162821521,
-    "totalTokens": 19165212413,
+    "todayTokens": 1163769707,
+    "totalTokens": 19166160599,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T06:35:49.559Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2939771010
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T06:28:19.786Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1227933737
+      },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T06:25:07.443Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T06:28:14.684Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -23,18 +41,9 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T06:20:21.876Z",
+        "updatedAt": "2026-12-25T06:27:10.194Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 235896365
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T06:12:48.998Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1226985551
       },
       {
         "id": "sess_subagent_agent_e414539d-517f-460c-a141-bfa1b81dbd5d",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-25T05:27:27.060Z",
         "createdAt": "2026-12-25T04:46:41.349Z",
         "tokens": 40466161
-      },
-      {
-        "id": "sess_subagent_agent_4c99f2d6-9333-45c9-addb-41b8adbc2f05",
-        "title": "HIGH PRIORITY data-side fix: generate new, clean, canonic...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T05:20:36.782Z",
-        "createdAt": "2026-12-25T04:46:41.478Z",
-        "tokens": 34744088
       }
     ]
   },
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T06:25:50.602Z",
+    "fetchedAt": "2026-12-25T06:35:50.436Z",
     "error": null
   },
   "runs": [
