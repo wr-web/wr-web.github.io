@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-25T14:55:57.212Z",
+  "generatedAt": "2026-12-25T15:06:00.705Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 357,
-    "todaySessions": 30,
-    "activeSessions": 1,
+    "totalSessions": 358,
+    "todaySessions": 31,
+    "activeSessions": 3,
     "todayTokens": 1971139871,
     "totalTokens": 19973530763,
     "recent": [
+      {
+        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T15:05:26.233Z",
+        "createdAt": "2026-12-25T15:00:00.355Z",
+        "tokens": 0
+      },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T14:53:26.258Z",
+        "updatedAt": "2026-12-25T15:03:30.075Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 278012434
       },
@@ -22,8 +31,8 @@
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T14:50:13.810Z",
+        "status": "active",
+        "updatedAt": "2026-12-25T15:02:58.862Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-25T12:40:44.291Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2967041958
-      },
-      {
-        "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
-        "title": "GPU experiment runner task. You own the training box `ope...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T12:38:38.520Z",
-        "createdAt": "2026-12-25T10:18:57.298Z",
-        "tokens": 31910282
       }
     ]
   },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T14:55:57.212Z",
+    "fetchedAt": "2026-12-25T15:06:00.705Z",
     "error": null
   },
   "runs": [
