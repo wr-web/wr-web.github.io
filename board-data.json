@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:15:56.984Z",
+  "generatedAt": "2026-12-25T14:25:57.289Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "TIME-CRITICAL fork/resume execution. You own InstaBox ops...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T14:12:04.996Z",
+        "updatedAt": "2026-12-25T14:25:45.453Z",
         "createdAt": "2026-12-25T12:39:01.536Z",
         "tokens": 0
       },
@@ -1464,7 +1464,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T14:15:56.984Z",
+    "fetchedAt": "2026-12-25T14:25:57.289Z",
     "error": null
   },
   "runs": [
