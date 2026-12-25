@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T19:47:15.941Z",
+  "generatedAt": "2026-12-25T19:57:15.899Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 370,
     "todaySessions": 10,
-    "activeSessions": 4,
+    "activeSessions": 2,
     "todayTokens": 346603863,
     "totalTokens": 20654311411,
     "recent": [
@@ -14,15 +14,24 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T19:45:01.395Z",
+        "updatedAt": "2026-12-25T19:54:26.992Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:52:32.377Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-25T19:43:43.033Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1401425322
@@ -31,19 +40,10 @@
         "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
         "title": "Build and, if possible, prove an ASYNCHRONOUS off-box can...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-25T19:43:15.424Z",
         "createdAt": "2026-12-25T18:38:33.278Z",
         "tokens": 58292160
-      },
-      {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:42:29.277Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 333766171
       },
       {
         "id": "sess_24236f8f-151f-468b-89e9-d775358c2b2a",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T19:47:15.941Z",
+    "fetchedAt": "2026-12-25T19:57:15.899Z",
     "error": null
   },
   "runs": [
