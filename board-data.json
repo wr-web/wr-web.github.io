@@ -1,48 +1,21 @@
 {
-  "generatedAt": "2026-12-25T10:25:59.843Z",
+  "generatedAt": "2026-12-25T10:36:00.439Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 356,
     "todaySessions": 29,
-    "activeSessions": 6,
-    "todayTokens": 1703968219,
-    "totalTokens": 19706359111,
+    "activeSessions": 3,
+    "todayTokens": 1721484309,
+    "totalTokens": 19723875201,
     "recent": [
       {
         "id": "sess_subagent_agent_da82ad30-e124-4d3e-bed8-8fd3046e9fbf",
         "title": "GPU experiment runner task. You own the training box `ope...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T10:25:59.288Z",
+        "updatedAt": "2026-12-25T10:36:00.080Z",
         "createdAt": "2026-12-25T10:18:57.298Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T10:25:57.307Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1329663050
-      },
-      {
-        "id": "sess_subagent_agent_9ee2262a-a8d8-4ea8-8cf4-5c9391e16c31",
-        "title": "Independent read-only audit of newly materialized D1-v3 p...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T10:25:51.800Z",
-        "createdAt": "2026-12-25T09:52:53.099Z",
-        "tokens": 20216801
-      },
-      {
-        "id": "sess_subagent_agent_0d69c401-e116-4f4a-86c7-99800153f44a",
-        "title": "CPU data task. Do NOT modify D1-v2 package, D1-v3 package...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T10:25:48.410Z",
-        "createdAt": "2026-12-25T09:52:53.184Z",
         "tokens": 0
       },
       {
@@ -50,15 +23,42 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T10:23:32.652Z",
+        "updatedAt": "2026-12-25T10:35:51.996Z",
         "createdAt": "2026-12-25T09:00:07.274Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T10:33:48.861Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1332504318
+      },
+      {
+        "id": "sess_subagent_agent_0d69c401-e116-4f4a-86c7-99800153f44a",
+        "title": "CPU data task. Do NOT modify D1-v2 package, D1-v3 package...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T10:29:42.388Z",
+        "createdAt": "2026-12-25T09:52:53.184Z",
+        "tokens": 14674822
+      },
+      {
+        "id": "sess_subagent_agent_9ee2262a-a8d8-4ea8-8cf4-5c9391e16c31",
+        "title": "Independent read-only audit of newly materialized D1-v3 p...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T10:25:51.800Z",
+        "createdAt": "2026-12-25T09:52:53.099Z",
+        "tokens": 20216801
       },
       {
         "id": "sess_subagent_agent_d63ff1c1-6dfa-4acd-bc71-d9e91f19b27b",
         "title": "CPU-only evaluation-fix task. Do NOT modify frozen holdou...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-25T10:22:50.598Z",
         "createdAt": "2026-12-25T09:52:53.005Z",
         "tokens": 16632323
@@ -462,13 +462,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T10:08:02Z"
+            "updatedAt": "2026-12-25T10:26:59Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T10:25:59.843Z",
+    "fetchedAt": "2026-12-25T10:36:00.439Z",
     "error": null
   },
   "runs": [
