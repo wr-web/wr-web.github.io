@@ -1,29 +1,38 @@
 {
-  "generatedAt": "2026-12-25T06:55:51.067Z",
+  "generatedAt": "2026-12-25T07:05:51.779Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 342,
     "todaySessions": 15,
     "activeSessions": 1,
-    "todayTokens": 1163769707,
-    "totalTokens": 19166160599,
+    "todayTokens": 1177227946,
+    "totalTokens": 19179618838,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T07:02:53.192Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1229905229
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T06:54:42.267Z",
+        "status": "completed",
+        "updatedAt": "2026-12-25T06:58:51.182Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 2939771010
+        "tokens": 2951257757
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T06:48:23.026Z",
+        "updatedAt": "2026-12-25T06:58:29.657Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 5322301
       },
@@ -32,18 +41,9 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T06:47:17.235Z",
+        "updatedAt": "2026-12-25T06:57:20.710Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 235896365
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T06:28:19.786Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1227933737
       },
       {
         "id": "sess_subagent_agent_e414539d-517f-460c-a141-bfa1b81dbd5d",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -468,7 +468,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T03:54:03Z"
+            "updatedAt": "2026-12-25T07:05:10Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T06:55:51.067Z",
+    "fetchedAt": "2026-12-25T07:05:51.779Z",
     "error": null
   },
   "runs": [
