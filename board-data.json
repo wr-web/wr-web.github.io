@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:45:59.703Z",
+  "generatedAt": "2026-12-25T12:55:58.303Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "TIME-CRITICAL fork/resume execution. You own InstaBox ops...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T12:44:48.464Z",
+        "updatedAt": "2026-12-25T12:55:08.597Z",
         "createdAt": "2026-12-25T12:39:01.536Z",
         "tokens": 0
       },
@@ -468,7 +468,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T12:41:14Z"
+            "updatedAt": "2026-12-25T12:49:14Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T12:45:59.703Z",
+    "fetchedAt": "2026-12-25T12:55:58.303Z",
     "error": null
   },
   "runs": [
