@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:47:16.676Z",
+  "generatedAt": "2026-12-25T20:57:19.051Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T20:41:29.382Z",
+        "updatedAt": "2026-12-25T20:51:33.045Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -23,7 +23,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T20:39:32.695Z",
+        "updatedAt": "2026-12-25T20:48:58.800Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T20:47:16.675Z",
+    "fetchedAt": "2026-12-25T20:57:19.051Z",
     "error": null
   },
   "runs": [
