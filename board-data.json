@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:07:12.502Z",
+  "generatedAt": "2026-12-25T19:17:27.906Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,21 +10,12 @@
     "totalTokens": 20414279839,
     "recent": [
       {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:07:11.437Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 232979560
-      },
-      {
-        "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
+        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T19:07:10.506Z",
-        "createdAt": "2026-12-25T18:24:55.966Z",
+        "updatedAt": "2026-12-25T19:17:25.460Z",
+        "createdAt": "2026-12-25T18:24:56.338Z",
         "tokens": 0
       },
       {
@@ -32,26 +23,35 @@
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T19:07:01.329Z",
+        "updatedAt": "2026-12-25T19:17:22.189Z",
         "createdAt": "2026-12-25T18:24:55.851Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:16:53.324Z",
+        "createdAt": "2026-12-25T18:24:55.966Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T19:16:43.009Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 232979560
       },
       {
         "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
         "title": "Build and, if possible, prove an ASYNCHRONOUS off-box can...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T19:06:27.293Z",
+        "updatedAt": "2026-12-25T19:16:29.602Z",
         "createdAt": "2026-12-25T18:38:33.278Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T19:04:53.353Z",
-        "createdAt": "2026-12-25T18:24:56.338Z",
         "tokens": 0
       },
       {
@@ -59,7 +59,7 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T19:04:28.541Z",
+        "updatedAt": "2026-12-25T19:14:27.008Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2979334840
       }
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T19:07:12.502Z",
+    "fetchedAt": "2026-12-25T19:17:27.906Z",
     "error": null
   },
   "runs": [
