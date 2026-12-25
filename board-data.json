@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-25T18:36:26.496Z",
+  "generatedAt": "2026-12-25T18:46:36.037Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 369,
-    "todaySessions": 9,
-    "activeSessions": 6,
-    "todayTokens": 86788335,
-    "totalTokens": 20394495883,
+    "totalSessions": 370,
+    "todaySessions": 10,
+    "activeSessions": 7,
+    "todayTokens": 106572291,
+    "totalTokens": 20414279839,
     "recent": [
       {
-        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
+        "id": "sess_subagent_agent_fac34f11-ca73-44b7-a096-6ad40d5760bb",
+        "title": "Build and, if possible, prove an ASYNCHRONOUS off-box can...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:36:26.527Z",
-        "createdAt": "2026-12-25T18:24:55.851Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_17b101af-5a5d-4f60-935a-caec04bba93f",
-        "title": "Implement longer generation token budgets for long/low-le...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T18:36:20.743Z",
-        "createdAt": "2026-12-25T18:23:24.060Z",
+        "updatedAt": "2026-12-25T18:46:26.258Z",
+        "createdAt": "2026-12-25T18:38:33.278Z",
         "tokens": 0
       },
       {
@@ -32,36 +23,45 @@
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:36:16.863Z",
+        "updatedAt": "2026-12-25T18:45:58.936Z",
         "createdAt": "2026-12-25T18:24:56.338Z",
         "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:36:14.125Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1398686407
+        "updatedAt": "2026-12-25T18:45:35.658Z",
+        "createdAt": "2026-12-25T18:24:55.851Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_5ed1f8fc-cbb8-4cdc-b21c-5baf0218187b",
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:36:00.000Z",
+        "updatedAt": "2026-12-25T18:44:42.300Z",
         "createdAt": "2026-12-25T18:24:55.966Z",
         "tokens": 0
       },
       {
-        "id": "sess_22ac9bf8-0976-48aa-94c3-ea70b046e7b8",
-        "title": "查看 antigravity 两个任务执行进度(2)",
+        "id": "sess_subagent_agent_17b101af-5a5d-4f60-935a-caec04bba93f",
+        "title": "Implement longer generation token budgets for long/low-le...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:33:15.661Z",
-        "createdAt": "2026-12-25T18:05:24.288Z",
-        "tokens": 4260792
+        "updatedAt": "2026-12-25T18:44:22.579Z",
+        "createdAt": "2026-12-25T18:23:24.060Z",
+        "tokens": 18003405
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T18:43:32.052Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 2979334840
       }
     ]
   },
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 59,
+    "total": 58,
     "projectCount": 36,
-    "averageScore": 3.95,
-    "scored": 20,
+    "averageScore": 3.89,
+    "scored": 19,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 20,
-        "scored": 20,
-        "averageScore": 3.95,
+        "total": 19,
+        "scored": 19,
+        "averageScore": 3.89,
         "latestCreatedAt": "2026-12-25T03:46:20.000Z",
         "counts": {
-          "ready": 15,
+          "ready": 14,
           "waiting": 1,
           "needsProof": 3,
           "conflict": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 232310,
-            "title": "fix(sessions): keep long transcripts readable after a revision rewind",
-            "url": "https://github.com/openclaw/openclaw/pull/232310",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-24T21:58:16Z",
-            "updatedAt": "2026-12-25T17:51:11Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 232471,
@@ -462,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T18:36:26.496Z",
+    "fetchedAt": "2026-12-25T18:46:36.037Z",
     "error": null
   },
   "runs": [
