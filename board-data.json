@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:15:48.788Z",
+  "generatedAt": "2026-12-25T04:25:51.173Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,22 +10,22 @@
     "totalTokens": 19028344508,
     "recent": [
       {
-        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
-        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-25T04:06:55.391Z",
-        "createdAt": "2026-12-24T16:27:01.589Z",
-        "tokens": 5322301
-      },
-      {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T04:06:09.803Z",
+        "updatedAt": "2026-12-25T04:20:46.167Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 235896365
+      },
+      {
+        "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
+        "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T04:16:56.967Z",
+        "createdAt": "2026-12-24T16:27:01.589Z",
+        "tokens": 5322301
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T04:15:48.788Z",
+    "fetchedAt": "2026-12-25T04:25:51.173Z",
     "error": null
   },
   "runs": [
