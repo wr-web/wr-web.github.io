@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-25T14:36:00.407Z",
+  "generatedAt": "2026-12-25T14:45:59.987Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 357,
     "todaySessions": 30,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 1971139871,
     "totalTokens": 19973530763,
     "recent": [
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T14:33:20.597Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1349501457
-      },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T14:33:18.964Z",
+        "updatedAt": "2026-12-25T14:43:22.303Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 278012434
       },
@@ -32,9 +23,18 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T14:30:01.878Z",
+        "updatedAt": "2026-12-25T14:40:04.647Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-25T14:33:20.597Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1349501457
       },
       {
         "id": "sess_subagent_agent_d8b798a3-5c56-4a57-8f73-1cd2ad82ab63",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T14:36:00.407Z",
+    "fetchedAt": "2026-12-25T14:45:59.987Z",
     "error": null
   },
   "runs": [
