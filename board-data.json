@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:37:18.782Z",
+  "generatedAt": "2026-12-25T22:47:19.236Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T22:32:59.588Z",
+        "updatedAt": "2026-12-25T22:43:02.441Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -23,7 +23,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-25T22:29:40.829Z",
+        "updatedAt": "2026-12-25T22:39:06.551Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -125,24 +125,24 @@
   "pullRequests": {
     "total": 59,
     "projectCount": 36,
-    "averageScore": 3.89,
-    "scored": 19,
+    "averageScore": 4,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 20,
-        "scored": 19,
-        "averageScore": 3.89,
+        "scored": 18,
+        "averageScore": 4,
         "latestCreatedAt": "2026-12-25T19:28:49.000Z",
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 3,
+          "needsProof": 2,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 2,
+          "open": 3,
           "unknown": 0
         },
         "prs": [
@@ -210,7 +210,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -436,24 +436,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 232227,
-            "title": "fix(update): read status release metadata through npm so mirrors apply",
-            "url": "https://github.com/openclaw/openclaw/pull/232227",
-            "score": 2,
-            "rating": "silver shellfish",
-            "ratingEmoji": "🦪",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T22:28:59Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -487,6 +469,24 @@
             "proof": "",
             "createdAt": "2026-12-07T12:48:12Z",
             "updatedAt": "2026-12-21T15:15:17Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 232227,
+            "title": "fix(update): read status release metadata through npm so mirrors apply",
+            "url": "https://github.com/openclaw/openclaw/pull/232227",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-24T19:23:44Z",
+            "updatedAt": "2026-12-25T22:41:25Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T22:37:18.782Z",
+    "fetchedAt": "2026-12-25T22:47:19.236Z",
     "error": null
   },
   "runs": [
