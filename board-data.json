@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:06:00.705Z",
+  "generatedAt": "2026-12-25T15:15:56.948Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -10,20 +10,11 @@
     "totalTokens": 19973530763,
     "recent": [
       {
-        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-25T15:05:26.233Z",
-        "createdAt": "2026-12-25T15:00:00.355Z",
-        "tokens": 0
-      },
-      {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T15:03:30.075Z",
+        "updatedAt": "2026-12-25T15:15:49.608Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 278012434
       },
@@ -32,9 +23,18 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T15:02:58.862Z",
+        "updatedAt": "2026-12-25T15:15:36.933Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
+      },
+      {
+        "id": "sess_262b716d-26ea-42f0-86f7-6b9e79e8e23e",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-25T15:14:51.123Z",
+        "createdAt": "2026-12-25T15:00:00.355Z",
+        "tokens": 0
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T15:06:00.705Z",
+    "fetchedAt": "2026-12-25T15:15:56.948Z",
     "error": null
   },
   "runs": [
