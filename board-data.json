@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T18:46:36.037Z",
+  "generatedAt": "2026-12-25T18:56:22.927Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 370,
     "todaySessions": 10,
-    "activeSessions": 7,
+    "activeSessions": 6,
     "todayTokens": 106572291,
     "totalTokens": 20414279839,
     "recent": [
@@ -14,26 +14,8 @@
         "title": "Build and, if possible, prove an ASYNCHRONOUS off-box can...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:46:26.258Z",
+        "updatedAt": "2026-12-25T18:56:08.953Z",
         "createdAt": "2026-12-25T18:38:33.278Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T18:45:58.936Z",
-        "createdAt": "2026-12-25T18:24:56.338Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
-        "title": "You are a data-quality audit + remediation agent (read-on...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-25T18:45:35.658Z",
-        "createdAt": "2026-12-25T18:24:55.851Z",
         "tokens": 0
       },
       {
@@ -41,25 +23,43 @@
         "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:44:42.300Z",
+        "updatedAt": "2026-12-25T18:55:45.128Z",
         "createdAt": "2026-12-25T18:24:55.966Z",
         "tokens": 0
       },
       {
-        "id": "sess_subagent_agent_17b101af-5a5d-4f60-935a-caec04bba93f",
-        "title": "Implement longer generation token budgets for long/low-le...",
+        "id": "sess_subagent_agent_722655d3-cf0f-4afa-aac9-984955af5c8b",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T18:44:22.579Z",
-        "createdAt": "2026-12-25T18:23:24.060Z",
-        "tokens": 18003405
+        "updatedAt": "2026-12-25T18:54:30.194Z",
+        "createdAt": "2026-12-25T18:24:55.851Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T18:53:07.263Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
+      },
+      {
+        "id": "sess_subagent_agent_d40e7ad3-af20-4e36-bcf8-72c34faee272",
+        "title": "You are a data-quality audit + remediation agent (read-on...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-25T18:53:05.242Z",
+        "createdAt": "2026-12-25T18:24:56.338Z",
+        "tokens": 0
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-25T18:43:32.052Z",
+        "updatedAt": "2026-12-25T18:51:56.338Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 2979334840
       }
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 3,
-          "conflict": 0,
+          "needsProof": 2,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T18:46:36.037Z",
+    "fetchedAt": "2026-12-25T18:56:22.927Z",
     "error": null
   },
   "runs": [
