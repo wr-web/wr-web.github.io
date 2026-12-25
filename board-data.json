@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:17:15.995Z",
+  "generatedAt": "2026-12-25T23:27:20.052Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T23:16:49.261Z",
+        "updatedAt": "2026-12-25T23:24:41.769Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -23,7 +23,7 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-25T23:13:28.539Z",
+        "updatedAt": "2026-12-25T23:23:45.405Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 1,
-          "conflict": 1,
+          "needsProof": 2,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -460,9 +460,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T23:17:15.995Z",
+    "fetchedAt": "2026-12-25T23:27:20.052Z",
     "error": null
   },
   "runs": [
