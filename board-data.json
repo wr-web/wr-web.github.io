@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-26T18:47:19.307Z",
+  "generatedAt": "2026-12-26T18:57:31.638Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 383,
     "todaySessions": 5,
-    "activeSessions": 6,
-    "todayTokens": 182144919,
-    "totalTokens": 21843983084,
+    "activeSessions": 1,
+    "todayTokens": 247868879,
+    "totalTokens": 21909707044,
     "recent": [
-      {
-        "id": "sess_subagent_agent_c77a58c4-a6cd-446b-9526-9358620ed46e",
-        "title": "You are the visual/coordinate remediation agent for OpenS...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T18:47:18.648Z",
-        "createdAt": "2026-12-26T18:14:27.902Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_1b1e95a8-98e0-4e79-9887-251e9d7c42a1",
-        "title": "You are the isolation/provenance remediation agent for Op...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T18:46:05.855Z",
-        "createdAt": "2026-12-26T18:14:28.240Z",
-        "tokens": 25960523
-      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T18:44:22.437Z",
+        "updatedAt": "2026-12-26T18:56:58.699Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1569146541
+      },
+      {
+        "id": "sess_subagent_agent_c77a58c4-a6cd-446b-9526-9358620ed46e",
+        "title": "You are the visual/coordinate remediation agent for OpenS...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-26T18:48:48.905Z",
+        "createdAt": "2026-12-26T18:14:27.902Z",
+        "tokens": 55213900
+      },
+      {
+        "id": "sess_subagent_agent_1b1e95a8-98e0-4e79-9887-251e9d7c42a1",
+        "title": "You are the isolation/provenance remediation agent for Op...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-26T18:48:28.944Z",
+        "createdAt": "2026-12-26T18:14:28.240Z",
+        "tokens": 36470583
       },
       {
         "id": "sess_subagent_agent_1fc8e30c-004b-49ca-a492-d14070b86dc9",
         "title": "You are the metadata/text remediation agent for OpenSkydi...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-26T18:43:52.059Z",
         "createdAt": "2026-12-26T18:14:27.802Z",
         "tokens": 26003740
@@ -49,7 +49,7 @@
         "id": "sess_subagent_agent_a3e753d0-d0ae-4b26-b26f-9d33a1772e3c",
         "title": "You are the semantic/recovery remediation agent for OpenS...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-26T18:43:31.079Z",
         "createdAt": "2026-12-26T18:14:27.991Z",
         "tokens": 62527061
@@ -58,7 +58,7 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-26T18:42:47.705Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3152038474
@@ -135,10 +135,10 @@
         "averageScore": 3.89,
         "latestCreatedAt": "2026-12-26T09:43:38.000Z",
         "counts": {
-          "ready": 13,
+          "ready": 14,
           "waiting": 1,
           "needsProof": 3,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -406,9 +406,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,13 +444,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
-            "updatedAt": "2026-12-26T18:43:31Z"
+            "updatedAt": "2026-12-26T18:50:41Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T18:47:19.307Z",
+    "fetchedAt": "2026-12-26T18:57:31.638Z",
     "error": null
   },
   "runs": [
