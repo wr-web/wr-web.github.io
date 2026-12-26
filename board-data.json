@@ -1,30 +1,21 @@
 {
-  "generatedAt": "2026-12-26T10:17:19.909Z",
+  "generatedAt": "2026-12-26T10:27:16.559Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 376,
     "todaySessions": 16,
-    "activeSessions": 3,
-    "todayTokens": 884500409,
-    "totalTokens": 21300999134,
+    "activeSessions": 2,
+    "todayTokens": 902994182,
+    "totalTokens": 21319492907,
     "recent": [
       {
         "id": "sess_subagent_agent_3b5dea1a-da2b-4cf2-b4c6-70bd765f5d57",
         "title": "You are auditing residual data defects in OpenSkydive Qwe...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T10:17:12.453Z",
+        "updatedAt": "2026-12-26T10:27:07.051Z",
         "createdAt": "2026-12-26T10:00:10.862Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_712fd9ce-a940-4455-82cb-d05e04118bdf",
-        "title": "You are working on OpenSkydive Qwen4 S2a data remediation...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T10:16:59.249Z",
-        "createdAt": "2026-12-26T10:00:10.715Z",
         "tokens": 0
       },
       {
@@ -32,7 +23,7 @@
         "title": "You are auditing D1-v4 training data consistency for Open...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T10:16:53.556Z",
+        "updatedAt": "2026-12-26T10:26:58.676Z",
         "createdAt": "2026-12-26T10:00:11.052Z",
         "tokens": 0
       },
@@ -41,9 +32,18 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-26T10:00:20.217Z",
+        "updatedAt": "2026-12-26T10:20:16.601Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1480222700
+        "tokens": 1481561577
+      },
+      {
+        "id": "sess_subagent_agent_712fd9ce-a940-4455-82cb-d05e04118bdf",
+        "title": "You are working on OpenSkydive Qwen4 S2a data remediation...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-26T10:19:46.386Z",
+        "createdAt": "2026-12-26T10:00:10.715Z",
+        "tokens": 17154896
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T10:17:19.909Z",
+    "fetchedAt": "2026-12-26T10:27:16.559Z",
     "error": null
   },
   "runs": [
