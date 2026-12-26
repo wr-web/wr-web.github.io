@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:47:18.054Z",
+  "generatedAt": "2026-12-26T07:57:16.797Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -336,13 +336,13 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
             "proof": "sufficient",
             "createdAt": "2026-11-26T03:45:53Z",
-            "updatedAt": "2026-12-26T07:46:38Z"
+            "updatedAt": "2026-12-26T07:47:25Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T07:47:18.054Z",
+    "fetchedAt": "2026-12-26T07:57:16.797Z",
     "error": null
   },
   "runs": [
