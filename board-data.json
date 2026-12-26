@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T06:27:17.946Z",
+  "generatedAt": "2026-12-26T06:37:19.010Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 372,
     "todaySessions": 12,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 755861067,
     "totalTokens": 21172359792,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T06:36:35.556Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3033068987
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-26T04:12:13.519Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 341770737
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T03:49:45.435Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3033068987
       },
       {
         "id": "sess_2354e92b-2e6b-4302-85d6-d4100b850d50",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T06:27:17.946Z",
+    "fetchedAt": "2026-12-26T06:37:19.010Z",
     "error": null
   },
   "runs": [
