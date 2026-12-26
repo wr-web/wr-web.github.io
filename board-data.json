@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T08:57:18.627Z",
+  "generatedAt": "2026-12-26T09:07:16.349Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 372,
-    "todaySessions": 12,
-    "activeSessions": 0,
-    "todayTokens": 816506300,
-    "totalTokens": 21233005025,
+    "totalSessions": 373,
+    "todaySessions": 13,
+    "activeSessions": 1,
+    "todayTokens": 818048274,
+    "totalTokens": 21234546999,
     "recent": [
+      {
+        "id": "sess_d255e1b6-0fcd-4540-89d7-d55d31e90d4d",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T09:03:53.602Z",
+        "createdAt": "2026-12-26T09:00:11.171Z",
+        "tokens": 1541974
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-26T03:02:54.395Z",
         "createdAt": "2026-12-26T03:00:02.340Z",
         "tokens": 3593796
-      },
-      {
-        "id": "sess_fabbc703-ca72-44d1-9505-cde0702be67d",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-25T22:29:40.040Z",
-        "createdAt": "2026-12-25T21:00:13.425Z",
-        "tokens": 154468323
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 4,
         "latestCreatedAt": "2026-12-25T19:28:49.000Z",
         "counts": {
-          "ready": 14,
+          "ready": 13,
           "waiting": 1,
           "needsProof": 2,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -300,7 +300,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -318,7 +318,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -406,9 +406,9 @@
             "score": 3,
             "rating": "gold shrimp",
             "ratingEmoji": "🦐",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T08:57:18.627Z",
+    "fetchedAt": "2026-12-26T09:07:16.349Z",
     "error": null
   },
   "runs": [
