@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:07:17.077Z",
+  "generatedAt": "2026-12-26T10:17:19.909Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,17 +14,8 @@
         "title": "You are auditing residual data defects in OpenSkydive Qwe...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T10:07:14.890Z",
+        "updatedAt": "2026-12-26T10:17:12.453Z",
         "createdAt": "2026-12-26T10:00:10.862Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_a6b8deab-75ca-4731-9f4a-1d66d963d876",
-        "title": "You are auditing D1-v4 training data consistency for Open...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T10:07:10.984Z",
-        "createdAt": "2026-12-26T10:00:11.052Z",
         "tokens": 0
       },
       {
@@ -32,8 +23,17 @@
         "title": "You are working on OpenSkydive Qwen4 S2a data remediation...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T10:05:54.163Z",
+        "updatedAt": "2026-12-26T10:16:59.249Z",
         "createdAt": "2026-12-26T10:00:10.715Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_a6b8deab-75ca-4731-9f4a-1d66d963d876",
+        "title": "You are auditing D1-v4 training data consistency for Open...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T10:16:53.556Z",
+        "createdAt": "2026-12-26T10:00:11.052Z",
         "tokens": 0
       },
       {
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T10:07:17.077Z",
+    "fetchedAt": "2026-12-26T10:17:19.909Z",
     "error": null
   },
   "runs": [
