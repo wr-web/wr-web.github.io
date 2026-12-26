@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T07:57:16.797Z",
+  "generatedAt": "2026-12-26T08:07:19.501Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 372,
     "todaySessions": 12,
-    "activeSessions": 0,
-    "todayTokens": 810548950,
-    "totalTokens": 21227047675,
+    "activeSessions": 1,
+    "todayTokens": 812734822,
+    "totalTokens": 21229233547,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T07:17:03.362Z",
+        "status": "active",
+        "updatedAt": "2026-12-26T08:03:49.638Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1458834137
+        "tokens": 1461020009
       },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
+    "total": 57,
     "projectCount": 36,
     "averageScore": 4,
-    "scored": 19,
+    "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 19,
+        "total": 18,
+        "scored": 18,
         "averageScore": 4,
         "latestCreatedAt": "2026-12-25T19:28:49.000Z",
         "counts": {
-          "ready": 15,
+          "ready": 14,
           "waiting": 1,
           "needsProof": 2,
           "conflict": 0,
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -325,24 +325,6 @@
             "proof": "sufficient",
             "createdAt": "2026-11-02T20:07:41Z",
             "updatedAt": "2026-11-04T05:11:27Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 205730,
-            "title": "fix(cron): keep scheduled session turns going after a configured send",
-            "url": "https://github.com/openclaw/openclaw/pull/205730",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-26T03:45:53Z",
-            "updatedAt": "2026-12-26T07:47:25Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1893,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T07:57:16.797Z",
+    "fetchedAt": "2026-12-26T08:07:19.501Z",
     "error": null
   },
   "runs": [
