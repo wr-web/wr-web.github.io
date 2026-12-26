@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-26T00:27:15.804Z",
+  "generatedAt": "2026-12-26T00:37:18.736Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 371,
     "todaySessions": 11,
-    "activeSessions": 1,
+    "activeSessions": 2,
     "todayTokens": 511110231,
     "totalTokens": 20818817779,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T00:36:06.499Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3012298319
+      },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T00:25:50.156Z",
+        "updatedAt": "2026-12-26T00:32:25.740Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -23,7 +32,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-26T00:21:16.862Z",
+        "updatedAt": "2026-12-26T00:28:51.933Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-25T22:29:40.040Z",
         "createdAt": "2026-12-25T21:00:13.425Z",
         "tokens": 154468323
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-25T21:37:10.090Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3012298319
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -472,24 +472,6 @@
           },
           {
             "repo": "openclaw/openclaw",
-            "number": 232227,
-            "title": "fix(update): read status release metadata through npm so mirrors apply",
-            "url": "https://github.com/openclaw/openclaw/pull/232227",
-            "score": 0,
-            "rating": "",
-            "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-25T22:41:25Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
             "number": 232988,
             "title": "fix(gateway): pace startup metadata retries with a 500 ms floor",
             "url": "https://github.com/openclaw/openclaw/pull/232988",
@@ -498,13 +480,31 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-25T19:28:49Z",
-            "updatedAt": "2026-12-25T22:08:04Z"
+            "updatedAt": "2026-12-26T00:36:49Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 232227,
+            "title": "fix(update): read status release metadata through npm so mirrors apply",
+            "url": "https://github.com/openclaw/openclaw/pull/232227",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-24T19:23:44Z",
+            "updatedAt": "2026-12-26T00:36:47Z"
           }
         ]
       },
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T00:27:15.804Z",
+    "fetchedAt": "2026-12-26T00:37:18.736Z",
     "error": null
   },
   "runs": [
