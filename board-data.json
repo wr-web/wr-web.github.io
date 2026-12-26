@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T13:07:16.616Z",
+  "generatedAt": "2026-12-26T13:17:18.649Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 377,
     "todaySessions": 17,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 1054476227,
     "totalTokens": 21470974952,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T13:17:12.901Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1512392992
+      },
       {
         "id": "sess_6f753b34-3d16-4764-ac7a-62a05065db32",
         "title": "配置局域网跨子网端口访问本地数据",
@@ -17,15 +26,6 @@
         "updatedAt": "2026-12-26T12:55:42.646Z",
         "createdAt": "2026-12-25T09:04:20.149Z",
         "tokens": 14104973
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T12:52:04.626Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1512392992
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T13:07:16.616Z",
+    "fetchedAt": "2026-12-26T13:17:18.649Z",
     "error": null
   },
   "runs": [
