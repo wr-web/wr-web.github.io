@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-26T03:17:15.972Z",
+  "generatedAt": "2026-12-26T03:27:16.018Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 372,
     "todaySessions": 12,
-    "activeSessions": 1,
-    "todayTokens": 546780969,
-    "totalTokens": 20854488517,
+    "activeSessions": 3,
+    "todayTokens": 552021782,
+    "totalTokens": 20859729330,
     "recent": [
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
+        "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T03:16:54.746Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1426402132
+        "updatedAt": "2026-12-26T03:27:10.541Z",
+        "createdAt": "2026-12-24T16:32:34.049Z",
+        "tokens": 333766171
       },
       {
         "id": "sess_subagent_agent_5b6b97bb-d28d-4bb4-bcff-b7d76c27a8cc",
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T03:11:28.117Z",
+        "status": "active",
+        "updatedAt": "2026-12-26T03:27:07.473Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
       {
-        "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
-        "title": "You are the independent read-only monitor for the Qwen4-3...",
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T03:09:55.527Z",
-        "createdAt": "2026-12-24T16:32:34.049Z",
-        "tokens": 333766171
+        "status": "active",
+        "updatedAt": "2026-12-26T03:24:11.510Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1431642945
       },
       {
         "id": "sess_2354e92b-2e6b-4302-85d6-d4100b850d50",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T03:17:15.972Z",
+    "fetchedAt": "2026-12-26T03:27:16.018Z",
     "error": null
   },
   "runs": [
