@@ -1,22 +1,58 @@
 {
-  "generatedAt": "2026-12-26T18:07:15.507Z",
+  "generatedAt": "2026-12-26T18:17:18.926Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 378,
-    "todaySessions": 0,
-    "activeSessions": 0,
-    "todayTokens": 17557884,
-    "totalTokens": 21679396049,
+    "totalSessions": 382,
+    "todaySessions": 4,
+    "activeSessions": 5,
+    "todayTokens": 24872360,
+    "totalTokens": 21686710525,
     "recent": [
+      {
+        "id": "sess_subagent_agent_a3e753d0-d0ae-4b26-b26f-9d33a1772e3c",
+        "title": "You are the semantic/recovery remediation agent for OpenS...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:17:18.400Z",
+        "createdAt": "2026-12-26T18:14:27.991Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_c77a58c4-a6cd-446b-9526-9358620ed46e",
+        "title": "You are the visual/coordinate remediation agent for OpenS...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:17:14.514Z",
+        "createdAt": "2026-12-26T18:14:27.902Z",
+        "tokens": 0
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T17:57:03.031Z",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:17:01.608Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1557973516
+        "tokens": 1565287992
+      },
+      {
+        "id": "sess_subagent_agent_1b1e95a8-98e0-4e79-9887-251e9d7c42a1",
+        "title": "You are the isolation/provenance remediation agent for Op...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:15:53.626Z",
+        "createdAt": "2026-12-26T18:14:28.240Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_1fc8e30c-004b-49ca-a492-d14070b86dc9",
+        "title": "You are the metadata/text remediation agent for OpenSkydi...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:15:45.688Z",
+        "createdAt": "2026-12-26T18:14:27.802Z",
+        "tokens": 0
       },
       {
         "id": "sess_b4e84857-2245-4a22-aa89-c8dcb0712900",
@@ -26,42 +62,6 @@
         "updatedAt": "2026-12-26T15:55:48.745Z",
         "createdAt": "2026-12-26T15:00:20.207Z",
         "tokens": 150206292
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T15:49:30.075Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3133517604
-      },
-      {
-        "id": "sess_6f753b34-3d16-4764-ac7a-62a05065db32",
-        "title": "配置局域网跨子网端口访问本地数据",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T12:55:42.646Z",
-        "createdAt": "2026-12-25T09:04:20.149Z",
-        "tokens": 14104973
-      },
-      {
-        "id": "sess_subagent_agent_794c5961-5b79-48fd-b57c-731e39133d6d",
-        "title": "You are the synthesis agent for OpenSkydive Qwen4 S2a D1-...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T10:56:43.995Z",
-        "createdAt": "2026-12-26T10:34:26.195Z",
-        "tokens": 21370585
-      },
-      {
-        "id": "sess_subagent_agent_3b5dea1a-da2b-4cf2-b4c6-70bd765f5d57",
-        "title": "You are auditing residual data defects in OpenSkydive Qwe...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T10:33:59.767Z",
-        "createdAt": "2026-12-26T10:00:10.862Z",
-        "tokens": 36003827
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T18:07:15.507Z",
+    "fetchedAt": "2026-12-26T18:17:18.926Z",
     "error": null
   },
   "runs": [
