@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:47:20.179Z",
+  "generatedAt": "2026-12-26T13:57:19.607Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -450,7 +450,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
-            "updatedAt": "2026-12-26T12:48:39Z"
+            "updatedAt": "2026-12-26T13:53:03Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T13:47:20.179Z",
+    "fetchedAt": "2026-12-26T13:57:19.607Z",
     "error": null
   },
   "runs": [
