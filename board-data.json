@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T20:57:17.724Z",
+  "generatedAt": "2026-12-26T21:07:20.802Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 383,
-    "todaySessions": 5,
-    "activeSessions": 0,
+    "totalSessions": 384,
+    "todaySessions": 6,
+    "activeSessions": 1,
     "todayTokens": 271354974,
     "totalTokens": 21933193139,
     "recent": [
+      {
+        "id": "sess_c1e2e2ad-b6a1-4699-96c3-8aca2a347242",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T21:07:20.059Z",
+        "createdAt": "2026-12-26T21:00:07.908Z",
+        "tokens": 0
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-26T18:43:31.079Z",
         "createdAt": "2026-12-26T18:14:27.991Z",
         "tokens": 62527061
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T18:42:47.705Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3152038474
       }
     ]
   },
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T20:57:17.724Z",
+    "fetchedAt": "2026-12-26T21:07:20.802Z",
     "error": null
   },
   "runs": [
