@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T17:47:15.291Z",
+  "generatedAt": "2026-12-26T17:57:15.715Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 378,
     "todaySessions": 0,
     "activeSessions": 1,
-    "todayTokens": 14394696,
-    "totalTokens": 21676232861,
+    "todayTokens": 17557884,
+    "totalTokens": 21679396049,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T17:46:36.881Z",
+        "updatedAt": "2026-12-26T17:57:03.031Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1554810328
+        "tokens": 1557973516
       },
       {
         "id": "sess_b4e84857-2245-4a22-aa89-c8dcb0712900",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T17:47:15.291Z",
+    "fetchedAt": "2026-12-26T17:57:15.715Z",
     "error": null
   },
   "runs": [
