@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T06:47:18.780Z",
+  "generatedAt": "2026-12-26T06:57:16.472Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 372,
     "todaySessions": 12,
-    "activeSessions": 1,
+    "activeSessions": 2,
     "todayTokens": 758249251,
     "totalTokens": 21174747976,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-26T06:46:49.568Z",
+        "updatedAt": "2026-12-26T06:57:14.712Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3033068987
       },
@@ -22,8 +22,8 @@
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T06:41:47.433Z",
+        "status": "active",
+        "updatedAt": "2026-12-26T06:56:24.589Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1444689446
       },
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T06:47:18.780Z",
+    "fetchedAt": "2026-12-26T06:57:16.472Z",
     "error": null
   },
   "runs": [
