@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-26T15:47:17.254Z",
+  "generatedAt": "2026-12-26T15:57:17.652Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 378,
     "todaySessions": 18,
-    "activeSessions": 2,
-    "todayTokens": 1082498867,
-    "totalTokens": 21498997592,
+    "activeSessions": 1,
+    "todayTokens": 1245339440,
+    "totalTokens": 21661838165,
     "recent": [
       {
         "id": "sess_b4e84857-2245-4a22-aa89-c8dcb0712900",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-26T15:47:03.624Z",
+        "updatedAt": "2026-12-26T15:55:48.745Z",
         "createdAt": "2026-12-26T15:00:20.207Z",
-        "tokens": 0
+        "tokens": 150206292
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-26T15:46:10.914Z",
+        "status": "completed",
+        "updatedAt": "2026-12-26T15:49:30.075Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3120883323
+        "tokens": 3133517604
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -444,13 +444,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
-            "updatedAt": "2026-12-26T13:53:03Z"
+            "updatedAt": "2026-12-26T15:55:48Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T15:47:17.254Z",
+    "fetchedAt": "2026-12-26T15:57:17.652Z",
     "error": null
   },
   "runs": [
