@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T21:37:18.478Z",
+  "generatedAt": "2026-12-26T21:47:20.898Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 384,
     "todaySessions": 6,
-    "activeSessions": 2,
-    "todayTokens": 271354974,
-    "totalTokens": 21933193139,
+    "activeSessions": 1,
+    "todayTokens": 283264148,
+    "totalTokens": 21945102313,
     "recent": [
       {
         "id": "sess_c1e2e2ad-b6a1-4699-96c3-8aca2a347242",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-26T21:37:13.124Z",
+        "updatedAt": "2026-12-26T21:46:37.609Z",
         "createdAt": "2026-12-26T21:00:07.908Z",
         "tokens": 0
       },
@@ -22,10 +22,10 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-26T21:36:14.102Z",
+        "status": "completed",
+        "updatedAt": "2026-12-26T21:38:13.346Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3152038474
+        "tokens": 3163947648
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T21:37:18.478Z",
+    "fetchedAt": "2026-12-26T21:47:20.898Z",
     "error": null
   },
   "runs": [
