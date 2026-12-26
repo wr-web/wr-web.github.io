@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-26T09:27:16.371Z",
+  "generatedAt": "2026-12-26T09:37:18.903Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 373,
     "todaySessions": 13,
-    "activeSessions": 0,
-    "todayTokens": 825478905,
-    "totalTokens": 21241977630,
+    "activeSessions": 2,
+    "todayTokens": 831538912,
+    "totalTokens": 21248037637,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T09:37:12.171Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3054233017
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T09:16:48.991Z",
+        "status": "active",
+        "updatedAt": "2026-12-26T09:34:13.916Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1472222118
+        "tokens": 1478282125
       },
       {
         "id": "sess_d255e1b6-0fcd-4540-89d7-d55d31e90d4d",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-26T07:02:44.867Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 345246350
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T06:59:22.152Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3054233017
       },
       {
         "id": "sess_2354e92b-2e6b-4302-85d6-d4100b850d50",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T09:27:16.371Z",
+    "fetchedAt": "2026-12-26T09:37:18.903Z",
     "error": null
   },
   "runs": [
