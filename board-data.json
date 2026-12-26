@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T14:57:16.566Z",
+  "generatedAt": "2026-12-26T15:07:17.569Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 377,
-    "todaySessions": 17,
-    "activeSessions": 0,
+    "totalSessions": 378,
+    "todaySessions": 18,
+    "activeSessions": 1,
     "todayTokens": 1082498867,
     "totalTokens": 21498997592,
     "recent": [
+      {
+        "id": "sess_b4e84857-2245-4a22-aa89-c8dcb0712900",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T15:06:51.386Z",
+        "createdAt": "2026-12-26T15:00:20.207Z",
+        "tokens": 0
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-26T10:33:59.767Z",
         "createdAt": "2026-12-26T10:00:10.862Z",
         "tokens": 36003827
-      },
-      {
-        "id": "sess_subagent_agent_a6b8deab-75ca-4731-9f4a-1d66d963d876",
-        "title": "You are auditing D1-v4 training data consistency for Open...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T10:28:45.045Z",
-        "createdAt": "2026-12-26T10:00:11.052Z",
-        "tokens": 37606010
       }
     ]
   },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T14:57:16.566Z",
+    "fetchedAt": "2026-12-26T15:07:17.569Z",
     "error": null
   },
   "runs": [
