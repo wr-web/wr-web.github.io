@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T12:57:18.964Z",
+  "generatedAt": "2026-12-26T13:07:16.616Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 377,
     "todaySessions": 17,
-    "activeSessions": 1,
+    "activeSessions": 0,
     "todayTokens": 1054476227,
     "totalTokens": 21470974952,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_6f753b34-3d16-4764-ac7a-62a05065db32",
         "title": "配置局域网跨子网端口访问本地数据",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-26T12:55:42.646Z",
         "createdAt": "2026-12-25T09:04:20.149Z",
         "tokens": 14104973
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 2,
-          "conflict": 1,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -460,9 +460,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T12:57:18.964Z",
+    "fetchedAt": "2026-12-26T13:07:16.616Z",
     "error": null
   },
   "runs": [
