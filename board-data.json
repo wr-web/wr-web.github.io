@@ -1,21 +1,30 @@
 {
-  "generatedAt": "2026-12-26T18:27:17.243Z",
+  "generatedAt": "2026-12-26T18:37:19.528Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 383,
     "todaySessions": 5,
     "activeSessions": 5,
-    "todayTokens": 36011242,
-    "totalTokens": 21697849407,
+    "todayTokens": 45274176,
+    "totalTokens": 21707112341,
     "recent": [
       {
         "id": "sess_subagent_agent_1fc8e30c-004b-49ca-a492-d14070b86dc9",
         "title": "You are the metadata/text remediation agent for OpenSkydi...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T18:27:17.236Z",
+        "updatedAt": "2026-12-26T18:37:19.441Z",
         "createdAt": "2026-12-26T18:14:27.802Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_a3e753d0-d0ae-4b26-b26f-9d33a1772e3c",
+        "title": "You are the semantic/recovery remediation agent for OpenS...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:37:19.196Z",
+        "createdAt": "2026-12-26T18:14:27.991Z",
         "tokens": 0
       },
       {
@@ -23,26 +32,8 @@
         "title": "You are the visual/coordinate remediation agent for OpenS...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T18:27:15.972Z",
+        "updatedAt": "2026-12-26T18:37:18.514Z",
         "createdAt": "2026-12-26T18:14:27.902Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_30df272c-4934-4845-bd2b-e8ef694e20f2",
-        "title": "测试项目在桌面画花或球的能力",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T18:27:13.750Z",
-        "createdAt": "2026-12-26T18:17:32.799Z",
-        "tokens": 11138882
-      },
-      {
-        "id": "sess_subagent_agent_a3e753d0-d0ae-4b26-b26f-9d33a1772e3c",
-        "title": "You are the semantic/recovery remediation agent for OpenS...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T18:27:02.653Z",
-        "createdAt": "2026-12-26T18:14:27.991Z",
         "tokens": 0
       },
       {
@@ -50,18 +41,27 @@
         "title": "You are the isolation/provenance remediation agent for Op...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T18:26:30.176Z",
+        "updatedAt": "2026-12-26T18:37:12.924Z",
         "createdAt": "2026-12-26T18:14:28.240Z",
         "tokens": 0
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T18:36:49.195Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3133517604
+      },
+      {
+        "id": "sess_30df272c-4934-4845-bd2b-e8ef694e20f2",
+        "title": "测试项目在桌面画花或球的能力",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-26T18:17:01.608Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1565287992
+        "updatedAt": "2026-12-26T18:27:40.191Z",
+        "createdAt": "2026-12-26T18:17:32.799Z",
+        "tokens": 20401816
       }
     ]
   },
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1332,7 +1332,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T18:27:17.243Z",
+    "fetchedAt": "2026-12-26T18:37:19.528Z",
     "error": null
   },
   "runs": [
