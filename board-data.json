@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T09:37:18.903Z",
+  "generatedAt": "2026-12-26T09:47:16.232Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 373,
     "todaySessions": 13,
-    "activeSessions": 2,
+    "activeSessions": 1,
     "todayTokens": 831538912,
     "totalTokens": 21248037637,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-26T09:37:12.171Z",
+        "updatedAt": "2026-12-26T09:44:20.003Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3054233017
       },
@@ -22,7 +22,7 @@
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-26T09:34:13.916Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1478282125
@@ -123,17 +123,17 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
+    "total": 58,
     "projectCount": 36,
     "averageScore": 4,
     "scored": 18,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 18,
+        "total": 19,
         "scored": 18,
         "averageScore": 4,
-        "latestCreatedAt": "2026-12-25T19:28:49.000Z",
+        "latestCreatedAt": "2026-12-26T09:43:38.000Z",
         "counts": {
           "ready": 14,
           "waiting": 1,
@@ -142,7 +142,7 @@
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 2,
           "unknown": 0
         },
         "prs": [
@@ -462,13 +462,31 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
             "updatedAt": "2026-12-26T06:07:20Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 233357,
+            "title": "fix(control-ui): keep held chat history when reopening a busy chat",
+            "url": "https://github.com/openclaw/openclaw/pull/233357",
+            "score": 0,
+            "rating": "",
+            "ratingEmoji": "",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "",
+            "proof": "",
+            "createdAt": "2026-12-26T09:43:38Z",
+            "updatedAt": "2026-12-26T09:44:58Z"
           }
         ]
       },
@@ -1875,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T09:37:18.903Z",
+    "fetchedAt": "2026-12-26T09:47:16.232Z",
     "error": null
   },
   "runs": [
