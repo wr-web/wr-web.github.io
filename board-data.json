@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-26T03:27:16.018Z",
+  "generatedAt": "2026-12-26T03:37:15.621Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 372,
     "todaySessions": 12,
     "activeSessions": 3,
-    "todayTokens": 552021782,
-    "totalTokens": 20859729330,
+    "todayTokens": 554542752,
+    "totalTokens": 20862250300,
     "recent": [
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-26T03:36:32.097Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3020136969
+      },
       {
         "id": "sess_subagent_agent_ab5c4ff5-f9e0-45f0-b6f8-1127ed34b938",
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T03:27:10.541Z",
+        "updatedAt": "2026-12-26T03:36:16.122Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -23,7 +32,7 @@
         "title": "You own the Qwen4-35B-A3B S2a Skill LoRA SFT run end-to-e...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-26T03:27:07.473Z",
+        "updatedAt": "2026-12-26T03:34:58.596Z",
         "createdAt": "2026-12-24T16:27:01.589Z",
         "tokens": 232979560
       },
@@ -31,10 +40,10 @@
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-26T03:24:11.510Z",
+        "status": "completed",
+        "updatedAt": "2026-12-26T03:28:20.140Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1431642945
+        "tokens": 1434163915
       },
       {
         "id": "sess_2354e92b-2e6b-4302-85d6-d4100b850d50",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-26T03:02:54.395Z",
         "createdAt": "2026-12-26T03:00:02.340Z",
         "tokens": 3593796
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T00:43:49.290Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3020136969
       },
       {
         "id": "sess_fabbc703-ca72-44d1-9505-cde0702be67d",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,13 +462,13 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-24T19:23:44Z",
-            "updatedAt": "2026-12-26T03:00:15Z"
+            "updatedAt": "2026-12-26T03:37:00Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T03:27:16.018Z",
+    "fetchedAt": "2026-12-26T03:37:15.621Z",
     "error": null
   },
   "runs": [
