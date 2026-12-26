@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:57:18.872Z",
+  "generatedAt": "2026-12-26T05:07:18.215Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "You are the independent read-only monitor for the Qwen4-3...",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-26T04:50:02.717Z",
+        "updatedAt": "2026-12-26T05:00:11.012Z",
         "createdAt": "2026-12-24T16:32:34.049Z",
         "tokens": 333766171
       },
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T04:57:18.872Z",
+    "fetchedAt": "2026-12-26T05:07:18.215Z",
     "error": null
   },
   "runs": [
