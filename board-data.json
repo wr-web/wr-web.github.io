@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T15:37:29.326Z",
+  "generatedAt": "2026-12-27T15:47:26.729Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 387,
     "todaySessions": 9,
     "activeSessions": 2,
-    "todayTokens": 926701980,
-    "totalTokens": 22588540145,
+    "todayTokens": 939074980,
+    "totalTokens": 22600913145,
     "recent": [
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T15:37:23.141Z",
+        "updatedAt": "2026-12-27T15:44:22.445Z",
         "createdAt": "2026-12-27T15:00:15.138Z",
         "tokens": 0
       },
@@ -23,9 +23,9 @@
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T15:35:56.421Z",
+        "updatedAt": "2026-12-27T15:44:16.028Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3344688748
+        "tokens": 3357061748
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,13 +372,13 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-27T07:07:01Z",
-            "updatedAt": "2026-12-27T13:02:58Z"
+            "updatedAt": "2026-12-27T15:44:24Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T15:37:29.326Z",
+    "fetchedAt": "2026-12-27T15:47:26.729Z",
     "error": null
   },
   "runs": [
