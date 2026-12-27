@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-27T07:07:23.682Z",
+  "generatedAt": "2026-12-27T07:17:27.875Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 385,
     "todaySessions": 7,
-    "activeSessions": 1,
+    "activeSessions": 2,
     "todayTokens": 594911689,
     "totalTokens": 22256749854,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-27T07:17:27.659Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1653449286
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T07:07:22.580Z",
+        "updatedAt": "2026-12-27T07:16:36.592Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3184488132
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-27T06:45:19.722Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1653449286
       },
       {
         "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -501,10 +501,10 @@
             "mergeable": "clean",
             "review": "",
             "draft": false,
-            "priority": "",
+            "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-27T07:07:01Z",
-            "updatedAt": "2026-12-27T07:07:16Z"
+            "updatedAt": "2026-12-27T07:08:17Z"
           }
         ]
       },
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T07:07:23.682Z",
+    "fetchedAt": "2026-12-27T07:17:27.875Z",
     "error": null
   },
   "runs": [
