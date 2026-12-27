@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:47:25.690Z",
+  "generatedAt": "2026-12-27T18:57:26.971Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -328,6 +328,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 194939,
+            "title": "fix(agents): refresh provider catalogs only for the published owners",
+            "url": "https://github.com/openclaw/openclaw/pull/194939",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P1",
+            "proof": "sufficient",
+            "createdAt": "2026-11-08T01:54:13Z",
+            "updatedAt": "2026-12-27T18:52:32Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 233936,
             "title": "fix(memory): search native providers in Control UI memories",
             "url": "https://github.com/openclaw/openclaw/pull/233936",
@@ -343,24 +361,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-27T07:07:01Z",
             "updatedAt": "2026-12-27T16:10:23Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 194939,
-            "title": "fix(agents): refresh provider catalogs only for the published owners",
-            "url": "https://github.com/openclaw/openclaw/pull/194939",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "waiting",
-            "statusText": "⏳ waiting on maintainer",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P1",
-            "proof": "sufficient",
-            "createdAt": "2026-11-08T01:54:13Z",
-            "updatedAt": "2026-12-21T14:57:23Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T18:47:25.690Z",
+    "fetchedAt": "2026-12-27T18:57:26.971Z",
     "error": null
   },
   "runs": [
