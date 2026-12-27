@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:07:18.445Z",
+  "generatedAt": "2026-12-27T03:17:19.171Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T03:02:38.365Z",
+        "updatedAt": "2026-12-27T03:17:00.907Z",
         "createdAt": "2026-12-27T03:00:16.358Z",
         "tokens": 0
       },
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T03:07:18.445Z",
+    "fetchedAt": "2026-12-27T03:17:19.171Z",
     "error": null
   },
   "runs": [
