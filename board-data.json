@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T03:37:17.719Z",
+  "generatedAt": "2026-12-27T03:47:21.499Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 385,
     "todaySessions": 7,
-    "activeSessions": 2,
-    "todayTokens": 408962040,
-    "totalTokens": 22070800205,
+    "activeSessions": 1,
+    "todayTokens": 419740823,
+    "totalTokens": 22081578988,
     "recent": [
       {
         "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T03:36:59.179Z",
+        "updatedAt": "2026-12-27T03:43:22.643Z",
         "createdAt": "2026-12-27T03:00:16.358Z",
         "tokens": 0
       },
@@ -22,10 +22,10 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "active",
-        "updatedAt": "2026-12-27T03:36:08.108Z",
+        "status": "completed",
+        "updatedAt": "2026-12-27T03:41:22.531Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3173709349
+        "tokens": 3184488132
       },
       {
         "id": "sess_c1e2e2ad-b6a1-4699-96c3-8aca2a347242",
@@ -378,7 +378,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
-            "updatedAt": "2026-12-26T23:50:29Z"
+            "updatedAt": "2026-12-27T03:43:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T03:37:17.719Z",
+    "fetchedAt": "2026-12-27T03:47:21.499Z",
     "error": null
   },
   "runs": [
