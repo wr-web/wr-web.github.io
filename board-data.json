@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T12:47:22.317Z",
+  "generatedAt": "2026-12-27T12:57:30.410Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 386,
     "todaySessions": 8,
     "activeSessions": 1,
-    "todayTokens": 872430070,
-    "totalTokens": 22534268235,
+    "todayTokens": 926701980,
+    "totalTokens": 22588540145,
     "recent": [
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T12:47:21.570Z",
+        "updatedAt": "2026-12-27T12:55:37.548Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3290416838
+        "tokens": 3344688748
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -378,7 +378,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-27T07:07:01Z",
-            "updatedAt": "2026-12-27T12:38:36Z"
+            "updatedAt": "2026-12-27T12:55:52Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T12:47:22.317Z",
+    "fetchedAt": "2026-12-27T12:57:30.410Z",
     "error": null
   },
   "runs": [
