@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:07:21.539Z",
+  "generatedAt": "2026-12-27T11:17:24.966Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-27T11:06:41.913Z",
+        "updatedAt": "2026-12-27T11:17:08.902Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1702370202
       },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T11:07:21.539Z",
+    "fetchedAt": "2026-12-27T11:17:24.966Z",
     "error": null
   },
   "runs": [
