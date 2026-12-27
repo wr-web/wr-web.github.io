@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:47:28.406Z",
+  "generatedAt": "2026-12-27T17:57:26.543Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-27T17:47:24.572Z",
+        "updatedAt": "2026-12-27T17:57:24.487Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
         "tokens": 20888842
       },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T17:47:28.406Z",
+    "fetchedAt": "2026-12-27T17:57:26.543Z",
     "error": null
   },
   "runs": [
