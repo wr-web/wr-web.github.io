@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-27T14:57:24.989Z",
+  "generatedAt": "2026-12-27T15:07:26.764Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 386,
-    "todaySessions": 8,
-    "activeSessions": 0,
+    "totalSessions": 387,
+    "todaySessions": 9,
+    "activeSessions": 1,
     "todayTokens": 926701980,
     "totalTokens": 22588540145,
     "recent": [
+      {
+        "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
+        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-27T15:05:15.930Z",
+        "createdAt": "2026-12-27T15:00:15.138Z",
+        "tokens": 0
+      },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-26T21:56:16.843Z",
         "createdAt": "2026-12-26T21:00:07.908Z",
         "tokens": 115936191
-      },
-      {
-        "id": "sess_subagent_agent_c77a58c4-a6cd-446b-9526-9358620ed46e",
-        "title": "You are the visual/coordinate remediation agent for OpenS...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-26T18:48:48.905Z",
-        "createdAt": "2026-12-26T18:14:27.902Z",
-        "tokens": 55213900
       }
     ]
   },
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T14:57:24.989Z",
+    "fetchedAt": "2026-12-27T15:07:26.764Z",
     "error": null
   },
   "runs": [
