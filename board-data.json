@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T04:37:21.237Z",
+  "generatedAt": "2026-12-27T04:47:19.429Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 385,
     "todaySessions": 7,
     "activeSessions": 0,
-    "todayTokens": 419740823,
-    "totalTokens": 22081578988,
+    "todayTokens": 534095039,
+    "totalTokens": 22195933204,
     "recent": [
       {
         "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
-        "status": "idle",
-        "updatedAt": "2026-12-27T04:30:44.959Z",
+        "status": "completed",
+        "updatedAt": "2026-12-27T04:38:29.760Z",
         "createdAt": "2026-12-27T03:00:16.358Z",
-        "tokens": 0
+        "tokens": 114354216
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -450,7 +450,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
-            "updatedAt": "2026-12-27T04:37:00Z"
+            "updatedAt": "2026-12-27T04:38:22Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T04:37:21.237Z",
+    "fetchedAt": "2026-12-27T04:47:19.429Z",
     "error": null
   },
   "runs": [
