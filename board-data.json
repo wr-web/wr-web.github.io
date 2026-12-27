@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-27T09:57:22.260Z",
+  "generatedAt": "2026-12-27T10:07:22.318Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 386,
     "todaySessions": 8,
-    "activeSessions": 1,
-    "todayTokens": 745580452,
-    "totalTokens": 22407418617,
+    "activeSessions": 2,
+    "todayTokens": 747667215,
+    "totalTokens": 22409505380,
     "recent": [
       {
         "id": "sess_cba0644c-cead-44c2-a1cd-7650506a5725",
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T09:55:49.064Z",
+        "updatedAt": "2026-12-27T10:07:14.372Z",
         "createdAt": "2026-12-27T09:00:05.991Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-27T10:06:33.485Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1700276106
       },
       {
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
@@ -26,15 +35,6 @@
         "updatedAt": "2026-12-27T09:37:57.365Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3290416838
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-27T09:06:20.869Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1698189343
       },
       {
         "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -378,7 +378,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-27T07:07:01Z",
-            "updatedAt": "2026-12-27T09:44:56Z"
+            "updatedAt": "2026-12-27T10:07:13Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -472,6 +472,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 214815,
+            "title": "fix(node): prune superseded node runtime releases after activation",
+            "url": "https://github.com/openclaw/openclaw/pull/214815",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-07T12:48:12Z",
+            "updatedAt": "2026-12-27T09:59:59Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -487,24 +505,6 @@
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
             "updatedAt": "2026-12-27T06:34:24Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214815,
-            "title": "fix(node): prune superseded node runtime releases after activation",
-            "url": "https://github.com/openclaw/openclaw/pull/214815",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-26T09:12:27Z"
           }
         ]
       },
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T09:57:22.260Z",
+    "fetchedAt": "2026-12-27T10:07:22.318Z",
     "error": null
   },
   "runs": [
