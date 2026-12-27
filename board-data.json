@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-27T17:17:26.082Z",
+  "generatedAt": "2026-12-27T17:27:29.396Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 387,
-    "todaySessions": 0,
-    "activeSessions": 0,
+    "totalSessions": 388,
+    "todaySessions": 1,
+    "activeSessions": 1,
     "todayTokens": 10048991,
     "totalTokens": 22707260506,
     "recent": [
+      {
+        "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
+        "title": "你可以帮我给我们的 CodeX 装一个插件。 hook 或者 Anything 让我们能够 在他的 Skydivi...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-27T17:26:54.868Z",
+        "createdAt": "2026-12-27T17:20:12.192Z",
+        "tokens": 0
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-27T04:38:29.760Z",
         "createdAt": "2026-12-27T03:00:16.358Z",
         "tokens": 114354216
-      },
-      {
-        "id": "sess_c1e2e2ad-b6a1-4699-96c3-8aca2a347242",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-26T21:56:16.843Z",
-        "createdAt": "2026-12-26T21:00:07.908Z",
-        "tokens": 115936191
       }
     ]
   },
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T17:17:26.082Z",
+    "fetchedAt": "2026-12-27T17:27:29.396Z",
     "error": null
   },
   "runs": [
