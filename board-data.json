@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-27T06:27:19.835Z",
+  "generatedAt": "2026-12-27T06:37:19.921Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 385,
     "todaySessions": 7,
-    "activeSessions": 1,
-    "todayTokens": 576780329,
-    "totalTokens": 22238618494,
+    "activeSessions": 2,
+    "todayTokens": 593103737,
+    "totalTokens": 22254941902,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-27T06:24:46.159Z",
+        "updatedAt": "2026-12-27T06:37:03.908Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1635317926
+        "tokens": 1651641334
+      },
+      {
+        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
+        "title": "openclaw issue 循环（每6小时）",
+        "directory": "opwnclaw",
+        "status": "active",
+        "updatedAt": "2026-12-27T06:36:20.588Z",
+        "createdAt": "2026-11-02T16:24:02.310Z",
+        "tokens": 3184488132
       },
       {
         "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
@@ -26,15 +35,6 @@
         "updatedAt": "2026-12-27T04:38:29.760Z",
         "createdAt": "2026-12-27T03:00:16.358Z",
         "tokens": 114354216
-      },
-      {
-        "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
-        "title": "openclaw issue 循环（每6小时）",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-27T03:41:22.531Z",
-        "createdAt": "2026-11-02T16:24:02.310Z",
-        "tokens": 3184488132
       },
       {
         "id": "sess_c1e2e2ad-b6a1-4699-96c3-8aca2a347242",
@@ -444,13 +444,31 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-26T09:43:38Z",
             "updatedAt": "2026-12-27T05:22:10Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 218127,
+            "title": "fix(telegram): let plugin button handlers format edited cards",
+            "url": "https://github.com/openclaw/openclaw/pull/218127",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-11T03:50:42Z",
+            "updatedAt": "2026-12-27T06:34:24Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -469,24 +487,6 @@
             "proof": "",
             "createdAt": "2026-12-07T12:48:12Z",
             "updatedAt": "2026-12-26T09:12:27Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 218127,
-            "title": "fix(telegram): let plugin button handlers format edited cards",
-            "url": "https://github.com/openclaw/openclaw/pull/218127",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-11T03:50:42Z",
-            "updatedAt": "2026-12-26T06:07:20Z"
           }
         ]
       },
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T06:27:19.835Z",
+    "fetchedAt": "2026-12-27T06:37:19.921Z",
     "error": null
   },
   "runs": [
