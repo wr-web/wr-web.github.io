@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:27:29.396Z",
+  "generatedAt": "2026-12-27T17:37:29.013Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "你可以帮我给我们的 CodeX 装一个插件。 hook 或者 Anything 让我们能够 在他的 Skydivi...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-27T17:26:54.868Z",
+        "updatedAt": "2026-12-27T17:36:35.415Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
         "tokens": 0
       },
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T17:27:29.396Z",
+    "fetchedAt": "2026-12-27T17:37:29.013Z",
     "error": null
   },
   "runs": [
