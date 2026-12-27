@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T17:57:26.543Z",
+  "generatedAt": "2026-12-27T18:07:29.260Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 30937833,
-    "totalTokens": 22728149348,
+    "activeSessions": 0,
+    "todayTokens": 46119278,
+    "totalTokens": 22743330793,
     "recent": [
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-27T17:57:24.487Z",
+        "status": "completed",
+        "updatedAt": "2026-12-27T17:59:24.121Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 20888842
+        "tokens": 36070287
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T17:57:26.543Z",
+    "fetchedAt": "2026-12-27T18:07:29.260Z",
     "error": null
   },
   "runs": [
