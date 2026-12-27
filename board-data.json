@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T15:27:25.765Z",
+  "generatedAt": "2026-12-27T15:37:29.326Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 387,
     "todaySessions": 9,
-    "activeSessions": 1,
+    "activeSessions": 2,
     "todayTokens": 926701980,
     "totalTokens": 22588540145,
     "recent": [
@@ -14,7 +14,7 @@
         "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
         "directory": "opwnclaw",
         "status": "active",
-        "updatedAt": "2026-12-27T15:27:25.206Z",
+        "updatedAt": "2026-12-27T15:37:23.141Z",
         "createdAt": "2026-12-27T15:00:15.138Z",
         "tokens": 0
       },
@@ -22,8 +22,8 @@
         "id": "sess_361d4fdf-ea11-4c0e-abb5-a84218f0e5c1",
         "title": "openclaw issue 循环（每6小时）",
         "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-27T12:55:37.548Z",
+        "status": "active",
+        "updatedAt": "2026-12-27T15:35:56.421Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3344688748
       },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T15:27:25.765Z",
+    "fetchedAt": "2026-12-27T15:37:29.326Z",
     "error": null
   },
   "runs": [
