@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T13:47:36.204Z",
+  "generatedAt": "2026-12-28T13:57:36.805Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 2,
-    "todayTokens": 154211985,
-    "totalTokens": 22851423500,
+    "activeSessions": 1,
+    "todayTokens": 178327624,
+    "totalTokens": 22875539139,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T13:47:18.788Z",
+        "updatedAt": "2026-12-28T13:57:28.355Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1739309677
+        "tokens": 1755343743
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-28T13:44:11.705Z",
+        "status": "completed",
+        "updatedAt": "2026-12-28T13:52:20.038Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 144162994
+        "tokens": 152244567
       },
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T13:47:36.204Z",
+    "fetchedAt": "2026-12-28T13:57:36.805Z",
     "error": null
   },
   "runs": [
