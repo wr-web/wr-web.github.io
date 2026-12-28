@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T20:57:35.468Z",
+  "generatedAt": "2026-12-28T21:07:36.197Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
-    "activeSessions": 2,
+    "activeSessions": 0,
     "todayTokens": 85195383,
     "totalTokens": 23067625064,
     "recent": [
@@ -13,7 +13,7 @@
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-28T20:55:57.269Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 1806526458
@@ -22,7 +22,7 @@
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
         "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-28T20:55:55.123Z",
         "createdAt": "2026-12-28T16:27:55.022Z",
         "tokens": 3442491
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T20:57:35.468Z",
+    "fetchedAt": "2026-12-28T21:07:36.197Z",
     "error": null
   },
   "runs": [
