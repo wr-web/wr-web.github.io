@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T20:47:37.910Z",
+  "generatedAt": "2026-12-28T20:57:35.468Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 84331474,
-    "totalTokens": 23066761155,
+    "activeSessions": 2,
+    "todayTokens": 85195383,
+    "totalTokens": 23067625064,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T19:55:53.638Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T20:55:57.269Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1805991913
+        "tokens": 1806526458
       },
       {
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
         "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T19:55:51.541Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T20:55:55.123Z",
         "createdAt": "2026-12-28T16:27:55.022Z",
-        "tokens": 3113127
+        "tokens": 3442491
       },
       {
         "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T20:47:37.910Z",
+    "fetchedAt": "2026-12-28T20:57:35.468Z",
     "error": null
   },
   "runs": [
