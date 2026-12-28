@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T13:17:34.005Z",
+  "generatedAt": "2026-12-28T13:27:33.698Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
     "activeSessions": 1,
-    "todayTokens": 96895681,
-    "totalTokens": 22794107196,
+    "todayTokens": 106438730,
+    "totalTokens": 22803650245,
     "recent": [
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T13:13:51.762Z",
+        "updatedAt": "2026-12-28T13:27:32.285Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 86846690
+        "tokens": 96389739
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -228,7 +228,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -318,7 +318,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T13:17:34.005Z",
+    "fetchedAt": "2026-12-28T13:27:33.698Z",
     "error": null
   },
   "runs": [
