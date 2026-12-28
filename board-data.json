@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T19:47:38.525Z",
+  "generatedAt": "2026-12-28T19:57:39.979Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 83473211,
-    "totalTokens": 23065902892,
+    "activeSessions": 2,
+    "todayTokens": 84331474,
+    "totalTokens": 23066761155,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T18:56:07.602Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T19:55:53.638Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1805458132
+        "tokens": 1805991913
       },
       {
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
         "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T18:56:05.851Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T19:55:51.541Z",
         "createdAt": "2026-12-28T16:27:55.022Z",
-        "tokens": 2788645
+        "tokens": 3113127
       },
       {
         "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T19:47:38.525Z",
+    "fetchedAt": "2026-12-28T19:57:39.979Z",
     "error": null
   },
   "runs": [
