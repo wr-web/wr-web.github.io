@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T15:27:36.887Z",
+  "generatedAt": "2026-12-28T15:37:34.383Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 0,
-    "todayTokens": 241134876,
-    "totalTokens": 22938346391,
+    "activeSessions": 2,
+    "todayTokens": 244360851,
+    "totalTokens": 22941572366,
     "recent": [
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T15:16:18.546Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1780980700
-      },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T15:09:18.036Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T15:37:33.581Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
         "tokens": 189414862
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-28T15:32:59.062Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1784206675
       },
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 13,
           "waiting": 1,
-          "needsProof": 5,
-          "conflict": 0,
+          "needsProof": 4,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T15:27:36.887Z",
+    "fetchedAt": "2026-12-28T15:37:34.383Z",
     "error": null
   },
   "runs": [
