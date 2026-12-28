@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:47:33.711Z",
+  "generatedAt": "2026-12-28T10:57:36.998Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -472,6 +472,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 214815,
+            "title": "fix(node): prune superseded node runtime releases after activation",
+            "url": "https://github.com/openclaw/openclaw/pull/214815",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-12-07T12:48:12Z",
+            "updatedAt": "2026-12-28T10:48:03Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 218127,
             "title": "fix(telegram): let plugin button handlers format edited cards",
             "url": "https://github.com/openclaw/openclaw/pull/218127",
@@ -487,24 +505,6 @@
             "proof": "",
             "createdAt": "2026-12-11T03:50:42Z",
             "updatedAt": "2026-12-28T09:09:37Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214815,
-            "title": "fix(node): prune superseded node runtime releases after activation",
-            "url": "https://github.com/openclaw/openclaw/pull/214815",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-07T12:48:12Z",
-            "updatedAt": "2026-12-27T09:59:59Z"
           }
         ]
       },
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1464,7 +1464,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T10:47:33.711Z",
+    "fetchedAt": "2026-12-28T10:57:36.998Z",
     "error": null
   },
   "runs": [
