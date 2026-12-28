@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-28T16:07:37.063Z",
+  "generatedAt": "2026-12-28T16:17:39.268Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 389,
     "todaySessions": 0,
-    "activeSessions": 3,
-    "todayTokens": 14726870,
-    "totalTokens": 22997156551,
+    "activeSessions": 0,
+    "todayTokens": 16536017,
+    "totalTokens": 22998965698,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-28T16:09:57.013Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1791948537
+      },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-28T16:06:57.587Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
         "tokens": 236423951
       },
       {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-28T16:05:55.126Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1790139390
-      },
-      {
         "id": "sess_9a38dfef-1b82-44bb-9af2-0235b232d658",
         "title": "核对绘图动作与动作块格式",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-28T16:03:34.716Z",
         "createdAt": "2026-12-28T15:58:58.817Z",
         "tokens": 2642381
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T16:07:37.063Z",
+    "fetchedAt": "2026-12-28T16:17:39.268Z",
     "error": null
   },
   "runs": [
