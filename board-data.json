@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-28T15:57:34.867Z",
+  "generatedAt": "2026-12-28T16:07:37.063Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 388,
-    "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 283159680,
-    "totalTokens": 22980371195,
+    "totalSessions": 389,
+    "todaySessions": 0,
+    "activeSessions": 3,
+    "todayTokens": 14726870,
+    "totalTokens": 22997156551,
     "recent": [
+      {
+        "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
+        "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-28T16:06:57.587Z",
+        "createdAt": "2026-12-27T17:20:12.192Z",
+        "tokens": 236423951
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T15:56:51.936Z",
+        "updatedAt": "2026-12-28T16:05:55.126Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1788810747
+        "tokens": 1790139390
       },
       {
-        "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
-        "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
+        "id": "sess_9a38dfef-1b82-44bb-9af2-0235b232d658",
+        "title": "核对绘图动作与动作块格式",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T15:49:51.803Z",
-        "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 223609619
+        "status": "active",
+        "updatedAt": "2026-12-28T16:03:34.716Z",
+        "createdAt": "2026-12-28T15:58:58.817Z",
+        "tokens": 2642381
       },
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-27T10:16:05.924Z",
         "createdAt": "2026-12-27T09:00:05.991Z",
         "tokens": 95778275
-      },
-      {
-        "id": "sess_d759be45-d7e0-41b1-9a3e-d2eaff44d2a2",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-27T04:38:29.760Z",
-        "createdAt": "2026-12-27T03:00:16.358Z",
-        "tokens": 114354216
       }
     ]
   },
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T15:57:34.867Z",
+    "fetchedAt": "2026-12-28T16:07:37.063Z",
     "error": null
   },
   "runs": [
