@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:37:35.960Z",
+  "generatedAt": "2026-12-28T17:47:38.994Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "你是本次任务的**独立第三方标注员**。任务：对 OpenSkydive S2a pilot（305bab7b，1...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T17:37:10.149Z",
+        "updatedAt": "2026-12-28T17:47:35.236Z",
         "createdAt": "2026-12-28T17:27:39.602Z",
         "tokens": 0
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 13,
           "waiting": 1,
-          "needsProof": 4,
-          "conflict": 1,
+          "needsProof": 5,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T17:37:35.960Z",
+    "fetchedAt": "2026-12-28T17:47:38.994Z",
     "error": null
   },
   "runs": [
