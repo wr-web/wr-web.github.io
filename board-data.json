@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T10:07:38.097Z",
+  "generatedAt": "2026-12-28T10:17:35.806Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 0,
-    "todayTokens": 82988292,
-    "totalTokens": 22780199807,
+    "activeSessions": 1,
+    "todayTokens": 89816771,
+    "totalTokens": 22787028286,
     "recent": [
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T09:16:21.496Z",
+        "status": "active",
+        "updatedAt": "2026-12-28T10:14:01.540Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 72939301
+        "tokens": 79767780
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T10:07:38.097Z",
+    "fetchedAt": "2026-12-28T10:17:35.806Z",
     "error": null
   },
   "runs": [
