@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-28T16:27:37.578Z",
+  "generatedAt": "2026-12-28T16:37:39.995Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 389,
-    "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 23291570,
-    "totalTokens": 23005721251,
+    "totalSessions": 390,
+    "todaySessions": 1,
+    "activeSessions": 0,
+    "todayTokens": 26830545,
+    "totalTokens": 23009260226,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-28T16:27:34.965Z",
+        "status": "completed",
+        "updatedAt": "2026-12-28T16:29:17.459Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1798704090
+        "tokens": 1801780039
+      },
+      {
+        "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
+        "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-28T16:29:15.068Z",
+        "createdAt": "2026-12-28T16:27:55.022Z",
+        "tokens": 463026
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-27T15:44:16.028Z",
         "createdAt": "2026-11-02T16:24:02.310Z",
         "tokens": 3357061748
-      },
-      {
-        "id": "sess_cba0644c-cead-44c2-a1cd-7650506a5725",
-        "title": "openclaw PR 轮询 + ClawSweeper 评分改进（每6小时一轮）。 准备： - export P...",
-        "directory": "opwnclaw",
-        "status": "completed",
-        "updatedAt": "2026-12-27T10:16:05.924Z",
-        "createdAt": "2026-12-27T09:00:05.991Z",
-        "tokens": 95778275
       }
     ]
   },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 13,
           "waiting": 1,
-          "needsProof": 5,
-          "conflict": 0,
+          "needsProof": 4,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -426,7 +426,7 @@
             "ratingEmoji": "🦐",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T16:27:37.578Z",
+    "fetchedAt": "2026-12-28T16:37:39.995Z",
     "error": null
   },
   "runs": [
