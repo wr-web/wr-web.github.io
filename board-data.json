@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T13:37:34.589Z",
+  "generatedAt": "2026-12-28T13:47:36.204Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 133392111,
-    "totalTokens": 22830603626,
+    "activeSessions": 2,
+    "todayTokens": 154211985,
+    "totalTokens": 22851423500,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-28T13:47:18.788Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1739309677
+      },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T13:37:29.963Z",
+        "updatedAt": "2026-12-28T13:44:11.705Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 123343120
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-27T16:21:29.465Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1739309677
+        "tokens": 144162994
       },
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T13:37:34.589Z",
+    "fetchedAt": "2026-12-28T13:47:36.204Z",
     "error": null
   },
   "runs": [
