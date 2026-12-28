@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-28T17:47:38.994Z",
+  "generatedAt": "2026-12-28T17:57:38.802Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
     "activeSessions": 1,
-    "todayTokens": 31837856,
-    "totalTokens": 23014267537,
+    "todayTokens": 78191542,
+    "totalTokens": 23060621223,
     "recent": [
+      {
+        "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
+        "title": "迁移 GPT 会话标注资料到 peer",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-28T17:52:48.488Z",
+        "createdAt": "2026-12-28T17:14:48.720Z",
+        "tokens": 9516310
+      },
       {
         "id": "sess_subagent_agent_60589911-0f2e-4c4a-a4e6-eeacc224c6a8",
         "title": "你是本次任务的**独立第三方标注员**。任务：对 OpenSkydive S2a pilot（305bab7b，1...",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-28T17:47:35.236Z",
+        "status": "completed",
+        "updatedAt": "2026-12-28T17:49:19.585Z",
         "createdAt": "2026-12-28T17:27:39.602Z",
-        "tokens": 0
+        "tokens": 41122644
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-28T17:29:05.758Z",
         "createdAt": "2026-12-28T16:27:55.022Z",
         "tokens": 666664
-      },
-      {
-        "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
-        "title": "迁移 GPT 会话标注资料到 peer",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T17:27:42.314Z",
-        "createdAt": "2026-12-28T17:14:48.720Z",
-        "tokens": 4285268
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T17:47:38.994Z",
+    "fetchedAt": "2026-12-28T17:57:38.802Z",
     "error": null
   },
   "runs": [
