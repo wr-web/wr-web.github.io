@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T17:17:35.403Z",
+  "generatedAt": "2026-12-28T17:27:38.797Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 391,
     "todaySessions": 2,
     "activeSessions": 1,
-    "todayTokens": 26830545,
-    "totalTokens": 23009260226,
+    "todayTokens": 30090332,
+    "totalTokens": 23012520013,
     "recent": [
       {
         "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
-        "title": "gpt session 的 “标注文件以及对应的一些需要的一些图片、h5 什么的资料放好放到 peer” 还没做完...",
+        "title": "迁移 GPT 会话标注资料到 peer",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T17:17:29.038Z",
+        "updatedAt": "2026-12-28T17:27:20.222Z",
         "createdAt": "2026-12-28T17:14:48.720Z",
-        "tokens": 0
+        "tokens": 3259787
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T17:17:35.403Z",
+    "fetchedAt": "2026-12-28T17:27:38.797Z",
     "error": null
   },
   "runs": [
