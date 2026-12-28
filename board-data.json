@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T14:37:35.284Z",
+  "generatedAt": "2026-12-28T14:47:37.161Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 388,
     "todaySessions": 1,
-    "activeSessions": 1,
-    "todayTokens": 196688719,
-    "totalTokens": 22893900234,
+    "activeSessions": 2,
+    "todayTokens": 202300850,
+    "totalTokens": 22899512365,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-28T14:47:36.758Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1771923056
+      },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
         "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-28T14:37:28.503Z",
+        "updatedAt": "2026-12-28T14:45:44.075Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 155825030
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T14:13:06.160Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1770124375
+        "tokens": 159638480
       },
       {
         "id": "sess_f73dbe9b-8361-483a-bce5-5988dae41dfa",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 3,
-          "conflict": 1,
+          "needsProof": 4,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T14:37:35.284Z",
+    "fetchedAt": "2026-12-28T14:47:37.161Z",
     "error": null
   },
   "runs": [
