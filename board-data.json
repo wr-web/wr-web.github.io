@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-29T02:37:41.832Z",
+  "generatedAt": "2026-12-29T02:47:40.038Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 392,
-    "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 105294525,
-    "totalTokens": 23087724206,
+    "totalSessions": 393,
+    "todaySessions": 4,
+    "activeSessions": 2,
+    "todayTokens": 115575207,
+    "totalTokens": 23098004888,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-29T02:18:33.034Z",
+        "status": "active",
+        "updatedAt": "2026-12-29T02:47:01.003Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1824904904
+        "tokens": 1834466373
+      },
+      {
+        "id": "sess_subagent_agent_61aa53db-bb15-4b3c-bb71-d23a6dcf9825",
+        "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T02:46:58.980Z",
+        "createdAt": "2026-12-29T02:39:57.098Z",
+        "tokens": 719213
       },
       {
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-28T16:06:57.587Z",
         "createdAt": "2026-12-27T17:20:12.192Z",
         "tokens": 236423951
-      },
-      {
-        "id": "sess_9a38dfef-1b82-44bb-9af2-0235b232d658",
-        "title": "核对绘图动作与动作块格式",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T16:03:34.716Z",
-        "createdAt": "2026-12-28T15:58:58.817Z",
-        "tokens": 2642381
       }
     ]
   },
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T02:37:41.832Z",
+    "fetchedAt": "2026-12-29T02:47:40.038Z",
     "error": null
   },
   "runs": [
