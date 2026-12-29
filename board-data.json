@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-29T04:17:38.207Z",
+  "generatedAt": "2026-12-29T04:27:41.129Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 393,
-    "todaySessions": 4,
-    "activeSessions": 0,
-    "todayTokens": 131230400,
-    "totalTokens": 23113660081,
+    "totalSessions": 394,
+    "todaySessions": 5,
+    "activeSessions": 2,
+    "todayTokens": 134453063,
+    "totalTokens": 23116882744,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-29T03:51:53.791Z",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:27:33.786Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1850121566
+        "tokens": 1853344229
+      },
+      {
+        "id": "sess_subagent_agent_e1f522ff-fda9-482e-9075-92d84e45ae00",
+        "title": "You are continuously monitoring a live GPU training run. ...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:27:31.789Z",
+        "createdAt": "2026-12-29T04:27:08.355Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_61aa53db-bb15-4b3c-bb71-d23a6dcf9825",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-28T17:49:19.585Z",
         "createdAt": "2026-12-28T17:27:39.602Z",
         "tokens": 41122644
-      },
-      {
-        "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
-        "title": "为 CodeX 插件挂钩 SkyDive 行动轨迹",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T16:06:57.587Z",
-        "createdAt": "2026-12-27T17:20:12.192Z",
-        "tokens": 236423951
       }
     ]
   },
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T04:17:38.207Z",
+    "fetchedAt": "2026-12-29T04:27:41.129Z",
     "error": null
   },
   "runs": [
