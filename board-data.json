@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T14:38:01.568Z",
+  "generatedAt": "2026-12-29T14:48:02.561Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 8,
-    "activeSessions": 1,
-    "todayTokens": 249961537,
-    "totalTokens": 23232391218,
+    "activeSessions": 0,
+    "todayTokens": 357630995,
+    "totalTokens": 23340060676,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-29T14:37:57.962Z",
+        "status": "completed",
+        "updatedAt": "2026-12-29T14:40:24.530Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1897984774
+        "tokens": 2005654232
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T14:38:01.568Z",
+    "fetchedAt": "2026-12-29T14:48:02.561Z",
     "error": null
   },
   "runs": [
