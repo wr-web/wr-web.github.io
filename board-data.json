@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-29T07:17:43.245Z",
+  "generatedAt": "2026-12-29T07:27:44.944Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 8,
-    "activeSessions": 0,
-    "todayTokens": 215997900,
-    "totalTokens": 23198427581,
+    "activeSessions": 1,
+    "todayTokens": 220409227,
+    "totalTokens": 23202838908,
     "recent": [
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T07:24:59.975Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1875422842
+      },
       {
         "id": "sess_subagent_agent_e0d1e5aa-0c48-4df8-acc9-739ea1b32278",
         "title": "用户希望：在 Linux InstaBox 沙箱里不只是做简单笔画，还要能做“比较复杂的事情”——找网上可合法复刻...",
@@ -35,15 +44,6 @@
         "updatedAt": "2026-12-29T04:59:47.596Z",
         "createdAt": "2026-12-29T04:36:08.574Z",
         "tokens": 44930307
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-29T04:57:15.332Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1871011515
       },
       {
         "id": "sess_subagent_agent_76d36514-80ef-4722-a268-b16008ba40f3",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T07:17:43.245Z",
+    "fetchedAt": "2026-12-29T07:27:44.944Z",
     "error": null
   },
   "runs": [
