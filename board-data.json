@@ -1,21 +1,30 @@
 {
-  "generatedAt": "2026-12-29T04:37:39.714Z",
+  "generatedAt": "2026-12-29T04:47:42.854Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 395,
-    "todaySessions": 6,
-    "activeSessions": 3,
-    "todayTokens": 140148065,
-    "totalTokens": 23122577746,
+    "totalSessions": 397,
+    "todaySessions": 8,
+    "activeSessions": 5,
+    "todayTokens": 148657491,
+    "totalTokens": 23131087172,
     "recent": [
       {
-        "id": "sess_subagent_agent_e1f522ff-fda9-482e-9075-92d84e45ae00",
-        "title": "You are continuously monitoring a live GPU training run. ...",
+        "id": "sess_subagent_agent_76d36514-80ef-4722-a268-b16008ba40f3",
+        "title": "用户问：能否用 InstaBox 在 Linux 上安装对应软件（Krita/Inkscape 等）并真实采集可训...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T04:37:39.263Z",
-        "createdAt": "2026-12-29T04:27:08.355Z",
+        "updatedAt": "2026-12-29T04:47:41.705Z",
+        "createdAt": "2026-12-29T04:41:24.155Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_subagent_agent_e0d1e5aa-0c48-4df8-acc9-739ea1b32278",
+        "title": "用户希望：在 Linux InstaBox 沙箱里不只是做简单笔画，还要能做“比较复杂的事情”——找网上可合法复刻...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:47:39.805Z",
+        "createdAt": "2026-12-29T04:45:34.583Z",
         "tokens": 0
       },
       {
@@ -23,7 +32,7 @@
         "title": "帮我用本地电脑桌面上的bilibili一个软件，去下载b站的视频，下载几个实况，杀戮尖塔、第一、第三人称独立游戏如...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T04:37:10.972Z",
+        "updatedAt": "2026-12-29T04:47:39.105Z",
         "createdAt": "2026-12-29T04:36:08.574Z",
         "tokens": 0
       },
@@ -32,9 +41,18 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T04:33:13.740Z",
+        "updatedAt": "2026-12-29T04:47:19.206Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1859039231
+        "tokens": 1867548657
+      },
+      {
+        "id": "sess_subagent_agent_e1f522ff-fda9-482e-9075-92d84e45ae00",
+        "title": "You are continuously monitoring a live GPU training run. ...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:46:44.359Z",
+        "createdAt": "2026-12-29T04:27:08.355Z",
+        "tokens": 0
       },
       {
         "id": "sess_subagent_agent_61aa53db-bb15-4b3c-bb71-d23a6dcf9825",
@@ -44,24 +62,6 @@
         "updatedAt": "2026-12-29T02:46:58.980Z",
         "createdAt": "2026-12-29T02:39:57.098Z",
         "tokens": 719213
-      },
-      {
-        "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
-        "title": "You are monitoring a live GPU training run. READ-ONLY mon...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T21:19:41.735Z",
-        "createdAt": "2026-12-28T16:27:55.022Z",
-        "tokens": 5163187
-      },
-      {
-        "id": "sess_aaf644b6-5f5a-470c-88ba-1ad9241c1798",
-        "title": "迁移 GPT 会话标注资料到 peer",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T17:52:48.488Z",
-        "createdAt": "2026-12-28T17:14:48.720Z",
-        "tokens": 9516310
       }
     ]
   },
@@ -135,10 +135,10 @@
         "averageScore": 3.8,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 13,
+          "ready": 12,
           "waiting": 2,
           "needsProof": 4,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -244,9 +244,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T04:37:39.714Z",
+    "fetchedAt": "2026-12-29T04:47:42.854Z",
     "error": null
   },
   "runs": [
