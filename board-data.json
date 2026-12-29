@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:28:03.544Z",
+  "generatedAt": "2026-12-29T16:38:03.210Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T16:27:54.931Z",
+        "updatedAt": "2026-12-29T16:37:46.864Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 2070439442
       },
@@ -328,6 +328,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 218545,
+            "title": "fix(bedrock): retry transient IMDS credential failures",
+            "url": "https://github.com/openclaw/openclaw/pull/218545",
+            "score": 4,
+            "rating": "platinum hermit",
+            "ratingEmoji": "🐚",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-11T18:47:36Z",
+            "updatedAt": "2026-12-29T16:35:54Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 194939,
             "title": "fix(agents): refresh provider catalogs only for the published owners",
             "url": "https://github.com/openclaw/openclaw/pull/194939",
@@ -361,24 +379,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-27T07:07:01Z",
             "updatedAt": "2026-12-27T16:10:23Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 218545,
-            "title": "fix(bedrock): retry transient IMDS credential failures",
-            "url": "https://github.com/openclaw/openclaw/pull/218545",
-            "score": 4,
-            "rating": "platinum hermit",
-            "ratingEmoji": "🐚",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-11T18:47:36Z",
-            "updatedAt": "2026-12-14T21:52:20Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T16:28:03.544Z",
+    "fetchedAt": "2026-12-29T16:38:03.210Z",
     "error": null
   },
   "runs": [
