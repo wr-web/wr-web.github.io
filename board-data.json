@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T16:38:03.210Z",
+  "generatedAt": "2026-12-29T16:48:02.357Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 0,
-    "totalTokens": 23404845886,
+    "activeSessions": 0,
+    "todayTokens": 13660060,
+    "totalTokens": 23418505946,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-29T16:37:46.864Z",
+        "status": "completed",
+        "updatedAt": "2026-12-29T16:39:28.828Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2070439442
+        "tokens": 2084099502
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -135,10 +135,10 @@
         "averageScore": 3.85,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 14,
+          "ready": 13,
           "waiting": 1,
           "needsProof": 4,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -192,7 +192,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -262,9 +262,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T16:38:03.210Z",
+    "fetchedAt": "2026-12-29T16:48:02.357Z",
     "error": null
   },
   "runs": [
