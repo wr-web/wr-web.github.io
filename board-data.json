@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:38:00.314Z",
+  "generatedAt": "2026-12-29T22:48:03.013Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1464,7 +1464,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T22:38:00.314Z",
+    "fetchedAt": "2026-12-29T22:48:03.013Z",
     "error": null
   },
   "runs": [
