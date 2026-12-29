@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-29T04:27:41.129Z",
+  "generatedAt": "2026-12-29T04:37:39.714Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 394,
-    "todaySessions": 5,
-    "activeSessions": 2,
-    "todayTokens": 134453063,
-    "totalTokens": 23116882744,
+    "totalSessions": 395,
+    "todaySessions": 6,
+    "activeSessions": 3,
+    "todayTokens": 140148065,
+    "totalTokens": 23122577746,
     "recent": [
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-29T04:27:33.786Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1853344229
-      },
       {
         "id": "sess_subagent_agent_e1f522ff-fda9-482e-9075-92d84e45ae00",
         "title": "You are continuously monitoring a live GPU training run. ...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T04:27:31.789Z",
+        "updatedAt": "2026-12-29T04:37:39.263Z",
         "createdAt": "2026-12-29T04:27:08.355Z",
         "tokens": 0
+      },
+      {
+        "id": "sess_2693bdca-6606-4a72-98ab-472303a65e87",
+        "title": "帮我用本地电脑桌面上的bilibili一个软件，去下载b站的视频，下载几个实况，杀戮尖塔、第一、第三人称独立游戏如...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:37:10.972Z",
+        "createdAt": "2026-12-29T04:36:08.574Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-29T04:33:13.740Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 1859039231
       },
       {
         "id": "sess_subagent_agent_61aa53db-bb15-4b3c-bb71-d23a6dcf9825",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-28T17:52:48.488Z",
         "createdAt": "2026-12-28T17:14:48.720Z",
         "tokens": 9516310
-      },
-      {
-        "id": "sess_subagent_agent_60589911-0f2e-4c4a-a4e6-eeacc224c6a8",
-        "title": "你是本次任务的**独立第三方标注员**。任务：对 OpenSkydive S2a pilot（305bab7b，1...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T17:49:19.585Z",
-        "createdAt": "2026-12-28T17:27:39.602Z",
-        "tokens": 41122644
       }
     ]
   },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🦐",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T04:27:41.129Z",
+    "fetchedAt": "2026-12-29T04:37:39.714Z",
     "error": null
   },
   "runs": [
