@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T01:57:39.187Z",
+  "generatedAt": "2026-12-29T02:07:37.351Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
     "activeSessions": 1,
-    "todayTokens": 97073350,
-    "totalTokens": 23079503031,
+    "todayTokens": 97740743,
+    "totalTokens": 23080170424,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-29T01:54:41.129Z",
+        "updatedAt": "2026-12-29T02:07:32.517Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1816683729
+        "tokens": 1817351122
       },
       {
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1464,7 +1464,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T01:57:39.187Z",
+    "fetchedAt": "2026-12-29T02:07:37.351Z",
     "error": null
   },
   "runs": [
