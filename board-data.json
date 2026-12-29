@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T01:47:36.981Z",
+  "generatedAt": "2026-12-29T01:57:39.187Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 392,
     "todaySessions": 3,
-    "activeSessions": 0,
-    "todayTokens": 87999459,
-    "totalTokens": 23070429140,
+    "activeSessions": 1,
+    "todayTokens": 97073350,
+    "totalTokens": 23079503031,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-28T21:20:00.857Z",
+        "status": "active",
+        "updatedAt": "2026-12-29T01:54:41.129Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1807609838
+        "tokens": 1816683729
       },
       {
         "id": "sess_subagent_agent_061e27ca-9df8-41ff-84c5-cdd2ddc55af0",
@@ -136,9 +136,9 @@
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
           "ready": 13,
-          "waiting": 1,
+          "waiting": 2,
           "needsProof": 4,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -316,9 +316,9 @@
             "score": 4,
             "rating": "platinum hermit",
             "ratingEmoji": "🐚",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "waiting",
+            "statusText": "⏳ waiting on maintainer",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T01:47:36.981Z",
+    "fetchedAt": "2026-12-29T01:57:39.187Z",
     "error": null
   },
   "runs": [
