@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T13:38:02.826Z",
+  "generatedAt": "2026-12-29T13:48:00.209Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 8,
     "activeSessions": 0,
-    "todayTokens": 239151515,
-    "totalTokens": 23221581196,
+    "todayTokens": 240982637,
+    "totalTokens": 23223412318,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-29T12:01:24.747Z",
+        "updatedAt": "2026-12-29T13:41:46.666Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 1894165130
+        "tokens": 1895996252
       },
       {
         "id": "sess_subagent_agent_e0d1e5aa-0c48-4df8-acc9-739ea1b32278",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 14,
           "waiting": 1,
-          "needsProof": 3,
-          "conflict": 1,
+          "needsProof": 4,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -462,7 +462,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -478,9 +478,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T13:38:02.826Z",
+    "fetchedAt": "2026-12-29T13:48:00.209Z",
     "error": null
   },
   "runs": [
