@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-30T19:08:05.283Z",
+  "generatedAt": "2026-12-30T19:18:04.303Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 405,
     "todaySessions": 6,
-    "activeSessions": 3,
-    "todayTokens": 300261951,
-    "totalTokens": 24484854925,
+    "activeSessions": 2,
+    "todayTokens": 366596671,
+    "totalTokens": 24551189645,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T19:08:04.090Z",
+        "updatedAt": "2026-12-30T19:18:03.428Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2933559761
+        "tokens": 2978548504
       },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T19:07:44.395Z",
+        "updatedAt": "2026-12-30T19:16:43.018Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 41298905
+        "tokens": 62644882
       },
       {
         "id": "sess_04c0233e-2a0f-4f78-a43b-619338bda4b9",
         "title": "Selection side chat",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-30T19:05:53.274Z",
         "createdAt": "2026-12-30T18:49:38.505Z",
         "tokens": 12287219
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +688,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +704,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T19:08:05.283Z",
+    "fetchedAt": "2026-12-30T19:18:04.303Z",
     "error": null
   },
   "runs": [
