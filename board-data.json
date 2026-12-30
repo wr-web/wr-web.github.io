@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:48:04.604Z",
+  "generatedAt": "2026-12-30T23:58:04.180Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 57,
+    "total": 56,
     "projectCount": 36,
-    "averageScore": 3.65,
-    "scored": 17,
+    "averageScore": 3.56,
+    "scored": 16,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 18,
-        "scored": 17,
-        "averageScore": 3.65,
+        "total": 17,
+        "scored": 16,
+        "averageScore": 3.56,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 11,
+          "ready": 10,
           "waiting": 2,
           "needsProof": 3,
           "conflict": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 232471,
-            "title": "fix(text): stop holding bracket candidates ended by another '<'",
-            "url": "https://github.com/openclaw/openclaw/pull/232471",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-25T03:46:20Z",
-            "updatedAt": "2026-12-30T23:36:19Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 232988,
@@ -426,7 +408,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -670,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -686,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1875,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T23:48:04.604Z",
+    "fetchedAt": "2026-12-30T23:58:04.180Z",
     "error": null
   },
   "runs": [
