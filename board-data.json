@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-30T17:48:07.961Z",
+  "generatedAt": "2026-12-30T17:58:06.230Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 402,
     "todaySessions": 3,
-    "activeSessions": 3,
-    "todayTokens": 146381427,
-    "totalTokens": 24330974401,
+    "activeSessions": 2,
+    "todayTokens": 177034145,
+    "totalTokens": 24361627119,
     "recent": [
       {
-        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
-        "title": "排查 ink pen 框架的网关与核对异常",
+        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
+        "title": "我们之前有没有评估过多模大模型 ds flash 1214 few shot，对比我们的模型在评测/canary上...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T17:47:50.853Z",
-        "createdAt": "2026-12-30T17:16:20.134Z",
-        "tokens": 21640651
+        "updatedAt": "2026-12-30T17:58:05.799Z",
+        "createdAt": "2026-12-30T17:42:19.639Z",
+        "tokens": 0
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T17:47:08.708Z",
+        "updatedAt": "2026-12-30T17:53:22.977Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2866890462
+        "tokens": 2883848319
       },
       {
-        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
-        "title": "我们之前有没有评估过多模大模型 ds flash 1214 few shot，对比我们的模型在评测/canary上...",
+        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
+        "title": "排查 ink pen 框架的网关与核对异常",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-30T17:46:25.797Z",
-        "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 0
+        "status": "completed",
+        "updatedAt": "2026-12-30T17:52:32.769Z",
+        "createdAt": "2026-12-30T17:16:20.134Z",
+        "tokens": 35335512
       },
       {
         "id": "sess_01c1e949-c35c-41fa-bce1-8dad9e54efc2",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -536,7 +536,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -554,7 +554,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T17:48:07.961Z",
+    "fetchedAt": "2026-12-30T17:58:06.230Z",
     "error": null
   },
   "runs": [
