@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:18:04.289Z",
+  "generatedAt": "2026-12-30T23:28:06.912Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 58,
+    "total": 57,
     "projectCount": 36,
-    "averageScore": 3.72,
-    "scored": 18,
+    "averageScore": 3.65,
+    "scored": 17,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 19,
-        "scored": 18,
-        "averageScore": 3.72,
+        "total": 18,
+        "scored": 17,
+        "averageScore": 3.65,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 11,
           "waiting": 2,
           "needsProof": 3,
           "conflict": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 193808,
-            "title": "fix(infra): resolve the Windows system encoding probe under SystemRoot",
-            "url": "https://github.com/openclaw/openclaw/pull/193808",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-05T23:54:10Z",
-            "updatedAt": "2026-12-30T22:47:38Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 232988,
@@ -444,7 +426,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -688,11 +670,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -704,9 +686,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1893,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T23:18:04.289Z",
+    "fetchedAt": "2026-12-30T23:28:06.912Z",
     "error": null
   },
   "runs": [
