@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:28:06.912Z",
+  "generatedAt": "2026-12-30T23:38:06.160Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -148,6 +148,24 @@
         "prs": [
           {
             "repo": "openclaw/openclaw",
+            "number": 232471,
+            "title": "fix(text): stop holding bracket candidates ended by another '<'",
+            "url": "https://github.com/openclaw/openclaw/pull/232471",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-25T03:46:20Z",
+            "updatedAt": "2026-12-30T23:36:19Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 232988,
             "title": "fix(gateway): pace startup metadata retries with a 500 ms floor",
             "url": "https://github.com/openclaw/openclaw/pull/232988",
@@ -163,24 +181,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-25T19:28:49Z",
             "updatedAt": "2026-12-26T00:42:51Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 232471,
-            "title": "fix(text): stop holding bracket candidates ended by another '<'",
-            "url": "https://github.com/openclaw/openclaw/pull/232471",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-25T03:46:20Z",
-            "updatedAt": "2026-12-25T06:46:28Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1875,7 +1875,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T23:28:06.912Z",
+    "fetchedAt": "2026-12-30T23:38:06.160Z",
     "error": null
   },
   "runs": [
