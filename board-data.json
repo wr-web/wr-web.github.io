@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:08:07.818Z",
+  "generatedAt": "2026-12-30T22:18:06.651Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -148,6 +148,24 @@
         "prs": [
           {
             "repo": "openclaw/openclaw",
+            "number": 193808,
+            "title": "fix(infra): resolve the Windows system encoding probe under SystemRoot",
+            "url": "https://github.com/openclaw/openclaw/pull/193808",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-11-05T23:54:10Z",
+            "updatedAt": "2026-12-30T22:10:39Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 232988,
             "title": "fix(gateway): pace startup metadata retries with a 500 ms floor",
             "url": "https://github.com/openclaw/openclaw/pull/232988",
@@ -174,7 +192,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -271,24 +289,6 @@
             "proof": "sufficient",
             "createdAt": "2026-12-06T19:36:06Z",
             "updatedAt": "2026-12-07T20:30:49Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 193808,
-            "title": "fix(infra): resolve the Windows system encoding probe under SystemRoot",
-            "url": "https://github.com/openclaw/openclaw/pull/193808",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-05T23:54:10Z",
-            "updatedAt": "2026-11-06T16:07:01Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -426,13 +426,13 @@
             "ratingEmoji": "🧂",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-11-02T13:21:37Z",
-            "updatedAt": "2026-12-29T21:35:16Z"
+            "updatedAt": "2026-12-30T22:16:40Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -444,7 +444,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T22:08:07.818Z",
+    "fetchedAt": "2026-12-30T22:18:06.651Z",
     "error": null
   },
   "runs": [
