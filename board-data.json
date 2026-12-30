@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-30T19:58:06.737Z",
+  "generatedAt": "2026-12-30T20:08:06.896Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 406,
     "todaySessions": 7,
-    "activeSessions": 0,
-    "todayTokens": 419466336,
-    "totalTokens": 24604059310,
+    "activeSessions": 1,
+    "todayTokens": 424906839,
+    "totalTokens": 24609499813,
     "recent": [
+      {
+        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
+        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T20:05:29.501Z",
+        "createdAt": "2026-12-30T17:42:19.639Z",
+        "tokens": 64765620
+      },
+      {
+        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
+        "title": "查看 antigravity 两个任务执行进度",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-30T20:03:04.980Z",
+        "createdAt": "2026-12-23T04:39:45.928Z",
+        "tokens": 3029354776
+      },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
@@ -17,24 +35,6 @@
         "updatedAt": "2026-12-30T19:40:47.514Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
         "tokens": 5383158
-      },
-      {
-        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
-        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T19:37:49.288Z",
-        "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 63163622
-      },
-      {
-        "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
-        "title": "查看 antigravity 两个任务执行进度",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T19:35:22.575Z",
-        "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 3025516271
       },
       {
         "id": "sess_04c0233e-2a0f-4f78-a43b-619338bda4b9",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -556,11 +556,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -572,9 +572,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T19:58:06.737Z",
+    "fetchedAt": "2026-12-30T20:08:06.896Z",
     "error": null
   },
   "runs": [
