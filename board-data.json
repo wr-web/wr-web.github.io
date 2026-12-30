@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T12:58:01.480Z",
+  "generatedAt": "2026-12-30T13:08:03.753Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 399158149,
-    "totalTokens": 23804004035,
+    "todayTokens": 407285695,
+    "totalTokens": 23812131581,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-30T12:44:45.540Z",
+        "updatedAt": "2026-12-30T13:02:37.451Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2469597591
+        "tokens": 2477725137
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -135,10 +135,10 @@
         "averageScore": 3.6,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 12,
+          "ready": 11,
           "waiting": 3,
           "needsProof": 4,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -190,9 +190,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P1",
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T12:58:01.480Z",
+    "fetchedAt": "2026-12-30T13:08:03.753Z",
     "error": null
   },
   "runs": [
