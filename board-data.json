@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-30T18:58:08.965Z",
+  "generatedAt": "2026-12-30T19:08:05.283Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 405,
     "todaySessions": 6,
-    "activeSessions": 2,
-    "todayTokens": 257612275,
-    "totalTokens": 24442205249,
+    "activeSessions": 3,
+    "todayTokens": 300261951,
+    "totalTokens": 24484854925,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T18:56:59.884Z",
+        "updatedAt": "2026-12-30T19:08:04.090Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2903197304
+        "tokens": 2933559761
       },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T18:54:56.111Z",
+        "updatedAt": "2026-12-30T19:07:44.395Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
         "tokens": 41298905
       },
@@ -31,10 +31,10 @@
         "id": "sess_04c0233e-2a0f-4f78-a43b-619338bda4b9",
         "title": "Selection side chat",
         "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-30T18:50:24.000Z",
+        "status": "active",
+        "updatedAt": "2026-12-30T19:05:53.274Z",
         "createdAt": "2026-12-30T18:49:38.505Z",
-        "tokens": 0
+        "tokens": 12287219
       },
       {
         "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T18:58:08.965Z",
+    "fetchedAt": "2026-12-30T19:08:05.283Z",
     "error": null
   },
   "runs": [
