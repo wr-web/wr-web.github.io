@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-30T16:18:05.948Z",
+  "generatedAt": "2026-12-30T16:28:10.419Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 399,
-    "todaySessions": 0,
-    "activeSessions": 1,
+    "totalSessions": 400,
+    "todaySessions": 1,
+    "activeSessions": 2,
     "todayTokens": 12988361,
     "totalTokens": 24197581335,
     "recent": [
+      {
+        "id": "sess_01c1e949-c35c-41fa-bce1-8dad9e54efc2",
+        "title": "我用本地部署的 openskydive，我们的代码总会有一些报错，比如 “Windows 无法确认截图已排除 Op...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T16:28:06.166Z",
+        "createdAt": "2026-12-30T16:26:29.058Z",
+        "tokens": 0
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T16:18:02.688Z",
+        "updatedAt": "2026-12-30T16:25:54.524Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 2808984712
       },
@@ -52,15 +61,6 @@
         "status": "idle",
         "updatedAt": "2026-12-29T05:08:00.525Z",
         "createdAt": "2026-12-29T04:45:34.583Z",
-        "tokens": 0
-      },
-      {
-        "id": "sess_subagent_agent_e1f522ff-fda9-482e-9075-92d84e45ae00",
-        "title": "You are continuously monitoring a live GPU training run. ...",
-        "directory": "workspace",
-        "status": "idle",
-        "updatedAt": "2026-12-29T05:04:47.168Z",
-        "createdAt": "2026-12-29T04:27:08.355Z",
         "tokens": 0
       }
     ]
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T16:18:05.948Z",
+    "fetchedAt": "2026-12-30T16:28:10.419Z",
     "error": null
   },
   "runs": [
