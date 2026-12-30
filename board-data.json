@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-12-30T14:28:09.231Z",
+  "generatedAt": "2026-12-30T14:38:11.236Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 397,
-    "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 521078729,
-    "totalTokens": 23925924615,
+    "totalSessions": 398,
+    "todaySessions": 1,
+    "activeSessions": 2,
+    "todayTokens": 565225705,
+    "totalTokens": 23970071591,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T14:28:08.553Z",
+        "updatedAt": "2026-12-30T14:38:10.754Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2591518171
+        "tokens": 2635665147
+      },
+      {
+        "id": "sess_449effe3-e033-4efa-bbe2-8903761a30dd",
+        "title": "Selection side chat",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T14:33:35.296Z",
+        "createdAt": "2026-12-30T14:33:34.193Z",
+        "tokens": 0
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-29T04:59:47.596Z",
         "createdAt": "2026-12-29T04:36:08.574Z",
         "tokens": 44930307
-      },
-      {
-        "id": "sess_subagent_agent_76d36514-80ef-4722-a268-b16008ba40f3",
-        "title": "用户问：能否用 InstaBox 在 Linux 上安装对应软件（Krita/Inkscape 等）并真实采集可训...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-29T04:57:09.447Z",
-        "createdAt": "2026-12-29T04:41:24.155Z",
-        "tokens": 18947244
       }
     ]
   },
@@ -706,11 +706,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -722,9 +722,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T14:28:09.231Z",
+    "fetchedAt": "2026-12-30T14:38:11.236Z",
     "error": null
   },
   "runs": [
