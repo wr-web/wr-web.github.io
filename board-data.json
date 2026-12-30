@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-30T18:48:07.360Z",
+  "generatedAt": "2026-12-30T18:58:08.965Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 404,
-    "todaySessions": 5,
+    "totalSessions": 405,
+    "todaySessions": 6,
     "activeSessions": 2,
     "todayTokens": 257612275,
     "totalTokens": 24442205249,
     "recent": [
       {
-        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
-        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-30T18:47:13.761Z",
-        "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 41298905
-      },
-      {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T18:43:52.790Z",
+        "updatedAt": "2026-12-30T18:56:59.884Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 2903197304
+      },
+      {
+        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
+        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T18:54:56.111Z",
+        "createdAt": "2026-12-30T17:42:19.639Z",
+        "tokens": 41298905
+      },
+      {
+        "id": "sess_04c0233e-2a0f-4f78-a43b-619338bda4b9",
+        "title": "Selection side chat",
+        "directory": "workspace",
+        "status": "idle",
+        "updatedAt": "2026-12-30T18:50:24.000Z",
+        "createdAt": "2026-12-30T18:49:38.505Z",
+        "tokens": 0
       },
       {
         "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-30T18:08:00.994Z",
         "createdAt": "2026-12-30T18:05:09.232Z",
         "tokens": 1751172
-      },
-      {
-        "id": "sess_01c1e949-c35c-41fa-bce1-8dad9e54efc2",
-        "title": "OpenSkydive 截图排除窗口报错 RCA 与代码修复",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T17:07:01.890Z",
-        "createdAt": "2026-12-30T16:26:29.058Z",
-        "tokens": 53846665
       }
     ]
   },
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -462,7 +462,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1893,7 +1893,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T18:48:07.360Z",
+    "fetchedAt": "2026-12-30T18:58:08.965Z",
     "error": null
   },
   "runs": [
