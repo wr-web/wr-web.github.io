@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:48:12.333Z",
+  "generatedAt": "2026-12-30T14:58:07.627Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T14:48:09.822Z",
+        "updatedAt": "2026-12-30T14:58:01.405Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 2652250115
       },
@@ -23,7 +23,7 @@
         "title": "Selection side chat",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T14:48:02.717Z",
+        "updatedAt": "2026-12-30T14:57:43.371Z",
         "createdAt": "2026-12-30T14:33:34.193Z",
         "tokens": 0
       },
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1350,7 +1350,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T14:48:12.333Z",
+    "fetchedAt": "2026-12-30T14:58:07.627Z",
     "error": null
   },
   "runs": [
