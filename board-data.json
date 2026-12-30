@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-30T17:18:08.448Z",
+  "generatedAt": "2026-12-30T17:28:08.335Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 401,
     "todaySessions": 2,
     "activeSessions": 2,
-    "todayTokens": 119816130,
-    "totalTokens": 24304409104,
+    "todayTokens": 138673942,
+    "totalTokens": 24323266916,
     "recent": [
+      {
+        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
+        "title": "排查 ink pen 框架的网关与核对异常",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T17:26:03.025Z",
+        "createdAt": "2026-12-30T17:16:20.134Z",
+        "tokens": 13933166
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T17:18:01.489Z",
+        "updatedAt": "2026-12-30T17:23:17.549Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2861965816
-      },
-      {
-        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
-        "title": "似乎有一点bug，不要针对场景做特化，仅看我们框架是否哪里有问题： 操作 ink pen 操作 ink pen 操...",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-30T17:16:23.987Z",
-        "createdAt": "2026-12-30T17:16:20.134Z",
-        "tokens": 0
+        "tokens": 2866890462
       },
       {
         "id": "sess_01c1e949-c35c-41fa-bce1-8dad9e54efc2",
@@ -480,7 +480,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T17:18:08.448Z",
+    "fetchedAt": "2026-12-30T17:28:08.335Z",
     "error": null
   },
   "runs": [
