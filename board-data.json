@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T10:28:02.590Z",
+  "generatedAt": "2026-12-30T10:38:01.478Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 397,
     "todaySessions": 0,
     "activeSessions": 1,
-    "todayTokens": 311033732,
-    "totalTokens": 23715879618,
+    "todayTokens": 311602040,
+    "totalTokens": 23716447926,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T10:26:43.422Z",
+        "updatedAt": "2026-12-30T10:37:41.868Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 2381473174
+        "tokens": 2382041482
       },
       {
         "id": "sess_14a3135f-7cce-4c5e-adfb-46bead1cc29b",
@@ -174,7 +174,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -498,7 +498,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T10:28:02.590Z",
+    "fetchedAt": "2026-12-30T10:38:01.478Z",
     "error": null
   },
   "runs": [
