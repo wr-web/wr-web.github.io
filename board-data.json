@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T18:28:07.564Z",
+  "generatedAt": "2026-12-30T18:38:05.842Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 404,
     "todaySessions": 5,
-    "activeSessions": 1,
-    "todayTokens": 233538736,
-    "totalTokens": 24418131710,
+    "activeSessions": 3,
+    "todayTokens": 242025805,
+    "totalTokens": 24426618779,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-30T18:23:48.934Z",
+        "updatedAt": "2026-12-30T18:38:02.003Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 2903197304
       },
@@ -22,10 +22,19 @@
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T18:18:17.833Z",
+        "status": "active",
+        "updatedAt": "2026-12-30T18:38:00.627Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 24598206
+        "tokens": 25712435
+      },
+      {
+        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
+        "title": "排查 ink pen 框架的网关与核对异常",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-30T18:34:31.775Z",
+        "createdAt": "2026-12-30T17:16:20.134Z",
+        "tokens": 46985253
       },
       {
         "id": "sess_5450e3a9-1b55-46f0-9803-93659614e10e",
@@ -44,15 +53,6 @@
         "updatedAt": "2026-12-30T18:08:00.994Z",
         "createdAt": "2026-12-30T18:05:09.232Z",
         "tokens": 1751172
-      },
-      {
-        "id": "sess_e5f40145-1d3f-4efa-b0d3-9898bf720dc4",
-        "title": "排查 ink pen 框架的网关与核对异常",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T18:02:57.067Z",
-        "createdAt": "2026-12-30T17:16:20.134Z",
-        "tokens": 39612413
       },
       {
         "id": "sess_01c1e949-c35c-41fa-bce1-8dad9e54efc2",
@@ -574,11 +574,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -590,9 +590,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1911,7 +1911,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T18:28:07.564Z",
+    "fetchedAt": "2026-12-30T18:38:05.842Z",
     "error": null
   },
   "runs": [
