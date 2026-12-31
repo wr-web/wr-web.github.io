@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:47:04.364Z",
+  "generatedAt": "2026-12-31T21:56:59.006Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -125,19 +125,19 @@
   "pullRequests": {
     "total": 55,
     "projectCount": 36,
-    "averageScore": 2.93,
+    "averageScore": 3,
     "scored": 15,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 16,
         "scored": 15,
-        "averageScore": 2.93,
+        "averageScore": 3,
         "latestCreatedAt": "2026-12-31T15:47:08.000Z",
         "counts": {
           "ready": 7,
-          "waiting": 2,
-          "needsProof": 5,
+          "waiting": 3,
+          "needsProof": 4,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -310,6 +310,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 237431,
+            "title": "fix: omit leftover sandbox copies from backups that exclude workspaces",
+            "url": "https://github.com/openclaw/openclaw/pull/237431",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "waiting",
+            "statusText": "⏳ waiting on author",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-31T15:47:08Z",
+            "updatedAt": "2026-12-31T21:50:14Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 216038,
             "title": "fix(telegram): clear a failed progress preview instead of stranding it",
             "url": "https://github.com/openclaw/openclaw/pull/216038",
@@ -325,24 +343,6 @@
             "proof": "",
             "createdAt": "2026-12-08T15:43:33Z",
             "updatedAt": "2026-12-31T14:09:45Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 237431,
-            "title": "fix: omit leftover sandbox copies from backups that exclude workspaces",
-            "url": "https://github.com/openclaw/openclaw/pull/237431",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2026-12-31T15:47:08Z",
-            "updatedAt": "2026-12-31T21:42:26Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T21:47:04.364Z",
+    "fetchedAt": "2026-12-31T21:56:59.006Z",
     "error": null
   },
   "runs": [
