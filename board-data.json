@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-31T01:58:04.153Z",
+  "generatedAt": "2026-12-31T02:08:04.648Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 406,
     "todaySessions": 7,
-    "activeSessions": 1,
-    "todayTokens": 566952723,
-    "totalTokens": 24751545697,
+    "activeSessions": 2,
+    "todayTokens": 577406877,
+    "totalTokens": 24761999851,
     "recent": [
+      {
+        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
+        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T02:07:57.561Z",
+        "createdAt": "2026-12-30T17:42:19.639Z",
+        "tokens": 162341154
+      },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T01:57:45.658Z",
+        "updatedAt": "2026-12-31T02:07:16.927Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 3084279280
-      },
-      {
-        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
-        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T01:52:55.479Z",
-        "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 151887000
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T01:58:04.153Z",
+    "fetchedAt": "2026-12-31T02:08:04.648Z",
     "error": null
   },
   "runs": [
