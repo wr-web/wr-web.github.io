@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-31T08:46:23.405Z",
+  "generatedAt": "2026-12-31T08:56:23.855Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 12,
-    "activeSessions": 3,
-    "todayTokens": 953299331,
-    "totalTokens": 25137892305,
+    "activeSessions": 1,
+    "todayTokens": 1004861919,
+    "totalTokens": 25189454893,
     "recent": [
-      {
-        "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
-        "title": "下一阶段算法规划与前沿实践结合",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T08:46:20.982Z",
-        "createdAt": "2026-12-30T19:20:45.807Z",
-        "tokens": 119416849
-      },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T08:46:05.229Z",
+        "updatedAt": "2026-12-31T08:53:46.187Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 207011609
+        "tokens": 223722247
+      },
+      {
+        "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
+        "title": "下一阶段算法规划与前沿实践结合",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-31T08:50:09.445Z",
+        "createdAt": "2026-12-30T19:20:45.807Z",
+        "tokens": 154268799
       },
       {
         "id": "sess_subagent_agent_15c03289-4189-4dd2-8094-0d390bbd4ca1",
         "title": "你是一个全新的、独立的、对抗性审计员（clean-room auditor），没有本会话任何先验上下文，也不要相信...",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-31T08:45:51.597Z",
         "createdAt": "2026-12-31T08:31:51.794Z",
         "tokens": 10561618
@@ -264,7 +264,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T08:46:23.405Z",
+    "fetchedAt": "2026-12-31T08:56:23.855Z",
     "error": null
   },
   "runs": [
