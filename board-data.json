@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T02:38:04.980Z",
+  "generatedAt": "2026-12-31T02:48:02.293Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 406,
     "todaySessions": 7,
-    "activeSessions": 2,
-    "todayTokens": 577406877,
-    "totalTokens": 24761999851,
+    "activeSessions": 1,
+    "todayTokens": 593915515,
+    "totalTokens": 24778508489,
     "recent": [
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T02:37:12.198Z",
+        "updatedAt": "2026-12-31T02:47:59.531Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
         "tokens": 3084279280
       },
@@ -22,10 +22,10 @@
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T02:34:27.534Z",
+        "status": "completed",
+        "updatedAt": "2026-12-31T02:42:18.533Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 162341154
+        "tokens": 178849792
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T02:38:04.980Z",
+    "fetchedAt": "2026-12-31T02:48:02.293Z",
     "error": null
   },
   "runs": [
