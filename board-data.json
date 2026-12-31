@@ -1,19 +1,37 @@
 {
-  "generatedAt": "2026-12-31T07:56:24.124Z",
+  "generatedAt": "2026-12-31T08:06:25.170Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 409,
-    "todaySessions": 10,
-    "activeSessions": 1,
-    "todayTokens": 914262504,
-    "totalTokens": 25098855478,
+    "totalSessions": 410,
+    "todaySessions": 11,
+    "activeSessions": 2,
+    "todayTokens": 916034361,
+    "totalTokens": 25100627335,
     "recent": [
+      {
+        "id": "sess_221cfe0d-5c95-4b6c-b33d-3f91af961291",
+        "title": "CI该修的修该删的删",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:06:24.893Z",
+        "createdAt": "2026-12-31T08:05:57.508Z",
+        "tokens": 0
+      },
+      {
+        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
+        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:06:24.386Z",
+        "createdAt": "2026-12-30T17:42:19.639Z",
+        "tokens": 195356143
+      },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-31T07:52:27.758Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
         "tokens": 119416849
@@ -44,24 +62,6 @@
         "updatedAt": "2026-12-31T06:46:31.512Z",
         "createdAt": "2026-12-31T06:42:08.283Z",
         "tokens": 7557510
-      },
-      {
-        "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
-        "title": "评估多模大模型ds flash 1214 few-shot对比效果",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T06:42:15.244Z",
-        "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 193584286
-      },
-      {
-        "id": "sess_c3a0835b-2ad7-46dc-9272-07a86a8faaf6",
-        "title": "重启服务的故障排查",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T05:51:18.973Z",
-        "createdAt": "2026-12-31T05:39:38.216Z",
-        "tokens": 10044006
       }
     ]
   },
@@ -1260,7 +1260,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T07:56:24.124Z",
+    "fetchedAt": "2026-12-31T08:06:25.170Z",
     "error": null
   },
   "runs": [
