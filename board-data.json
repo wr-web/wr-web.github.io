@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:26:57.538Z",
+  "generatedAt": "2026-12-31T16:37:01.834Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T16:26:57.538Z",
+    "fetchedAt": "2026-12-31T16:37:01.834Z",
     "error": null
   },
   "runs": [
