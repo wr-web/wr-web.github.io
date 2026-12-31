@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-31T08:36:25.646Z",
+  "generatedAt": "2026-12-31T08:46:23.405Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 12,
-    "activeSessions": 4,
-    "todayTokens": 942737713,
-    "totalTokens": 25127330687,
+    "activeSessions": 3,
+    "todayTokens": 953299331,
+    "totalTokens": 25137892305,
     "recent": [
       {
-        "id": "sess_subagent_agent_15c03289-4189-4dd2-8094-0d390bbd4ca1",
-        "title": "你是一个全新的、独立的、对抗性审计员（clean-room auditor），没有本会话任何先验上下文，也不要相信...",
+        "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
+        "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T08:36:23.669Z",
-        "createdAt": "2026-12-31T08:31:51.794Z",
-        "tokens": 0
+        "updatedAt": "2026-12-31T08:46:20.982Z",
+        "createdAt": "2026-12-30T19:20:45.807Z",
+        "tokens": 119416849
       },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T08:35:05.447Z",
+        "updatedAt": "2026-12-31T08:46:05.229Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
         "tokens": 207011609
+      },
+      {
+        "id": "sess_subagent_agent_15c03289-4189-4dd2-8094-0d390bbd4ca1",
+        "title": "你是一个全新的、独立的、对抗性审计员（clean-room auditor），没有本会话任何先验上下文，也不要相信...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:45:51.597Z",
+        "createdAt": "2026-12-31T08:31:51.794Z",
+        "tokens": 10561618
       },
       {
         "id": "sess_221cfe0d-5c95-4b6c-b33d-3f91af961291",
         "title": "CI修复与清理",
         "directory": "workspace",
-        "status": "active",
+        "status": "completed",
         "updatedAt": "2026-12-31T08:34:03.945Z",
         "createdAt": "2026-12-31T08:05:57.508Z",
         "tokens": 15047886
-      },
-      {
-        "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
-        "title": "下一阶段算法规划与前沿实践结合",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T08:33:30.556Z",
-        "createdAt": "2026-12-30T19:20:45.807Z",
-        "tokens": 119416849
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -264,7 +264,7 @@
             "ratingEmoji": "🐚",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1260,7 +1260,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T08:36:25.646Z",
+    "fetchedAt": "2026-12-31T08:46:23.405Z",
     "error": null
   },
   "runs": [
