@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-31T05:48:01.985Z",
+  "generatedAt": "2026-12-31T06:06:27.023Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 407,
     "todaySessions": 8,
     "activeSessions": 1,
-    "todayTokens": 775516215,
-    "totalTokens": 24960109189,
+    "todayTokens": 781446561,
+    "totalTokens": 24966039535,
     "recent": [
-      {
-        "id": "sess_c3a0835b-2ad7-46dc-9272-07a86a8faaf6",
-        "title": "三角洲游戏启动的话需要启动一个安全软件什么的，叫做ACE，帮我启动一下这个ACE",
-        "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T05:48:01.537Z",
-        "createdAt": "2026-12-31T05:39:38.216Z",
-        "tokens": 6764000
-      },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T05:30:03.156Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T06:06:24.661Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
         "tokens": 6491326
       },
@@ -32,9 +23,18 @@
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2026-12-31T05:21:12.731Z",
+        "updatedAt": "2026-12-31T05:56:43.339Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 189164514
+        "tokens": 191814854
+      },
+      {
+        "id": "sess_c3a0835b-2ad7-46dc-9272-07a86a8faaf6",
+        "title": "重启服务的故障排查",
+        "directory": "workspace",
+        "status": "completed",
+        "updatedAt": "2026-12-31T05:51:18.973Z",
+        "createdAt": "2026-12-31T05:39:38.216Z",
+        "tokens": 10044006
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1260,7 +1260,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T05:48:01.985Z",
+    "fetchedAt": "2026-12-31T06:06:27.023Z",
     "error": null
   },
   "runs": [
