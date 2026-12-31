@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:38:05.127Z",
+  "generatedAt": "2026-12-31T04:48:03.969Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -135,10 +135,10 @@
         "averageScore": 3.47,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 9,
+          "ready": 8,
           "waiting": 2,
           "needsProof": 3,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -146,6 +146,24 @@
           "unknown": 0
         },
         "prs": [
+          {
+            "repo": "openclaw/openclaw",
+            "number": 214210,
+            "title": "fix(discord): advertise availableTags on channel-edit",
+            "url": "https://github.com/openclaw/openclaw/pull/214210",
+            "score": 5,
+            "rating": "diamond lobster",
+            "ratingEmoji": "🦞",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "sufficient",
+            "createdAt": "2026-12-06T19:36:06Z",
+            "updatedAt": "2026-12-31T04:47:37Z"
+          },
           {
             "repo": "openclaw/openclaw",
             "number": 194487,
@@ -208,33 +226,15 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "sufficient",
             "createdAt": "2026-12-19T01:08:48Z",
             "updatedAt": "2026-12-19T06:48:28Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214210,
-            "title": "fix(discord): advertise availableTags on channel-edit",
-            "url": "https://github.com/openclaw/openclaw/pull/214210",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-06T19:36:06Z",
-            "updatedAt": "2026-12-07T20:30:49Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1278,7 +1278,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T04:38:05.127Z",
+    "fetchedAt": "2026-12-31T04:48:03.969Z",
     "error": null
   },
   "runs": [
