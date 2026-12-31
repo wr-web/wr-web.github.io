@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T06:56:24.167Z",
+  "generatedAt": "2026-12-31T07:06:27.759Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 408,
-    "todaySessions": 9,
-    "activeSessions": 1,
-    "todayTokens": 840063291,
-    "totalTokens": 25024656265,
+    "totalSessions": 409,
+    "todaySessions": 10,
+    "activeSessions": 3,
+    "todayTokens": 848653063,
+    "totalTokens": 25033246037,
     "recent": [
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T06:54:41.031Z",
+        "updatedAt": "2026-12-31T07:05:45.501Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
         "tokens": 53807408
       },
@@ -22,10 +22,19 @@
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
         "title": "查看 antigravity 两个任务执行进度",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T06:47:40.161Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T07:05:04.254Z",
         "createdAt": "2026-12-23T04:39:45.928Z",
-        "tokens": 3249666796
+        "tokens": 3250842465
+      },
+      {
+        "id": "sess_subagent_agent_ac32a1cc-bcbc-40fc-ab17-520ac71e0874",
+        "title": "You are a fresh, independent code auditor/cleaner with no...",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T07:03:57.751Z",
+        "createdAt": "2026-12-31T07:00:23.208Z",
+        "tokens": 7414103
       },
       {
         "id": "sess_subagent_agent_875d8ec8-a220-4cef-a9a9-9939219ece8c",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-31T05:51:18.973Z",
         "createdAt": "2026-12-31T05:39:38.216Z",
         "tokens": 10044006
-      },
-      {
-        "id": "sess_04c0233e-2a0f-4f78-a43b-619338bda4b9",
-        "title": "Selection side chat",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T19:05:53.274Z",
-        "createdAt": "2026-12-30T18:49:38.505Z",
-        "tokens": 12287219
       }
     ]
   },
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T06:56:24.167Z",
+    "fetchedAt": "2026-12-31T07:06:27.759Z",
     "error": null
   },
   "runs": [
