@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T12:06:57.569Z",
+  "generatedAt": "2026-12-31T12:16:56.617Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 12,
     "activeSessions": 1,
-    "todayTokens": 1031625541,
-    "totalTokens": 25216218515,
+    "todayTokens": 1032984084,
+    "totalTokens": 25217577058,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T12:06:56.054Z",
+        "updatedAt": "2026-12-31T12:15:20.052Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 250485869
+        "tokens": 251844412
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -372,7 +372,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -484,11 +484,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -500,9 +500,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T12:06:57.569Z",
+    "fetchedAt": "2026-12-31T12:16:56.617Z",
     "error": null
   },
   "runs": [
