@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:48:03.969Z",
+  "generatedAt": "2026-12-31T04:58:02.547Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -135,10 +135,10 @@
         "averageScore": 3.47,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 8,
+          "ready": 9,
           "waiting": 2,
           "needsProof": 3,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -226,9 +226,9 @@
             "score": 5,
             "rating": "diamond lobster",
             "ratingEmoji": "🦞",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "ready",
+            "statusText": "👀 ready for maintainer look",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T04:48:03.969Z",
+    "fetchedAt": "2026-12-31T04:58:02.547Z",
     "error": null
   },
   "runs": [
