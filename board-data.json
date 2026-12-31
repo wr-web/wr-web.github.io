@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T15:56:55.837Z",
+  "generatedAt": "2026-12-31T16:06:59.473Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
-    "todaySessions": 12,
-    "activeSessions": 0,
-    "todayTokens": 1121430943,
-    "totalTokens": 25306023917,
+    "todaySessions": 0,
+    "activeSessions": 1,
+    "todayTokens": 2641177,
+    "totalTokens": 25308665094,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T15:50:24.431Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T16:05:55.287Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 336274321
+        "tokens": 338915498
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -347,7 +347,7 @@
           {
             "repo": "openclaw/openclaw",
             "number": 237431,
-            "title": "fix: omit sandbox copies from backups that exclude workspaces",
+            "title": "fix: omit leftover sandbox copies from backups that exclude workspaces",
             "url": "https://github.com/openclaw/openclaw/pull/237431",
             "score": 1,
             "rating": "unranked krab",
@@ -360,7 +360,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-31T15:47:08Z",
-            "updatedAt": "2026-12-31T15:55:17Z"
+            "updatedAt": "2026-12-31T16:04:05Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T15:56:55.837Z",
+    "fetchedAt": "2026-12-31T16:06:59.473Z",
     "error": null
   },
   "runs": [
