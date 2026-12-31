@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:07:00.098Z",
+  "generatedAt": "2026-12-31T21:17:00.596Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -125,19 +125,19 @@
   "pullRequests": {
     "total": 55,
     "projectCount": 36,
-    "averageScore": 3.2,
+    "averageScore": 2.93,
     "scored": 15,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 16,
         "scored": 15,
-        "averageScore": 3.2,
+        "averageScore": 2.93,
         "latestCreatedAt": "2026-12-31T15:47:08.000Z",
         "counts": {
-          "ready": 8,
+          "ready": 7,
           "waiting": 2,
-          "needsProof": 4,
+          "needsProof": 5,
           "conflict": 0,
           "draft": 0,
           "changes": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 191434,
-            "title": "fix(agents): derive the legacy model allowlist from the authored config",
-            "url": "https://github.com/openclaw/openclaw/pull/191434",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-11-02T20:07:41Z",
-            "updatedAt": "2026-12-31T21:00:12Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 194487,
@@ -354,13 +336,31 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-12-31T15:47:08Z",
-            "updatedAt": "2026-12-31T19:01:30Z"
+            "updatedAt": "2026-12-31T21:13:53Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
+            "number": 191434,
+            "title": "fix(agents): derive the legacy model allowlist from the authored config",
+            "url": "https://github.com/openclaw/openclaw/pull/191434",
+            "score": 1,
+            "rating": "unranked krab",
+            "ratingEmoji": "🧂",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "clean",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2026-11-02T20:07:41Z",
+            "updatedAt": "2026-12-31T21:09:46Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -390,7 +390,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T21:07:00.098Z",
+    "fetchedAt": "2026-12-31T21:17:00.596Z",
     "error": null
   },
   "runs": [
