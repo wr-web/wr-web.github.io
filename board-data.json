@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:16:56.857Z",
+  "generatedAt": "2026-12-31T10:26:56.523Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -484,11 +484,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -500,9 +500,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T10:16:56.857Z",
+    "fetchedAt": "2026-12-31T10:26:56.523Z",
     "error": null
   },
   "runs": [
