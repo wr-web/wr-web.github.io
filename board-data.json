@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T15:16:55.659Z",
+  "generatedAt": "2026-12-31T15:26:55.815Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 12,
-    "activeSessions": 1,
-    "todayTokens": 1080392602,
-    "totalTokens": 25264985576,
+    "activeSessions": 0,
+    "todayTokens": 1111949470,
+    "totalTokens": 25296542444,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T15:16:50.685Z",
+        "status": "completed",
+        "updatedAt": "2026-12-31T15:17:56.783Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 295235980
+        "tokens": 326792848
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -156,7 +156,7 @@
             "ratingEmoji": "🦞",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1564,7 +1564,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T15:16:55.659Z",
+    "fetchedAt": "2026-12-31T15:26:55.815Z",
     "error": null
   },
   "runs": [
