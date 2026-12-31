@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-31T05:38:05.957Z",
+  "generatedAt": "2026-12-31T05:48:01.985Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 406,
-    "todaySessions": 7,
-    "activeSessions": 0,
-    "todayTokens": 768752215,
-    "totalTokens": 24953345189,
+    "totalSessions": 407,
+    "todaySessions": 8,
+    "activeSessions": 1,
+    "todayTokens": 775516215,
+    "totalTokens": 24960109189,
     "recent": [
+      {
+        "id": "sess_c3a0835b-2ad7-46dc-9272-07a86a8faaf6",
+        "title": "三角洲游戏启动的话需要启动一个安全软件什么的，叫做ACE，帮我启动一下这个ACE",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T05:48:01.537Z",
+        "createdAt": "2026-12-31T05:39:38.216Z",
+        "tokens": 6764000
+      },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-30T18:34:31.775Z",
         "createdAt": "2026-12-30T17:16:20.134Z",
         "tokens": 46985253
-      },
-      {
-        "id": "sess_5450e3a9-1b55-46f0-9803-93659614e10e",
-        "title": "Selection side chat",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-30T18:12:29.406Z",
-        "createdAt": "2026-12-30T18:09:12.958Z",
-        "tokens": 6529327
       }
     ]
   },
@@ -336,7 +336,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -616,11 +616,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -632,9 +632,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1260,7 +1260,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T05:38:05.957Z",
+    "fetchedAt": "2026-12-31T05:48:01.985Z",
     "error": null
   },
   "runs": [
