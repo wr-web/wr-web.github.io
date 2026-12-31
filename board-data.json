@@ -1,38 +1,47 @@
 {
-  "generatedAt": "2026-12-31T08:26:26.093Z",
+  "generatedAt": "2026-12-31T08:36:25.646Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
-    "totalSessions": 410,
-    "todaySessions": 11,
-    "activeSessions": 1,
-    "todayTokens": 937624558,
-    "totalTokens": 25122217532,
+    "totalSessions": 411,
+    "todaySessions": 12,
+    "activeSessions": 4,
+    "todayTokens": 942737713,
+    "totalTokens": 25127330687,
     "recent": [
       {
-        "id": "sess_221cfe0d-5c95-4b6c-b33d-3f91af961291",
-        "title": "CI修复与清理",
+        "id": "sess_subagent_agent_15c03289-4189-4dd2-8094-0d390bbd4ca1",
+        "title": "你是一个全新的、独立的、对抗性审计员（clean-room auditor），没有本会话任何先验上下文，也不要相信...",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T08:24:16.179Z",
-        "createdAt": "2026-12-31T08:05:57.508Z",
-        "tokens": 14448785
+        "updatedAt": "2026-12-31T08:36:23.669Z",
+        "createdAt": "2026-12-31T08:31:51.794Z",
+        "tokens": 0
       },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T08:08:33.988Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:35:05.447Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 202497555
+        "tokens": 207011609
+      },
+      {
+        "id": "sess_221cfe0d-5c95-4b6c-b33d-3f91af961291",
+        "title": "CI修复与清理",
+        "directory": "workspace",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:34:03.945Z",
+        "createdAt": "2026-12-31T08:05:57.508Z",
+        "tokens": 15047886
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T07:52:27.758Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T08:33:30.556Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
         "tokens": 119416849
       },
@@ -53,15 +62,6 @@
         "updatedAt": "2026-12-31T07:03:57.751Z",
         "createdAt": "2026-12-31T07:00:23.208Z",
         "tokens": 7414103
-      },
-      {
-        "id": "sess_subagent_agent_875d8ec8-a220-4cef-a9a9-9939219ece8c",
-        "title": "You are a fresh, independent code auditor/cleaner. Work i...",
-        "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T06:46:31.512Z",
-        "createdAt": "2026-12-31T06:42:08.283Z",
-        "tokens": 7557510
       }
     ]
   },
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T08:26:26.093Z",
+    "fetchedAt": "2026-12-31T08:36:25.646Z",
     "error": null
   },
   "runs": [
