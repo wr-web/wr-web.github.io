@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T08:16:26.673Z",
+  "generatedAt": "2026-12-31T08:26:26.093Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 410,
     "todaySessions": 11,
     "activeSessions": 1,
-    "todayTokens": 923175773,
-    "totalTokens": 25107768747,
+    "todayTokens": 937624558,
+    "totalTokens": 25122217532,
     "recent": [
       {
         "id": "sess_221cfe0d-5c95-4b6c-b33d-3f91af961291",
-        "title": "CI该修的修该删的删",
+        "title": "CI修复与清理",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2026-12-31T08:14:10.089Z",
+        "updatedAt": "2026-12-31T08:24:16.179Z",
         "createdAt": "2026-12-31T08:05:57.508Z",
-        "tokens": 0
+        "tokens": 14448785
       },
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
@@ -1260,7 +1260,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T08:16:26.673Z",
+    "fetchedAt": "2026-12-31T08:26:26.093Z",
     "error": null
   },
   "runs": [
