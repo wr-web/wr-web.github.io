@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T07:46:25.164Z",
+  "generatedAt": "2026-12-31T07:56:24.124Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 409,
     "todaySessions": 10,
-    "activeSessions": 0,
-    "todayTokens": 897946014,
-    "totalTokens": 25082538988,
+    "activeSessions": 1,
+    "todayTokens": 914262504,
+    "totalTokens": 25098855478,
     "recent": [
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
         "title": "下一阶段算法规划与前沿实践结合",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T07:30:14.945Z",
+        "status": "active",
+        "updatedAt": "2026-12-31T07:52:27.758Z",
         "createdAt": "2026-12-30T19:20:45.807Z",
-        "tokens": 103100359
+        "tokens": 119416849
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -1821,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T07:46:25.164Z",
+    "fetchedAt": "2026-12-31T07:56:24.124Z",
     "error": null
   },
   "runs": [
