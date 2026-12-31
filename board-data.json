@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T05:18:04.466Z",
+  "generatedAt": "2026-12-31T05:28:02.182Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 406,
     "todaySessions": 7,
-    "activeSessions": 1,
-    "todayTokens": 757329325,
-    "totalTokens": 24941922299,
+    "activeSessions": 0,
+    "todayTokens": 767644047,
+    "totalTokens": 24952237021,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2026-12-31T05:15:55.986Z",
+        "status": "completed",
+        "updatedAt": "2026-12-31T05:21:12.731Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 178849792
+        "tokens": 189164514
       },
       {
         "id": "sess_4f9f12a6-1376-48bf-9913-d99190d11c58",
@@ -123,19 +123,19 @@
     ]
   },
   "pullRequests": {
-    "total": 55,
+    "total": 54,
     "projectCount": 36,
-    "averageScore": 3.47,
-    "scored": 15,
+    "averageScore": 3.36,
+    "scored": 14,
     "projects": [
       {
         "repo": "openclaw/openclaw",
-        "total": 16,
-        "scored": 15,
-        "averageScore": 3.47,
+        "total": 15,
+        "scored": 14,
+        "averageScore": 3.36,
         "latestCreatedAt": "2026-12-27T07:07:01.000Z",
         "counts": {
-          "ready": 9,
+          "ready": 8,
           "waiting": 2,
           "needsProof": 3,
           "conflict": 0,
@@ -146,24 +146,6 @@
           "unknown": 0
         },
         "prs": [
-          {
-            "repo": "openclaw/openclaw",
-            "number": 214210,
-            "title": "fix(discord): advertise availableTags on channel-edit",
-            "url": "https://github.com/openclaw/openclaw/pull/214210",
-            "score": 5,
-            "rating": "diamond lobster",
-            "ratingEmoji": "🦞",
-            "status": "ready",
-            "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "sufficient",
-            "createdAt": "2026-12-06T19:36:06Z",
-            "updatedAt": "2026-12-31T04:47:37Z"
-          },
           {
             "repo": "openclaw/openclaw",
             "number": 194487,
@@ -1839,7 +1821,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T05:18:04.466Z",
+    "fetchedAt": "2026-12-31T05:28:02.182Z",
     "error": null
   },
   "runs": [
