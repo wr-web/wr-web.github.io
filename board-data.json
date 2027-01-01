@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:57:13.823Z",
+  "generatedAt": "2027-01-01T23:07:10.712Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 2,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -406,9 +406,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -652,11 +652,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -668,9 +668,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1857,7 +1857,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T22:57:13.823Z",
+    "fetchedAt": "2027-01-01T23:07:10.712Z",
     "error": null
   },
   "runs": [
