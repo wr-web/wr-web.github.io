@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T16:07:10.989Z",
+  "generatedAt": "2027-01-01T16:17:10.404Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 282265,
-    "totalTokens": 25634478684,
+    "activeSessions": 0,
+    "todayTokens": 8161103,
+    "totalTokens": 25642357522,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2027-01-01T16:06:59.473Z",
+        "status": "completed",
+        "updatedAt": "2027-01-01T16:09:18.777Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 664729088
+        "tokens": 672607926
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 2,
-          "needsProof": 2,
-          "conflict": 1,
+          "needsProof": 3,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T16:07:10.989Z",
+    "fetchedAt": "2027-01-01T16:17:10.404Z",
     "error": null
   },
   "runs": [
