@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T05:07:04.086Z",
+  "generatedAt": "2027-01-01T05:17:05.094Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
     "activeSessions": 1,
-    "todayTokens": 191939319,
-    "totalTokens": 25497963236,
+    "todayTokens": 210049293,
+    "totalTokens": 25516073210,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2027-01-01T05:04:25.877Z",
+        "updatedAt": "2027-01-01T05:12:28.925Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 528213640
+        "tokens": 546323614
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 2,
-          "needsProof": 3,
-          "conflict": 1,
+          "needsProof": 4,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -354,7 +354,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T05:07:04.086Z",
+    "fetchedAt": "2027-01-01T05:17:05.094Z",
     "error": null
   },
   "runs": [
