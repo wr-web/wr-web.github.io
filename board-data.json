@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T03:57:04.190Z",
+  "generatedAt": "2027-01-01T04:07:03.000Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
     "activeSessions": 1,
-    "todayTokens": 108216962,
-    "totalTokens": 25414240879,
+    "todayTokens": 191939319,
+    "totalTokens": 25497963236,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2027-01-01T03:52:17.358Z",
+        "updatedAt": "2027-01-01T04:06:20.136Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 444491283
+        "tokens": 528213640
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 2,
-          "needsProof": 3,
-          "conflict": 1,
+          "needsProof": 2,
+          "conflict": 2,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -282,7 +282,7 @@
             "ratingEmoji": "🦐",
             "status": "waiting",
             "statusText": "⏳ waiting on author",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -318,7 +318,7 @@
             "ratingEmoji": "🦐",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -360,7 +360,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2026-11-02T20:07:41Z",
-            "updatedAt": "2027-01-01T03:55:59Z"
+            "updatedAt": "2027-01-01T03:57:04Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T03:57:04.189Z",
+    "fetchedAt": "2027-01-01T04:07:03.000Z",
     "error": null
   },
   "runs": [
