@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:17:06.680Z",
+  "generatedAt": "2027-01-01T09:27:04.403Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -1840,7 +1840,8 @@
       }
     ],
     "fetchedAt": "2027-01-01T09:17:06.680Z",
-    "error": null
+    "error": "Post \"https://api.github.com/graphql\": EOF",
+    "stale": true
   },
   "runs": [
     {
