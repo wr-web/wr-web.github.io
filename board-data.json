@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T03:17:00.930Z",
+  "generatedAt": "2027-01-01T03:27:01.710Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
-    "activeSessions": 0,
+    "activeSessions": 1,
     "todayTokens": 108216962,
     "totalTokens": 25414240879,
     "recent": [
@@ -13,8 +13,8 @@
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2027-01-01T03:10:30.141Z",
+        "status": "active",
+        "updatedAt": "2027-01-01T03:24:01.035Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
         "tokens": 444491283
       },
@@ -264,7 +264,7 @@
             "ratingEmoji": "🦐",
             "status": "ready",
             "statusText": "👀 ready for maintainer look",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -336,7 +336,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T03:17:00.930Z",
+    "fetchedAt": "2027-01-01T03:27:01.710Z",
     "error": null
   },
   "runs": [
