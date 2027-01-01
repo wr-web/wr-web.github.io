@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T02:06:59.938Z",
+  "generatedAt": "2027-01-01T02:17:00.391Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
-    "activeSessions": 0,
-    "todayTokens": 85513516,
-    "totalTokens": 25391537433,
+    "activeSessions": 1,
+    "todayTokens": 108216962,
+    "totalTokens": 25414240879,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "completed",
-        "updatedAt": "2026-12-31T17:34:13.274Z",
+        "status": "active",
+        "updatedAt": "2027-01-01T02:15:09.020Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 421787837
+        "tokens": 444491283
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -354,7 +354,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 1,
+          "conflict": 0,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 0,
+          "open": 1,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "conflict",
-            "statusText": "合并冲突",
-            "mergeable": "conflict",
+            "status": "open",
+            "statusText": "Open",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T02:06:59.938Z",
+    "fetchedAt": "2027-01-01T02:17:00.391Z",
     "error": null
   },
   "runs": [
