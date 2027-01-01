@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:17:06.879Z",
+  "generatedAt": "2027-01-01T17:27:06.662Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 9,
           "waiting": 2,
-          "needsProof": 3,
-          "conflict": 0,
+          "needsProof": 2,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T17:17:06.879Z",
+    "fetchedAt": "2027-01-01T17:27:06.662Z",
     "error": null
   },
   "runs": [
