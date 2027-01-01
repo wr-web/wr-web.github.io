@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:27:00.135Z",
+  "generatedAt": "2027-01-01T02:37:00.157Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -14,7 +14,7 @@
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "active",
-        "updatedAt": "2027-01-01T02:26:58.898Z",
+        "updatedAt": "2027-01-01T02:36:59.624Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
         "tokens": 444491283
       },
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 2,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -354,7 +354,7 @@
             "ratingEmoji": "🧂",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -1278,7 +1278,7 @@
             "ratingEmoji": "",
             "status": "open",
             "statusText": "Open",
-            "mergeable": "clean",
+            "mergeable": "unknown",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T02:27:00.135Z",
+    "fetchedAt": "2027-01-01T02:37:00.157Z",
     "error": null
   },
   "runs": [
