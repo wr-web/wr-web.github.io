@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:27:22.851Z",
+  "generatedAt": "2027-01-02T09:37:21.037Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
@@ -137,8 +137,8 @@
         "counts": {
           "ready": 8,
           "waiting": 3,
-          "needsProof": 4,
-          "conflict": 0,
+          "needsProof": 3,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
@@ -336,7 +336,7 @@
             "ratingEmoji": "🦪",
             "status": "needs-proof",
             "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "mergeable": "clean",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -360,7 +360,7 @@
             "priority": "P2",
             "proof": "",
             "createdAt": "2027-01-01T18:48:40Z",
-            "updatedAt": "2027-01-02T09:22:40Z"
+            "updatedAt": "2027-01-02T09:30:06Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -388,9 +388,9 @@
             "score": 1,
             "rating": "unranked krab",
             "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "",
             "draft": false,
             "priority": "P2",
@@ -634,11 +634,11 @@
           "ready": 0,
           "waiting": 0,
           "needsProof": 0,
-          "conflict": 0,
+          "conflict": 1,
           "draft": 0,
           "changes": 0,
           "approved": 0,
-          "open": 1,
+          "open": 0,
           "unknown": 0
         },
         "prs": [
@@ -650,9 +650,9 @@
             "score": 0,
             "rating": "",
             "ratingEmoji": "",
-            "status": "open",
-            "statusText": "Open",
-            "mergeable": "unknown",
+            "status": "conflict",
+            "statusText": "合并冲突",
+            "mergeable": "conflict",
             "review": "REVIEW_REQUIRED",
             "draft": false,
             "priority": "",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-02T09:27:22.851Z",
+    "fetchedAt": "2027-01-02T09:37:21.037Z",
     "error": null
   },
   "runs": [
