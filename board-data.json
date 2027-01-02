@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-02T06:17:12.481Z",
+  "generatedAt": "2027-01-02T06:27:14.682Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
     "activeSessions": 0,
-    "todayTokens": 8161103,
-    "totalTokens": 25642357522,
+    "todayTokens": 8375904,
+    "totalTokens": 25642572323,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
         "status": "completed",
-        "updatedAt": "2027-01-01T16:09:18.777Z",
+        "updatedAt": "2027-01-02T06:18:29.562Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 672607926
+        "tokens": 672822727
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-02T06:17:12.481Z",
+    "fetchedAt": "2027-01-02T06:27:14.682Z",
     "error": null
   },
   "runs": [
