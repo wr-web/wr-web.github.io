@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-02T09:57:20.079Z",
+  "generatedAt": "2027-01-02T10:07:21.537Z",
   "privacy": "titles-only",
   "zcode": {
     "version": "",
     "totalSessions": 411,
     "todaySessions": 0,
-    "activeSessions": 1,
-    "todayTokens": 8375904,
-    "totalTokens": 25642572323,
+    "activeSessions": 0,
+    "todayTokens": 25275565,
+    "totalTokens": 25659471984,
     "recent": [
       {
         "id": "sess_97c90f42-bd63-4870-880b-270a988ff01e",
         "title": "评估多模大模型ds flash 1214 few-shot对比效果",
         "directory": "workspace",
-        "status": "active",
-        "updatedAt": "2027-01-02T09:57:18.134Z",
+        "status": "completed",
+        "updatedAt": "2027-01-02T10:01:14.083Z",
         "createdAt": "2026-12-30T17:42:19.639Z",
-        "tokens": 672822727
+        "tokens": 689722388
       },
       {
         "id": "sess_7f78bf4d-777b-4e7e-9fc4-a64f65930332",
@@ -125,14 +125,14 @@
   "pullRequests": {
     "total": 55,
     "projectCount": 36,
-    "averageScore": 3.13,
+    "averageScore": 3.2,
     "scored": 15,
     "projects": [
       {
         "repo": "openclaw/openclaw",
         "total": 16,
         "scored": 15,
-        "averageScore": 3.13,
+        "averageScore": 3.2,
         "latestCreatedAt": "2027-01-01T18:48:40.000Z",
         "counts": {
           "ready": 8,
@@ -310,6 +310,24 @@
           },
           {
             "repo": "openclaw/openclaw",
+            "number": 238653,
+            "title": "fix(knowledge): stop conversation learning when the selected scope cannot be read",
+            "url": "https://github.com/openclaw/openclaw/pull/238653",
+            "score": 2,
+            "rating": "silver shellfish",
+            "ratingEmoji": "🦪",
+            "status": "needs-proof",
+            "statusText": "📣 needs proof",
+            "mergeable": "unknown",
+            "review": "",
+            "draft": false,
+            "priority": "P2",
+            "proof": "",
+            "createdAt": "2027-01-01T18:48:40Z",
+            "updatedAt": "2027-01-02T10:00:11Z"
+          },
+          {
+            "repo": "openclaw/openclaw",
             "number": 237431,
             "title": "fix: omit leftover sandbox copies from backups that exclude workspaces",
             "url": "https://github.com/openclaw/openclaw/pull/237431",
@@ -343,24 +361,6 @@
             "proof": "",
             "createdAt": "2026-12-08T15:43:33Z",
             "updatedAt": "2026-12-31T14:09:45Z"
-          },
-          {
-            "repo": "openclaw/openclaw",
-            "number": 238653,
-            "title": "fix(knowledge): stop conversation learning when the selected scope cannot be read",
-            "url": "https://github.com/openclaw/openclaw/pull/238653",
-            "score": 1,
-            "rating": "unranked krab",
-            "ratingEmoji": "🧂",
-            "status": "needs-proof",
-            "statusText": "📣 needs proof",
-            "mergeable": "clean",
-            "review": "",
-            "draft": false,
-            "priority": "P2",
-            "proof": "",
-            "createdAt": "2027-01-01T18:48:40Z",
-            "updatedAt": "2027-01-02T09:52:11Z"
           },
           {
             "repo": "openclaw/openclaw",
@@ -1839,7 +1839,7 @@
         ]
       }
     ],
-    "fetchedAt": "2027-01-02T09:57:20.079Z",
+    "fetchedAt": "2027-01-02T10:07:21.537Z",
     "error": null
   },
   "runs": [
